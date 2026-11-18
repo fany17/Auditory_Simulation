@@ -1,4 +1,6 @@
-> 2026-11-09 当前：[D27 Sea-Wave 结果](../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/REPORT.md)、[逐种子指标](../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/report01/SEED_SCORES.csv)、[独立保存证据审计](../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/COORDINATOR_SAVED_EVIDENCE_AUDIT.json)。150 个训练完成，完整数值复算尚待，持续研究暂停；最新执行状态以 CODEX_START_HERE / CURRENT_TASK 顶部为准。
+> 2026-11-18 当前：持续研究按用户指令恢复。[D27完整复算与限制](../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/REPORT.md)、[独立复算审阅](../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/COORDINATOR_REPLAY_REVIEW_20261118.json)、[TF32受控诊断](../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/COORDINATOR_BACKEND_CHECK_20261118.json)。原五块严格失败保留，全部150个模型复算完成；匹配个人适配强对照接续准备。
+
+> 2026-11-09 历史：[D27 Sea-Wave 结果](../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/REPORT.md)、[逐种子指标](../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/report01/SEED_SCORES.csv)、[独立保存证据审计](../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/COORDINATOR_SAVED_EVIDENCE_AUDIT.json)。150 个训练完成，完整数值复算尚待，持续研究暂停；最新执行状态以 CODEX_START_HERE / CURRENT_TASK 顶部为准。
 
 > 历史快照（2026-11-01）：SS07 ACTIVE，全量原强基线/连续残差持续goal，旧STOP为历史；入口CODEX_START_HERE.md及SS07任务书。
 

@@ -1,0 +1,366 @@
+{
+  "UTC": "2026-11-18T15:35:24.569649+00:00",
+  "review_completed": true,
+  "original_strict_numerical_gate": "FAIL_PRESERVED",
+  "acceptance": "PASS_WITH_LIMITATIONS",
+  "parent_consistency": "PASS",
+  "scientific_goal_achieved": false,
+  "cases": [
+    {
+      "seed": 1024,
+      "stage": "initial",
+      "strict_passed": true,
+      "expected": {
+        "r": 0.16375973858951365,
+        "MSE": 0.24497698598658094
+      },
+      "observed": {
+        "r": 0.1637596634329851,
+        "MSE": 0.24497790555635438
+      },
+      "delta": {
+        "r": -7.515652855616395e-08,
+        "MSE": 9.195697734387664e-07
+      },
+      "max_block_errors": {
+        "r": 7.998686095846315e-05,
+        "MSE": 1.3771441964516296e-05
+      }
+    },
+    {
+      "seed": 1024,
+      "stage": "personal",
+      "strict_passed": false,
+      "expected": {
+        "r": 0.21744151093412148,
+        "MSE": 0.24362994962292617
+      },
+      "observed": {
+        "r": 0.21744191641891086,
+        "MSE": 0.24362932659776027
+      },
+      "delta": {
+        "r": 4.0548478938418064e-07,
+        "MSE": -6.230251659022912e-07
+      },
+      "max_block_errors": {
+        "r": 0.00011149830110944448,
+        "MSE": 4.579028119533479e-05
+      }
+    },
+    {
+      "seed": 2026,
+      "stage": "initial",
+      "strict_passed": true,
+      "expected": {
+        "r": 0.1629631604028974,
+        "MSE": 0.24546322453060204
+      },
+      "observed": {
+        "r": 0.16296211244650902,
+        "MSE": 0.2454636995925596
+      },
+      "delta": {
+        "r": -1.0479563883891707e-06,
+        "MSE": 4.750619575499826e-07
+      },
+      "max_block_errors": {
+        "r": 7.706675355337311e-05,
+        "MSE": 2.611947010711102e-05
+      }
+    },
+    {
+      "seed": 2026,
+      "stage": "personal",
+      "strict_passed": true,
+      "expected": {
+        "r": 0.21761696365455158,
+        "MSE": 0.23489302898815287
+      },
+      "observed": {
+        "r": 0.21761693476529112,
+        "MSE": 0.23489098459240548
+      },
+      "delta": {
+        "r": -2.8889260456077537e-08,
+        "MSE": -2.0443957473859076e-06
+      },
+      "max_block_errors": {
+        "r": 9.043403059763588e-05,
+        "MSE": 3.247911772524814e-05
+      }
+    },
+    {
+      "seed": 31415,
+      "stage": "initial",
+      "strict_passed": false,
+      "expected": {
+        "r": 0.16173585586271366,
+        "MSE": 0.24641616420266663
+      },
+      "observed": {
+        "r": 0.1617337812122311,
+        "MSE": 0.24641578229410302
+      },
+      "delta": {
+        "r": -2.0746504825752687e-06,
+        "MSE": -3.819085636069808e-07
+      },
+      "max_block_errors": {
+        "r": 0.0001023778397526709,
+        "MSE": 2.431398757973824e-05
+      }
+    },
+    {
+      "seed": 31415,
+      "stage": "personal",
+      "strict_passed": false,
+      "expected": {
+        "r": 0.21469937066315703,
+        "MSE": 0.2359130176278497
+      },
+      "observed": {
+        "r": 0.21469623655942233,
+        "MSE": 0.23591384720085082
+      },
+      "delta": {
+        "r": -3.134103734703242e-06,
+        "MSE": 8.295730011265157e-07
+      },
+      "max_block_errors": {
+        "r": 0.00011464101476671429,
+        "MSE": 0.00012270812531500752
+      }
+    }
+  ],
+  "failed_blocks": [
+    {
+      "seed": 1024,
+      "stage": "personal",
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+      "subject": "sub-001",
+      "source_family": "audiobook_5",
+      "start": 0,
+      "samples": 3839,
+      "expected": {
+        "r": 0.3740242830297768,
+        "MSE": 0.10469368341998966
+      },
+      "observed": {
+        "r": 0.3739154390495669,
+        "MSE": 0.10470143550813492
+      },
+      "errors": {
+        "r": 0.00010884398020988284,
+        "MSE": 7.752088145254743e-06
+      },
+      "original_checks": {
+        "r": false,
+        "MSE": true
+      },
+      "strict_passed": false
+    },
+    {
+      "seed": 1024,
+      "stage": "personal",
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+      "subject": "sub-001",
+      "source_family": "audiobook_5",
+      "start": 49920,
+      "samples": 3840,
+      "expected": {
+        "r": 0.10875230773251596,
+        "MSE": 0.15979261032695238
+      },
+      "observed": {
+        "r": 0.1088638060336254,
+        "MSE": 0.15978139588181736
+      },
+      "errors": {
+        "r": 0.00011149830110944448,
+        "MSE": 1.1214445135021567e-05
+      },
+      "original_checks": {
+        "r": false,
+        "MSE": true
+      },
+      "strict_passed": false
+    },
+    {
+      "seed": 31415,
+      "stage": "initial",
+      "record": "sub-022_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+      "subject": "sub-022",
+      "source_family": "audiobook_5",
+      "start": 38400,
+      "samples": 3840,
+      "expected": {
+        "r": 0.165368643042867,
+        "MSE": 0.13151501924716133
+      },
+      "observed": {
+        "r": 0.16526626520311433,
+        "MSE": 0.13151971152350658
+      },
+      "errors": {
+        "r": 0.0001023778397526709,
+        "MSE": 4.6922763452528216e-06
+      },
+      "original_checks": {
+        "r": false,
+        "MSE": true
+      },
+      "strict_passed": false
+    },
+    {
+      "seed": 31415,
+      "stage": "personal",
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+      "subject": "sub-001",
+      "source_family": "audiobook_5",
+      "start": 26880,
+      "samples": 3840,
+      "expected": {
+        "r": 0.2969651568652417,
+        "MSE": 0.11334507184158953
+      },
+      "observed": {
+        "r": 0.296850515850475,
+        "MSE": 0.11335936953505511
+      },
+      "errors": {
+        "r": 0.00011464101476671429,
+        "MSE": 1.4297693465586958e-05
+      },
+      "original_checks": {
+        "r": false,
+        "MSE": true
+      },
+      "strict_passed": false
+    },
+    {
+      "seed": 31415,
+      "stage": "personal",
+      "record": "sub-064_ses-varyingStories08_task-listeningActive_run-03_eeg.bdf.gz",
+      "subject": "sub-064",
+      "source_family": "podcast_30",
+      "start": 0,
+      "samples": 3839,
+      "expected": {
+        "r": 0.10633448649823973,
+        "MSE": 0.5023311662138472
+      },
+      "observed": {
+        "r": 0.10625766816774124,
+        "MSE": 0.5024538743391622
+      },
+      "errors": {
+        "r": 7.681833049849596e-05,
+        "MSE": 0.00012270812531500752
+      },
+      "original_checks": {
+        "r": true,
+        "MSE": false
+      },
+      "strict_passed": false
+    }
+  ],
+  "overall": {
+    "initial": {
+      "expected": {
+        "r": 0.16281958495170823,
+        "MSE": 0.24561879157328317
+      },
+      "observed": {
+        "r": 0.16281851903057507,
+        "MSE": 0.24561912914767234
+      },
+      "delta": {
+        "r": -1.0659211331735345e-06,
+        "MSE": 3.3757438912725607e-07
+      }
+    },
+    "personal": {
+      "expected": {
+        "r": 0.2165859484172767,
+        "MSE": 0.23814533207964292
+      },
+      "observed": {
+        "r": 0.2165850292478748,
+        "MSE": 0.2381447194636722
+      },
+      "delta": {
+        "r": -9.191694019250463e-07,
+        "MSE": -6.126159707205611e-07
+      }
+    }
+  },
+  "backend_maxima": {
+    "native_cpu": {
+      "delta_from_saved": {
+        "r": 0.00011464239245212449,
+        "MSE": 0.00012270769621913757
+      },
+      "delta_from_independent_CPU": {
+        "r": 2.530988940652179e-08,
+        "MSE": 2.9503555293297623e-09
+      }
+    },
+    "native_cuda_tf32": {
+      "delta_from_saved": {
+        "r": 2.220446049250313e-16,
+        "MSE": 1.3877787807814457e-17
+      },
+      "delta_from_independent_CPU": {
+        "r": 0.00011464101476665878,
+        "MSE": 0.00012270812531500752
+      }
+    },
+    "native_cuda_fp32": {
+      "delta_from_saved": {
+        "r": 0.00011466642018104212,
+        "MSE": 0.00012272949715208537
+      },
+      "delta_from_independent_CPU": {
+        "r": 4.898504654682334e-08,
+        "MSE": 2.1371837077843736e-08
+      }
+    }
+  },
+  "inference": "All five failures are reproduced by native CPU and removed when using the original CUDA cuDNN TF32 setting; native CUDA FP32 agrees with independent CPU on these blocks. This isolates backend precision for the five inspected discrepancies, not all possible errors.",
+  "limitations": [
+    "Original 1e-4 per-block strict gate still failed; never widened or rewritten.",
+    "Repeated development VAL, TRAIN-seen participants, personal adaptation and differing method costs.",
+    "Backend diagnostic covers only the four pairs containing the five failed blocks.",
+    "No independent generalization, new framework superiority, or SOTA claim."
+  ],
+  "full_replay_cost": {
+    "actual_counts": {
+      "checkpoint_load_attempts": 150,
+      "formal_checkpoints_decoded": 150,
+      "decoded_checkpoint_file_bytes": 96604650,
+      "physical_record_passes": 294,
+      "EEG_record_sample_times_read": 17610270,
+      "independent_model_calls": 4512,
+      "EEG_sample_time_presentations": 18656334,
+      "target_scored_sample_time_presentations": 17325786
+    },
+    "CPU_seconds": 197.605246956,
+    "wall_seconds": 64.79304607200902
+  },
+  "backend_cost": {
+    "model_calls": 183,
+    "EEG_sample_time_presentations": 753195,
+    "CPU_seconds": 4.7943651019999995,
+    "wall_seconds": 2.5737893449841067
+  },
+  "source_sha256": "965839b3c75753e8abf13ff19df1fa463adbf8eecd547d8706a6737fa207a26d",
+  "evidence_sha256": {
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/coordinator_full_replay_v01/COMPLETED.json": "4067cbdd36dfa71b130b39a0b8fab561d5067b1a2fb9c93183c832a33ea02c76",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/COORDINATOR_FULL_REPLAY_EXIT_20261118.json": "6ded218702fe1b6191081c280deb1b1d10b5610189abc1538278a919b84ca203",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/COORDINATOR_BACKEND_CHECK_20261118.json": "3c3b036ee7bba95ec9a8c52ddd27fadafad4623f708109f877ddc1fee40ba9aa"
+  },
+  "new_fits": 0,
+  "new_optimizer_updates": 0,
+  "new_test_reads": 0
+}

@@ -2,6 +2,8 @@
 /COMPLETED.json -text
 /COORDINATOR_SAVED_EVIDENCE_AUDIT.json -text
 /report01/* -text
+/coordinator_full_replay_v01/* -text
+/COORDINATOR_*_20261118.json -text
 # Python CSV exports use CRLF; keep those bytes without treating CR as trailing space.
 /report01/*.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /resource_concurrency_v01/initial_1024_KERNEL_EXIT.json -text

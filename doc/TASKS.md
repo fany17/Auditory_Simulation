@@ -1,4 +1,6 @@
-> 2026-11-09 当前：PUB-01/SS07 尚未完成，持续研究 goal 按用户要求保持暂停。D27 全部 150 个训练与报告已完成，个人模型开发 r=0.216585948；保存证据核验通过，独立数值复算待执行。[结果与限制](../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/REPORT.md)。本次仅查看并提交，不开启后续实验。
+> 2026-11-18 当前：用户明确恢复持续研究，PUB-01/SS07 ACTIVE。D27全模型独立复算已完成，个人开发r=0.216585029；原五块严格失败及TF32诊断保留，交付PASS_WITH_LIMITATIONS。原PUB接续匹配个人适配的强对照。[结果与限制](../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/REPORT.md)。
+
+> 2026-11-09 历史：PUB-01/SS07 尚未完成，持续研究 goal 按用户要求保持暂停。D27 全部 150 个训练与报告已完成，个人模型开发 r=0.216585948；保存证据核验通过，独立数值复算待执行。本次仅查看并提交，不开启后续实验。
 
 > 历史快照（2026-11-01）：SS07 ACTIVE，全量原强基线/连续残差持续goal，旧STOP为历史；入口CODEX_START_HERE.md及SS07任务书。
 

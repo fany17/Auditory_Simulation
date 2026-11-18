@@ -1,5 +1,7 @@
 # PUB-01-S03_SS07 — 全量强基线上的连续性增量研究
 
+> 2026-11-18 用户明确“继续执行 goal”：此前暂停已撤销，SS07 继续执行。D27 独立复算与局部后端归因已完成，原严格失败保留；下一轮先补齐匹配个人适配的强 Transformer 对照。性能/SOTA 优先、现有公开数据边界和无测试调参要求不变。
+
 > 2026-11-06用户最新决定：『有性能提升就行，核心目标是SOTA』。性能提升和同任务SOTA比较优先；连续性是可选手段，历史机制降为解释性对照，不再作为性能候选推进硬门。D26三臂均可成为候选。仍不将开发集上涨当SOTA、不同任务指标混比或按测试调参。
 
 > 2026-11-06当前执行：D24/D25已完成并封存。协调在原持续授权内选定D26，仅比较原强EEG–XLSR对比阶段是否联合训练严格过去的表示。具体结构、HH/CH/CC三臂三seed、6个唯一pretrain/9条监督链、配对共同预算、固定5轮FT与TRAIN-only Ccap、工程/资源/评价见 [D26协调决定](../../../../../reports/pub_01/s03/incremental_continuity/contrastive_history/run01/COORDINATOR_DECISION.md)。执行者完成实际源/工程冻结后由协调核验并接续正式实验，不停在准备阶段；旧test/DTU/ds004408和更早结果不重开，无新数据/患者/下游/PR合并。SS07/goal ACTIVE，本轮尚无科学结果。下方旧状态快照不覆盖本次具体决定。
@@ -303,3 +305,11 @@ D27 原等待进程在 D26 成功终态、相关进程退出、双卡空闲后�
 2203 独立保存证据审计通过：150 fit、4512 块评分、294 逐人行、147 配对行、选点/成本/权重字节与实际退出均已核验；三张结果图已查看。总优化更新 32,520,861。此审计没有模型前向，完整原始 EEG→预测数值复算仍待执行，D27 科学终验未完成。[结果与限制](../../../../../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/REPORT.md) · [实际审计原件](../../../../../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/COORDINATOR_SAVED_EVIDENCE_AUDIT.json)。
 
 本次用户要求“看一眼情况，然后 commit and push”，仅核验并提交轻量证据。持续研究 goal 保持此前暂停，SS07 未完成；没有新训练、改冻结规则、重开测试或自动合并 PR。
+
+### 2026-11-18 恢复执行与 D27 独立复算 Completion Record
+
+用户明确恢复持续 goal。原冻结 CPU 直接卷积实现完成全部 150 个选中模型、294 次完整记录预测、4512 块评分，实际正常退出。个人 r=0.216585029（原0.216585948），MSE=0.238144719（原0.238145332）。原绝对容差1e−4下五块失败保留：四个r、一个MSE；没有改容差或原结果。
+
+针对四个受影响模型/记录对完成12次原生后端预测、183次前向。开启原cuDNN TF32时五块原分数重现至2.23e−16，原生CPU及关闭TF32的GPU与独立CPU的r/MSE差均小于5e−8。局部后端精度归因成立，范围限于这五块。完整复算64.793秒，附加诊断2.574秒，均0新fit/优化/测试读取。交付验收PASS_WITH_LIMITATIONS、父一致性PASS，原数值严格门FAIL_PRESERVED。D27不再重跑；已有方法的个人适配和开发集成绩不构成新方法SOTA。[报告](../../../../../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/REPORT.md) · [实际审阅](../../../../../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/COORDINATOR_REPLAY_REVIEW_20261118.json)。
+
+原PUB执行会话已接续同一SS07内的匹配个人Transformer对照准备：保持固定192点网络/原强权重/Ccap，核查个人TRAIN、可微物理片段拼接、原752块与−1回退、实际目标量和计算成本；具体工程与矩阵交协调冻结后正式执行。禁止仅凭相同epoch宣称同预算，不重开旧测试/外部或新数据范围。

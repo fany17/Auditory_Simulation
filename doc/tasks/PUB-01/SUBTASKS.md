@@ -1,5 +1,7 @@
 # PUB-01 Subtask Registry
 
+2026-11-18：用户明确恢复 goal，SS07 继续 ACTIVE。D27 全模型独立复算完成，个人开发 r=0.216585029；五块原严格数值失败保留，经局部受控核验定位TF32精度差异。交付 PASS_WITH_LIMITATIONS，非SOTA验收。[结果](../../../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/REPORT.md)。原PUB接续匹配个人适配的强Transformer对照准备，协调审定具体矩阵后正式执行；不重跑D27、不扩其他节点。
+
 2026-11-09：SS07 的 D27 全部 150 个 fit 与报告完成。个人 Sea-Wave 开发 r=0.216585948，共享 initial r=0.162819585；个人模型高于历史 D22 B，但并非同预算共享方法比较或独立 SOTA 证据。保存证据审计通过，原始信号数值复算待执行。[D27 结果](../../../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/REPORT.md)。SS07 尚未完成，持续研究 goal 按用户此前要求保持暂停；本次仅核查结果与提交，不启动后续实验。以下为历史记录。
 
 2026-11-07，D28 同协议原始 EEG 岭回归已完成并独立验收。开发 VAL 上 G/I r 为 0.097929/0.158231，最高历史冻结参照 D22 B 为 0.184581。D26 已完成三种子九条完整链，HH r 0.182768，较原锚点 +0.000428，两正一负，低于 D22 B。D27 已通过双卡准入并启动首批共享 initial。 [D26 报告](../../../reports/pub_01/s03/incremental_continuity/contrastive_history/run01/REPORT.md) · [D26 验收](../../../reports/pub_01/s03/incremental_continuity/contrastive_history/run01/REVIEW.md)。节点 SS07 保持 ACTIVE。[D28 结果](../../../reports/pub_01/s03/incremental_continuity/matched_raw_ridge/run01/REPORT.md) · [D27 接续](../../../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/D26_WAIT_ADMISSION.json)。
