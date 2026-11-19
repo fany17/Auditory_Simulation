@@ -1,0 +1,120 @@
+{
+  "stage": 3,
+  "reason": "All currently active cases exceeded100 actual formal updates",
+  "active": [
+    {
+      "seed": 1024,
+      "subject": "sub-001",
+      "slot": 0,
+      "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+      "supervisor": {
+        "pid": 1536073,
+        "uid": 1012,
+        "startticks": 32731920
+      },
+      "argv": [
+        "/home/fanyu/auditory_simulation_m6a/pub_01/s03_strong_baselines_20261013/env01/bin/python",
+        "-B",
+        "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_worker.py",
+        "--seed",
+        "1024",
+        "--subject",
+        "sub-001",
+        "--slot",
+        "0"
+      ],
+      "started": 1795055041.502711
+    },
+    {
+      "seed": 2026,
+      "subject": "sub-001",
+      "slot": 1,
+      "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+      "supervisor": {
+        "pid": 1536097,
+        "uid": 1012,
+        "startticks": 32732237
+      },
+      "argv": [
+        "/home/fanyu/auditory_simulation_m6a/pub_01/s03_strong_baselines_20261013/env01/bin/python",
+        "-B",
+        "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_worker.py",
+        "--seed",
+        "2026",
+        "--subject",
+        "sub-001",
+        "--slot",
+        "1"
+      ],
+      "started": 1795055044.6705492
+    },
+    {
+      "seed": 31415,
+      "subject": "sub-001",
+      "slot": 2,
+      "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+      "supervisor": {
+        "pid": 1536205,
+        "uid": 1012,
+        "startticks": 32735298
+      },
+      "argv": [
+        "/home/fanyu/auditory_simulation_m6a/pub_01/s03_strong_baselines_20261013/env01/bin/python",
+        "-B",
+        "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_worker.py",
+        "--seed",
+        "31415",
+        "--subject",
+        "sub-001",
+        "--slot",
+        "2"
+      ],
+      "started": 1795055075.2832732
+    },
+    {
+      "seed": 1024,
+      "subject": "sub-002",
+      "slot": 3,
+      "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+      "supervisor": {
+        "pid": 1536270,
+        "uid": 1012,
+        "startticks": 32735616
+      },
+      "argv": [
+        "/home/fanyu/auditory_simulation_m6a/pub_01/s03_strong_baselines_20261013/env01/bin/python",
+        "-B",
+        "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_worker.py",
+        "--seed",
+        "1024",
+        "--subject",
+        "sub-002",
+        "--slot",
+        "3"
+      ],
+      "started": 1795055078.4625578
+    }
+  ],
+  "GPU_memory_MiB": {
+    "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9": [
+      1925,
+      46068
+    ],
+    "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba": [
+      1908,
+      46068
+    ]
+  },
+  "actual_compute_PIDs": {
+    "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9": [
+      1536074,
+      1536271
+    ],
+    "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba": [
+      1536106,
+      1536206
+    ]
+  },
+  "time": 1795055088.0403197,
+  "no_case_restart": true
+}
