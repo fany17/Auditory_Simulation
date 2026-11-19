@@ -1,4 +1,10 @@
-# 当前入口：持续研究恢复，D27 独立复算完成
+# 当前入口：SS07 D29 个人强对照正式训练中
+
+2026-11-19，D29 已实际启动 49 人 × 3 seed 的个人 Transformer 适配。固定原强 FT+Ccap 起点、D27 的个人 TRAIN/VAL、512/hop6/B8、最多21轮/patience5，按个人 VAL 选点并保留 epoch−1 回退。工程与独立源码审阅已通过；8个worker实际并发，独立观测累计21,100次更新、两卡100%利用率、无失败且首两worker身份连续。[冻结方案](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/PLAN_V01.md) · [协议](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/PROTOCOL_V01.json) · [独立启动核验](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/COORDINATOR_LAUNCH_OBSERVATION.json)。
+
+运行根为 `server2203:/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118`；原队列身份 PID1536060/UID1012/startticks32731782，代码提交 `a8d5397`，协议 SHA `a3b8147de984afa4b01fd5f87e3ae8549ca882e9f344207d20dc382f5dc6c2c7`。先核对实际进程和状态，勿重复启动。按已冻结2→4→8并发完成147项、结果汇总、选中权重独立重放与科学审阅，再决定下一方法。保留时间权限、dropout、预训练成本及 Hann 边界差异；开发集个人适配对照不等于 SOTA 或独立确认。旧 D27/D26/D28/test/外部集冻结，无新增数据、患者或 PR 合并。
+
+# 历史入口（2026-11-18）：持续研究恢复，D27 独立复算完成
 
 2026-11-18 用户明确“继续执行 goal”，撤销此前暂停。仍在 PUB-01-S03_SS07 内推进可重复超越强基线的方法，性能优先、连续性可选。D27 全 150 模型/4512 块独立复算完成，个人开发 r=0.216585029（原 0.216585948）。原 1e−4 严格门五块失败保留，已用原生 CPU/GPU TF32 开关对照定位其精度差异；验收 PASS_WITH_LIMITATIONS，非 SOTA 结论。[最新报告](../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/REPORT.md)。
 

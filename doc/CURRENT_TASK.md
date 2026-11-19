@@ -1,4 +1,12 @@
-# 当前入口：SS07 恢复执行，D27 复算已交付
+# 当前入口：SS07 D29 正式个人适配强对照
+
+2026-11-19 已开始实际训练，共49人×三seed=147fit；每人从同 seed 原完整 Transformer FT+Ccap 出发，沿用 D27 个人 TRAIN 记录/顺序、512/hop6/B8、21轮上限/patience5和个人 VAL 选点，含原起点回退。独立核对原752块、可微物理拼接/梯度、精确预算、源与权重、保存空间通过；8个worker已并发，观测累计21,100次真实更新、两卡100%、无失败、原进程连续。[独立启动核验](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/COORDINATOR_LAUNCH_OBSERVATION.json)。代码 `a8d5397`；[PLAN](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/PLAN_V01.md) / [PROTOCOL](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/PROTOCOL_V01.json)。
+
+2203运行根 `/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118`，队列 PID1536060/UID1012/startticks32731782，绑定协议 `a3b8147de984afa4b01fd5f87e3ae8549ca882e9f344207d20dc382f5dc6c2c7`；实际执行审阅 SHA `5f2b5c2c4e06172e395c19e6888da4a548886a5aeef652db48f3d4326b547e3e`。按登记身份检查现有进程，按冻结2→4→8扩并发，禁止重复起队列。完成全矩阵后审阅逐seed/人/块、适配增益和个人 Sea-Wave差异、全部成本、选中权重数值重放；当前尚无D29完整性能结果。保存材料具备网络/Adam/RNG/scheduler，但未实现或验证自动恢复，不自动重试。
+
+持续目标为可重复超越强基线，当前仅已见人员的重复开发VAL对照，时间权限、Ccap/dropout/预训练及Hann边界差异必须保留，不能称完全等计算量或独立SOTA确认。旧D27/D26/D28及已看test/外部结果保持冻结；无新数据、患者、服务器Git或自动合并PR。
+
+# 历史入口（2026-11-18）：SS07 恢复执行，D27 复算已交付
 
 2026-11-18 用户明确恢复 goal。D27 独立 CPU 复算覆盖全部150选中模型、294完整记录、4512块，个人开发 r=0.216585029，与原结果差−9.19e−7。五块超过原1e−4容差；原生GPU开启TF32复得这五块原分数至2.23e−16，关闭TF32和原生CPU与独立CPU一致至5e−8。原严格失败保留，不改容差；交付 PASS_WITH_LIMITATIONS。[实际结果与审阅](../reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/REPORT.md)。
 
