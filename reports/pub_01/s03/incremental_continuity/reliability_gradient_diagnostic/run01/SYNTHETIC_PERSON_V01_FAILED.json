@@ -1,0 +1,11 @@
+{
+  "passed": false,
+  "source_sha256": "89ba9f33adf69dce218454d0935bfc1bd7d5b414bd3fb01cb09b6cbb5991d1e6",
+  "stage": "supplementary synthetic fixture",
+  "assertion": "physical_macro is None for exact constant target",
+  "reason": "0.3*scale rounded mean need not be bit-identical to original values, so centered sum of squares was not guaranteed exact zero; failed fixture did not enter frozen B/C==0 domain",
+  "correction": "v02 uses exact-zero constant target; same formal production core/protocol and original tolerances unchanged",
+  "real_payload_reads": 0,
+  "expert_NN_calls": 0,
+  "optimizer_updates": 0
+}
