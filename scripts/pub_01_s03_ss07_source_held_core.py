@@ -117,6 +117,7 @@ def configure(seed,cap):
 
 
 def fit(job,resume=False,engineering=False):
+    d.check_resume_policy(job['stage'], resume)
     p=d.frozen();seed,stage,subject=(job[k] for k in ['seed','stage','subject'])
     cap=d.CUDA_CAP[stage];configure(seed,cap)
     rows=p['shared_train'] if stage=='W_INITIAL' else p['personal_train'][subject]

@@ -1,5 +1,6 @@
 """D33 sole fixed fold0 orchestration. All payload computation stays on 2203."""
 import argparse
+import ast
 from bisect import bisect_right
 import csv
 import hashlib
@@ -18,9 +19,9 @@ import traceback
 SATA=Path('/sata5/fanyu/auditory_simulation_m6a/pub_01')
 HOME=Path('/home/fanyu/auditory_simulation_m6a/pub_01')
 ROOT=SATA/'s03_source_held_reliability_20261130'
-PROTOCOL=ROOT/'PROTOCOL_V02.json'
-FROZEN=ROOT/'FROZEN_V02.json'
-ENGINEERING=ROOT/'ENGINEERING_V02.json'
+PROTOCOL=ROOT/'PROTOCOL_V03.json'
+FROZEN=ROOT/'FROZEN_V03.json'
+ENGINEERING=ROOT/'ENGINEERING_V03.json'
 D24=SATA/'s03_source_family_crossfit_20261106'
 D27=SATA/'s03_seawave_seen_reference_20261106'
 D29=SATA/'s03_personal_transformer_control_20261118'
@@ -39,6 +40,10 @@ LIMITS=dict(root_bytes=16*GIB,SATA_reserve_bytes=64*GIB,worker_RSS_bytes=32*GIB,
 
 def need(ok,why):
     if not ok:raise RuntimeError(why)
+
+
+def check_resume_policy(stage,resume):
+    need(not(resume and stage=='T_PERSONAL'),'T resume forbidden: continuation gate failed; stop/report interrupted T fit')
 
 
 def read(path):return json.loads(Path(path).read_text())
@@ -93,9 +98,18 @@ def module(name,path):
     obj=importlib.util.module_from_spec(spec);spec.loader.exec_module(obj);return obj
 
 
+def tree_bytes(root,paths=None):
+    total=0
+    for path in (Path(root).rglob('*') if paths is None else paths):
+        try:
+            if path.is_file():total+=path.stat().st_size
+        except FileNotFoundError:continue
+    return total
+
+
 def guard(torch=None,cap=None):
     need(shutil.disk_usage(ROOT).free>=LIMITS['SATA_reserve_bytes'],'Preserve64GiB SATA')
-    need(sum(x.stat().st_size for x in ROOT.rglob('*') if x.is_file())<=LIMITS['root_bytes'],'D33 root16GiB incl temporary state')
+    need(tree_bytes(ROOT)<=LIMITS['root_bytes'],'D33 root16GiB incl temporary state')
     need(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss*1024<=LIMITS['worker_RSS_bytes'],'Worker RSS32GiB')
     if torch is not None:need(torch.cuda.max_memory_reserved()<=cap,'Stage reserved CUDA cap')
 
@@ -158,7 +172,7 @@ def source_files():
 def prepare():
     need(not PROTOCOL.exists(),'No protocol overwrite')
     ROOT.mkdir(mode=0o700,exist_ok=True)
-    for name in ['fits','workers','engineering_v02','cache','gates']:(ROOT/name).mkdir(mode=0o700,exist_ok=True)
+    for name in ['fits','workers','cache','gates']:(ROOT/name).mkdir(mode=0o700,exist_ok=True)
     need(not list((ROOT/'fits').iterdir()) and not list((ROOT/'workers').iterdir()) and not list((ROOT/'cache').iterdir()),'No formal fits/predictions before new protocol')
     inv=read(D29/'INPUTS.json');old=read(D24/'FOLD_AND_BUDGET_CANDIDATE_V2.json')
     held=sorted(f['source_family'] for f in old['folds'][0]['families'])
@@ -190,7 +204,7 @@ def prepare():
                  D30/'CACHE_MANIFEST.json',D30/'PROTOCOL_V01.json',ROOT/'COORDINATOR_DECISION.md']:
         assets[str(path)]=sha(path)
     engineering_paths=[ROOT/'FROZEN.json',ROOT/'PROTOCOL_V01.json',ROOT/'ENGINEERING_EXIT.json',
-        ROOT/'T_RESUME_DIAGNOSTIC_V03.json',ROOT/'T_RESUME_DIAGNOSTIC_V03.py']
+        ROOT/'T_RESUME_DIAGNOSTIC_V03.json',ROOT/'T_RESUME_DIAGNOSTIC_V03.py',ROOT/'T_RESUME_CHECK_V02.json',ROOT/'ENGINEERING_EXIT_V02.json',ROOT/'FROZEN_V02.json',ROOT/'PROTOCOL_V02.json']
     engineering_paths+=[ROOT/f'engineering/{key}/RESUME_CHECK.json' for key in ['W_INITIAL_seed1024','W_PERSONAL_seed1024_sub-001']]
     for path in engineering_paths:assets[str(path)]=sha(path)
     inherit=[]
@@ -247,7 +261,10 @@ def prepare():
         prediction_expected=prediction_expected,
         cpu_pool=pool,GPUS=GPUS,CUDA_caps=CUDA_CAP,
         checkpoints='One CURRENT per expert including optimizer/scheduler/RNG, every2048 and epoch/final; fixed endpoint no best/VAL',
-        engineering_resume='Loaded state exact; next network/loss/RNG/scheduler/Adam structure-step-hyperparameters exact; only FP32 running moments abs(a-b)<=4*eps32*max(abs(a),abs(b))+4*smallest positive FP32 subnormal; V01 failure retained',
+        recovery=dict(T_resume_allowed=False,T_continuation_passed=False,
+            T='Fresh original-origin only; if interrupted stop/report, no automatic retry or recovery',
+            W='Validated exact continuation; explicitly registered manual resume only',
+            evidence='V01 strict and V02 relative-moment gates remain failed; 13 engineering updates'),
         cache_schema='CAL/HELPER waves float64[N,7]:T1024,T2026,T31415,W1024,W2026,W31415,target; bool[N] Hann mask; shared power float64[N]',
         temporal_scope='T±190/W±124 offline; H gate strict past alone does not imply system causality',
         old_test_external_reads=0,scientific_status='Repeated-development single source-held calibration; no SOTA/novelty claim')
@@ -275,24 +292,47 @@ def engineering():
     for path,digest in p['assets'].items():need(sha(path)==digest,'Bound old evidence/source/cache')
     cases=[read(ROOT/f'engineering/{key}/RESUME_CHECK.json') for key in ['W_INITIAL_seed1024','W_PERSONAL_seed1024_sub-001']]
     need(all(x['passed'] and all(x['checks'].values()) for x in cases),'Both W actual continuation exact')
-    tr=read(ROOT/'T_RESUME_DIAGNOSTIC_V03.json')
-    need(all(tr['instantaneous_loaded_state'].values()),'Loaded T network/Adam/scheduler/RNG exactly same before computation')
-    need(tr['network_max']==0 and tr['loss']==tr['stored_loss'] and tr['scheduler_equal'] and tr['RNG_equal'],'T next-step network/loss/RNG/scheduler exact')
-    c=import_core();np=c.np
+    tr=read(ROOT/'T_RESUME_CHECK_V02.json')
+    need(tr['passed'] is False and read(ROOT/'ENGINEERING_EXIT_V02.json')['exit_code']==1,'Actual T continuation gate remains failed')
+    need(all(tr['instantaneous_exact'].values()) and all(tr['next_step_exact'].values()),'Preserved other exact state checks')
+    checks=[]
+    core_tree=ast.parse(Path(__file__).with_name('pub_01_s03_ss07_source_held_core.py').read_text())
+    fit_node=next(n for n in core_tree.body if isinstance(n,ast.FunctionDef) and n.name=='fit');first=fit_node.body[0]
+    need(isinstance(first,ast.Expr) and ast.unparse(first.value)=="d.check_resume_policy(job['stage'], resume)",'First fit operation rejects T resume before loading/NN')
+    for label in ['driver_policy','fit_first_statement']:
+        try:
+            if label=='driver_policy':check_resume_policy('T_PERSONAL',True)
+            else:eval(compile(ast.Expression(first.value),'actual_fit_first_statement','eval'),dict(d=sys.modules[__name__],job=dict(stage='T_PERSONAL'),resume=True))
+        except RuntimeError as exc:checks.append(dict(path=label,T_resume_rejected=True,error=str(exc),weight_reads=0,NN_calls=0))
+        else:raise RuntimeError('T resume prohibition failed')
+    for stage,resume in [('T_PERSONAL',False),('W_INITIAL',False),('W_PERSONAL',False),('W_INITIAL',True),('W_PERSONAL',True)]:check_resume_policy(stage,resume)
+    # Simulate a concurrent rename and retain the renamed file as evidence.
+    directory=ROOT/'STDLIB_GUARD_CHECK';directory.mkdir(mode=0o700)
+    before=directory/'before.writing';before.write_bytes(b'guard123');paths=[before]
+    os.rename(before,directory/'retained_after_rename.txt')
+    need(tree_bytes(directory,paths)==0 and tree_bytes(directory)==8,'Concurrent disappearance is harmless; retained file counted')
+    class Forbidden:
+        def is_file(self):return True
+        def stat(self):raise PermissionError('synthetic permission error must propagate')
+    try:tree_bytes(directory,[Forbidden()])
+    except PermissionError:pass
+    else:raise RuntimeError('tree_bytes swallowed an unrelated filesystem error')
+    os.sched_setaffinity(0,p['cpu_pool'][:4])
+    for key in ['OMP_NUM_THREADS','MKL_NUM_THREADS','OPENBLAS_NUM_THREADS']:os.environ[key]='4'
+    import numpy as np
     with np.load(D24/'formal/seed1024_fold0/READOUT.npz',allow_pickle=False) as z:mean,std=z['mean'].copy(),z['std'].copy()
     for seed in SEEDS:
         with np.load(D24/f'formal/seed{seed}_fold0/READOUT.npz',allow_pickle=False) as z:
             need(np.array_equal(mean,z['mean']) and np.array_equal(std,z['std']),'All seeds have identical common fold power transform')
-    synthetic=c.g.synthetic()
-    resume=c.audit_saved_T_continuation()
-    write(ENGINEERING,dict(passed=True,acceptance='PASS_WITH_LIMITATION',process=identity(),
-        W_exact_continuation=cases,T_continuation=resume,old_T_diagnostic=tr,original_strict_T_gate_passed=False,
+    write(ENGINEERING,dict(passed=True,acceptance='FRESH_START_READY_WITH_T_RESUME_FORBIDDEN',process=identity(),
+        fresh_start_ready=True,T_resume_allowed=False,T_continuation_passed=False,
+        W_exact_continuation=cases,T_failed_continuation=tr,T_resume_rejection_checks=checks,tree_bytes_race_check=True,original_strict_T_gate_passed=False,
         loading_state_tolerance=0,
-        formal_optimizer_or_precision_changed=False,new_expert_forward_calls=1,new_optimizer_updates=1,
-        synthetic_gate=synthetic,fold_normalization_three_seeds_bit_equal=True,
-        inherited_actual_engineering_updates=12,total_engineering_updates=13,formal_updates=0,CAL_VAL_reads=0,
+        formal_optimizer_or_precision_changed=False,new_expert_forward_calls=0,new_optimizer_updates=0,
+        fold_normalization_three_seeds_bit_equal=True,
+        inherited_actual_engineering_updates=13,total_engineering_updates=13,formal_updates=0,CAL_VAL_reads=0,
         engineering_weights_reused_formally=False,
-        source_changes='V02 adjusts evidence/recordkeeping/protocol and CAL-before-gate-before-VAL sequence, not original training arithmetic'))
+        source_changes='V03 forbids T resume, fixes status/version binding and concurrent stat race; V01/V02 gates remain failed; training arithmetic unchanged'))
 
 
 def devices():
@@ -305,7 +345,8 @@ def devices():
 
 
 def supervise():
-    p=frozen();need(read(ENGINEERING)['passed'],'Actual bounded engineering PASS')
+    p=frozen();eng=read(ENGINEERING)
+    need(eng['fresh_start_ready'] and eng['T_resume_allowed'] is False and eng['T_continuation_passed'] is False,'Fresh start ready; T continuation failed and disabled')
     review=read(ROOT/'EXECUTION_REVIEW.json');need(review['passed'] and review['protocol_sha256']==sha(PROTOCOL) and review['engineering_sha256']==sha(ENGINEERING),'Independent actual-source/engineering review')
     need(not (ROOT/'SUPERVISOR_STARTED.json').exists(),'Unique supervisor, no duplicate or automatic retry')
     for path,digest in p['assets'].items():need(sha(path)==digest,'Frozen source/asset/cache identity')
@@ -332,8 +373,9 @@ def supervise():
             rss=0
             for a in active.values():
                 path=Path(f"/proc/{a['child'].pid}/status")
-                if path.exists():
-                    for line in path.read_text().splitlines():
+                try:status_lines=path.read_text().splitlines()
+                except FileNotFoundError:continue
+                for line in status_lines:
                         if line.startswith('VmRSS:'):rss+=int(line.split()[1])*1024
             need(rss<=LIMITS['aggregate_RSS_bytes'],'Aggregate worker RSS256GiB')
             occupied={a['slot'] for a in active.values()}
@@ -387,13 +429,17 @@ def main():
     parser.add_argument('--key');parser.add_argument('--slot',type=int,default=0);parser.add_argument('--resume',action='store_true');parser.add_argument('--attempt',type=int,default=1);args=parser.parse_args()
     if args.action=='fit':
         p=frozen();job=next(j for j in p['jobs'] if j['key']==args.key)
+        check_resume_policy(job['stage'],args.resume)
         need((args.resume and args.attempt>=2) or (not args.resume and args.attempt==1),'Explicit new attempt identity for manual exact resume')
         stem=args.key+(f'_attempt{args.attempt}' if args.attempt>1 else '')
         if args.resume:need((ROOT/f'fits/{args.key}/CURRENT.pt').exists() and not (ROOT/f'fits/{args.key}/COMPLETED.json').exists(),'Only unfinished saved boundary may resume')
         registration=ROOT/f'workers/{stem}_PROCESS.json'
         deadline=time.monotonic()+10
-        while not registration.exists() and time.monotonic()<deadline:time.sleep(.05)
-        registered=read(registration);me=identity()
+        while True:
+            try:registered=read(registration);break
+            except (FileNotFoundError,json.JSONDecodeError):
+                need(time.monotonic()<deadline,'Supervisor registration must complete before numeric imports');time.sleep(.05)
+        me=identity()
         need(all(me[k]==registered['process'][k] for k in ['pid','uid','startticks']),'Actual registered worker identity')
         need(me['GPU']==registered['GPU'] and args.slot==registered['slot'],'Actual child GPU/slot before numeric imports')
         os.sched_setaffinity(0,p['cpu_pool'][args.slot*4:args.slot*4+4])

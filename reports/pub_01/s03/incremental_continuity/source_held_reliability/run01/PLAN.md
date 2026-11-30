@@ -23,3 +23,11 @@ V03诊断又1更新，证实加载瞬间网络/Adam/调度/RNG全位相等。按
 V01协议/source保持在原input目录，V02另有input_v02/PROTOCOL_V02/FROZEN_V02。V02的 `T_RESUME_CHECK_V02.json` 实际 `passed=false` 和真实 `ENGINEERING_EXIT_V02.json exit_code=1` 为准；其acceptance字段错误固定为PASS_WITH_LIMITATION属于显示标签bug，不改变失败。原矩/重放矩保存在2203 `T_RESUME_MOMENTS_V02.pt`，SHA `405a22e3b61a058c41638900921a937056e258992f6a225cfe71bedd72689e7e`，禁止回传。轻量完整38文件证据包 `preflight_evidence_v01_v02.zip` 339645字节，SHA `dd3fd8fb9488e515582dff839c4144c43a53c69d216cda7579a7b358da6cd3c4`，只含JSON/log/源，不含权重、矩数组或信号。
 
 当前不追加同类真实NN检查，不改正式优化器/精度或自行放宽门，由协调据保存状态审定实际工程处理。最终需要协调端独立审阅实际源/协议/工程，再启动唯一全矩阵。轻量本地镜像不得含CURRENT、EPOCH_STATE、FINAL_GATE、NPY或部署参数；只留路径/SHA、预算/标量表、代码和报告。最终再独立核所有终点/访问/成本与缓存数值，技术PASS不代替科学增益。
+
+## V03运行边界落实
+
+协调已审定：T保存状态可作证据，但逐步恢复等价未通过，因此正式T仅允许从D24冻结起点新建，不开放T resume。driver在导入数值模块前、core.fit第一条语句在加载状态/NN前分别拒绝T恢复。若T中断，停项报协调，不自动恢复、不丢弃尝试后重跑。W保留已实际通过的显式、另行注册恢复路径；队列本身无自动重试。失败不改写为通过，原训练算术/精度/终点不变。
+
+V03实际协议SHA `504c963102480c46e73369b08b62810ac9cf71b8f31b3e95d427d5f684a804c2`，四源在2203 `input_v03`。ENGINEERING_V03 SHA `d1746fa40df2b11db05483f57c95a767423dda966c651322398bfe2b7cc6eb2b`，`fresh_start_ready=true / T_resume_allowed=false / T_continuation_passed=false`。本次0新NN/optimizer，累计工程13次；拒绝路径检查、三seedfold通道统计位相等、并发原子rename消失文件忽略且其它权限错误传播的stdlib检查通过。tree_bytes只容忍已消失文件，8名并发原子写入空间仍完整预留。
+
+V03允许准备干净正式训练，不代表T恢复门通过或任何科学增益；原V01/V02源/协议/失败与矩状态均保留。正式启动须由协调实际源/预算审阅写入EXECUTION_REVIEW并绑定本协议与工程摘要SHA。
