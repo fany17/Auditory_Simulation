@@ -1,5 +1,7 @@
 # PUB-01-S03_SS07 — 全量强基线上的连续性增量研究
 
+> 2026-11-30最新：已完成真实OOF元数据/成本核算，选择[D33唯一来源留出矩阵](../../../../../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_DECISION.md)。既有D24 fold0全49人覆盖、85校准记录，复用三套T共享链；新W共享77/W个人14/T个人3固定轮数，297专家fit+18门控fit、正式16,948,959更新。HELD/IS校准来源及FULL/HELPER部署、C/TT/WW和历史干预完整呈现。当前IMPLEMENTATION_AUTHORIZED，代码/实际预算/必要工程核对通过即执行，尚无新fit启动。固定C开发r0.231533661保留，goal ACTIVE，旧测试/外部边界不变。
+
 > 2026-11-30 D32完成：18固定状态/90目标行真实退出，K初始15关键项独立协方差复算最大差2.22e−16；45组TRAIN目标和r均改善，D31九项VAL却下降。没有MSE静态梯度范数主导或重汇总后方向翻转的证据，不据此改loss/人员权重训练。[D32终验](../../../../../reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。当前仅做[真正OOF分组与成本可行性](../../../../../reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/COORDINATOR_NEXT_DECISION.md)，核所有上游排除、每人覆盖、完整训练成本后再冻唯一矩阵；尚无新增fit/NN，固定C与旧结果保留。
 
 > 2026-11-30 D31全部9fit/23580更新完成，独立缓存/状态/11280块复算最大差7.73e−14通过。K/I/H三个seed均未超过固定C，H平均r0.231420751低于C0.231533661和去时间变化控制，封存本轮具体gate；[协调终验](../../../../../reports/pub_01/s03/incremental_continuity/reliability_fusion/run01/COORDINATOR_FINAL_REVIEW.md)。接续[D32有界TRAIN诊断](../../../../../reports/pub_01/s03/incremental_continuity/reliability_fusion/run01/COORDINATOR_NEXT_DECISION.md)，0专家NN/optimizer、无VAL梯度/alpha网格，实际源/预算/合成检查通过即执行；诊断后再决定方法。goal ACTIVE，旧test/外部冻结。
@@ -22,7 +24,7 @@
 |---|---|
 | Subtask ID | PUB-01-S03_SS07 |
 | Parent Node / Task | PUB-01-S03 / PUB-01 |
-| Status | ACTIVE — D29–D32完成；D30固定融合r0.231533661仍为性能候选，D31三臂无增益，D32不支持立即改loss/人权重。接续真正OOF校准分组/成本核算，当前0新NN/fit；持续goal未达到，旧test/外部/患者/PR合并边界不变 |
+| Status | ACTIVE — D29–D32完成；D33唯一fold0来源留出矩阵已授权实现，297专家+18门控固定终点，实际源/预算/必要工程核对后全量执行；当前尚未启动新fit。D30固定C r0.231533661仍为强开发参考，持续goal未达到，旧test/外部/患者/PR合并边界不变 |
 | Patient Data | FORBIDDEN |
 | Upstream | SS02 与 SS06 已冻结；不改写其结果 |
 | Inputs | 2203 上既有合法 SparrKULee 资产、原 Transformer/XLSR19 功能实现、原 fold4 清单及完整训练配置；2026-11-02真人授权的ds004408 v1.0.8公开EEG/对应音频/必要metadata（固定b2d91784，唯一新范围） |

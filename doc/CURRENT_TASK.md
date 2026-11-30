@@ -1,4 +1,10 @@
-# 当前入口：SS07 D32完成，接续真实OOF分组与成本核算
+# 当前入口：SS07 D33单次来源留出融合实现
+
+2026-11-30：协调与执行者已实际核对分组、旧折模型身份和成本，选定[D33唯一矩阵](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_DECISION.md)：既有D24 fold0，85条校准/全49人，复用三套T共享链；297项固定终点专家训练及18项HELD/IS来源K/I/H门控，正式16,948,959更新，FULL/HELPER两种部署完整对照。新根16GiB、SATA保留64GiB，实际缓存/原子写入/并发预算须冻结；约93 worker小时仅是专家训练历史吞吐估算。
+
+状态IMPLEMENTATION_AUTHORIZED，原PUB正在接管具体实现，当前新fit尚未启动。实际源/预算/必要工程一次核对通过即完整训练，无需重复用户许可。不运行其余单留出/两折/三折候选，不按校准或旧VAL加轮选点。C=0.231533661仍为开发性能参考，goal ACTIVE；旧test/外部/患者/PR合并边界不变。
+
+# 历史入口（D33决定前）：SS07 D32完成，接续真实OOF分组与成本核算
 
 2026-11-30：D32真实18状态/90目标行/2646个人行完成，0专家NN/optimizer/VAL数组。全部45组TRAIN静态目标与相关度改善，加权MSE梯度范数均小于相关项，人宏512/3840不翻转K初始方向；故不支持立即调整loss或人员权重。K初始15项独立协方差复算最大差2.22e−16通过。[D32协调终验](../reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。D31三臂仍全部未超过C=0.231533661，固定融合保留。
 

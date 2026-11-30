@@ -1,4 +1,10 @@
-# 当前入口：D32诊断完成；核算真实OOF校准可行性
+# 当前入口：D33单次来源留出融合，具体实现已授权
+
+2026-11-30：真实元数据可行性核算完成，选定唯一[D33具体矩阵](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_DECISION.md)。复用已核验D24 fold0共享T链，282条共享/220条个人TRAIN，85条校准覆盖全49人。新W共享77轮、W个人14轮、T个人3轮固定末轮，共297专家fit；同校准记录的HELD/IS输入各K/I/H三seed固定5轮，共18gate。两部署来源及固定C、同架构双seed和历史干预完整保留。正式优化上限16,948,959更新，工程成本单列。
+
+原PUB接续代码、精确资源/缓存账本和必要工程；协调实际源一次核对通过即全矩阵执行，无需再等用户许可。当前状态IMPLEMENTATION_AUTHORIZED，尚未启动新拟合，不能把预算或smoke写成结果。D30固定C开发r=0.231533661仍为必须面对的强性能参考。旧test/外部、患者、新数据、服务器Git及自动合并PR边界不变，goal ACTIVE，未证实SOTA。
+
+# 历史入口（D33决定前）：D32诊断完成；核算真实OOF校准可行性
 
 2026-11-30：D32全部18固定状态/90目标行诊断真实EXIT0，关键K初始15项独立协方差复算最大差2.22e−16。45组最终参数的TRAIN目标与相关度均改善，已保存D31九项VAL相关度却均下降；加权MSE梯度范数全部低于相关项，人均/长窗重汇总也未翻转K初始方向。因此不追加loss系数或人权重训练。[D32协调终验](../reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。固定C开发r=0.231533661仍为性能候选，D31学习融合没有超过它。
 
