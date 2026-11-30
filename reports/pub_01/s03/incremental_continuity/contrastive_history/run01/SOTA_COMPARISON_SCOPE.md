@@ -13,6 +13,8 @@
 
 来源：[D29独立终验](../../personal_transformer_control/run01/COORDINATOR_FINAL_REVIEW.md)、[D30独立终验](../../fixed_fusion_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)、[D31独立终验](../../reliability_fusion/run01/COORDINATOR_FINAL_REVIEW.md)。融合组合复用专家，不是新训练重复；旧VAL已经反复开发，普通集成也没有建立新方法贡献。完整DECAF/SHINE等同任务强对照、独立泛化和创新证据仍有缺口，不能把别篇论文的3秒/新刺激指标与本60秒已见人员VAL数值直接排名。下文2026-11-06的“Sea-Wave尚未完成”等是历史状态，不覆盖本段实测进展。
 
+2026-11-30另完成[作者来源定向更新](PRIMARY_SOURCE_REFRESH_20261130.md)：SHINE仓库仍只有README；SDN-Net被试信息解耦与Contrastive PCC目标对齐均已有相关工作，后者为多说话人AAD，不能直接移植其成绩或虚构未被注意目标。本次未训练新对照。
+
 2026-11-06，响应用户『有性能提升就行，核心目标是SOTA』。这是协调已核实的对照范围，不是新训练结果或全领域穷尽综述。当前任务是 EEG-only 连续语音包络重建；检索 Top-1、AAD 分类、MEG/语音文本指标不能替代本任务性能。
 
 旧强 Transformer 的完整训练、FT 与 Ccap 是现有可核查锚点，尚不等于本任务所有公开强方法。D26 已完成三个完整方法的开发性能比较，历史机制仍是次级解释。此前反复开发的VAL与已经看过的test/外部结果都必须明确标注；不同数据划分的论文r不能直接与本项目开发r排名。
