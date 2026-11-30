@@ -1,0 +1,134 @@
+{
+  "passed": true,
+  "process": {
+    "pid": 1584947,
+    "uid": 1012,
+    "startticks": 130401195,
+    "affinity": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "protocol_sha256": "8ba37e1dc6860289d604201d90dd06a972634adef7c1cb16f1058b46eb304e7e",
+  "source_sha256": "a0232440610805f2954b19cb536907781b3ea30a22a3ca05ff001af263cc08bd",
+  "counters": {
+    "T_model_records": 147,
+    "W_model_records": 147,
+    "T_native_windows": 100524,
+    "T_retained_windows": 91500,
+    "T_forward_calls": 1572,
+    "W_forward_calls": 2256,
+    "W_input_sample_times": 9328167,
+    "optimizer_updates": 0,
+    "original_single_blocks": 4512,
+    "mixed_blocks": 6768
+  },
+  "rules": [
+    {
+      "rule": "T1024",
+      "people": 49,
+      "r": 0.21255672836424586,
+      "MSE": 0.2465712818137137
+    },
+    {
+      "rule": "T2026",
+      "people": 49,
+      "r": 0.21550576458033216,
+      "MSE": 0.2410759249785061
+    },
+    {
+      "rule": "T31415",
+      "people": 49,
+      "r": 0.2143592912450944,
+      "MSE": 0.2426221236708511
+    },
+    {
+      "rule": "W1024",
+      "people": 49,
+      "r": 0.2174415109341215,
+      "MSE": 0.24362994962292614
+    },
+    {
+      "rule": "W2026",
+      "people": 49,
+      "r": 0.21761696365455158,
+      "MSE": 0.23489302898815284
+    },
+    {
+      "rule": "W31415",
+      "people": 49,
+      "r": 0.21469937066315706,
+      "MSE": 0.2359130176278497
+    },
+    {
+      "rule": "C_1024",
+      "people": 49,
+      "r": 0.23078592679292265,
+      "MSE": 0.24017389797030603
+    },
+    {
+      "rule": "TT_1024",
+      "people": 49,
+      "r": 0.2243739206172427,
+      "MSE": 0.24086720733365666
+    },
+    {
+      "rule": "WW_1024",
+      "people": 49,
+      "r": 0.22422611220978805,
+      "MSE": 0.23729713882885284
+    },
+    {
+      "rule": "C_2026",
+      "people": 49,
+      "r": 0.23226203871078005,
+      "MSE": 0.23311603246366774
+    },
+    {
+      "rule": "TT_2026",
+      "people": 49,
+      "r": 0.22582786290244672,
+      "MSE": 0.2386478673243906
+    },
+    {
+      "rule": "WW_2026",
+      "people": 49,
+      "r": 0.22309319917332715,
+      "MSE": 0.23351096021208634
+    },
+    {
+      "rule": "C_31415",
+      "people": 49,
+      "r": 0.23155301761003005,
+      "MSE": 0.2340679260431364
+    },
+    {
+      "rule": "TT_31415",
+      "people": 49,
+      "r": 0.22395895123213996,
+      "MSE": 0.24139047200123553
+    },
+    {
+      "rule": "WW_31415",
+      "people": 49,
+      "r": 0.22331782377089576,
+      "MSE": 0.23719111773008816
+    }
+  ],
+  "original_single_max_r_difference": 0.0,
+  "original_single_max_MSE_difference": 0.0,
+  "MSE_identity_max_error": 3.3306690738754696e-16,
+  "Pearson_moment_max_error": 7.216449660063518e-16,
+  "elapsed_seconds": 46.008213789900765,
+  "CPU_seconds": 41.226216433000005,
+  "peak_RSS_bytes": 1490898944,
+  "peak_CUDA_reserved": 285212672,
+  "peak_CUDA_allocated": 257126400,
+  "cache_bytes": 167658063,
+  "root_bytes_before_receipt": 172735480,
+  "old_test_external_reads": 0,
+  "new_fits": 0,
+  "optimizer_updates": 0
+}
