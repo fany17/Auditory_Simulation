@@ -2,6 +2,8 @@
 
 2026-11-30：D33 唯一矩阵已正式启动，代码 `8c2c327`、协议 V03 `504c963102480c46e73369b08b62810ac9cf71b8f31b3e95d427d5f684a804c2`。协调直接核验 2203 supervisor PID1742077 / UID1012 / startticks131229983，8 worker 身份及 4 CPU 绑定一致，首个快照合计 1,900 次更新、双 L40 各 99% 利用率，无正式失败。[独立启动审阅](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_LAUNCH_REVIEW.md)。
 
+运行调度补充（12:24 UTC）：[准入守护](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/resource_admission_v01/REVIEW.md) outer1772912 / watch1772913 已启动，仅暂缓新任务准入；原 supervisor1742077 的 T 状态是有意 SIGSTOP，八个现有 worker 继续运行。守护在本波完成或风险边界时恢复同一 parent，原 12h/资源界不变；勿重复启动、模型恢复或自行 CONT。先核守护及 worker 的实际 PID/UID/ticks。
+
 原 PUB 继续原 `s03_source_held_reliability_20261130/input_v03` 队列，完整 297 专家 + 18 门控、正式 16,948,959 更新及 90 条评分规则。T 断点续训未通过，已在入口禁用；若中断需协调处理，禁止自动恢复、覆盖或重跑。原失败及 13 次工程更新保留。先看实际进程/计数，不因观察超时重启。当前无 D33 完整成绩；C=0.231533661 仍为开发强参考，goal ACTIVE，旧 test/外部/患者/自动合并 PR 边界不变。
 
 # 历史入口（D33决定前）：SS07 D32完成，接续真实OOF分组与成本核算
