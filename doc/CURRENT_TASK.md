@@ -1,8 +1,8 @@
-# 当前入口：SS07 D31完成并独立核验，D32只读诊断接续
+# 当前入口：SS07 D32完成，接续真实OOF分组与成本核算
 
-2026-11-30：D31正式9fit/23580更新及15规则完成，真实EXIT0；独立复算915条TRAIN缓存统计、45状态和11280评分块通过，最大差7.73e−14。K/I/H平均r=0.231444736/0.231317857/0.231420751，三个seed均低于固定C=0.231533661，MSE亦较差。H>I但低于K/H0/H个人TRAIN均值，故无新增性能或历史贡献。[协调终验](../reports/pub_01/s03/incremental_continuity/reliability_fusion/run01/COORDINATOR_FINAL_REVIEW.md)。保留C，封存本次gate，不增加轮次或权重搜索。
+2026-11-30：D32真实18状态/90目标行/2646个人行完成，0专家NN/optimizer/VAL数组。全部45组TRAIN静态目标与相关度改善，加权MSE梯度范数均小于相关项，人宏512/3840不翻转K初始方向；故不支持立即调整loss或人员权重。K初始15项独立协方差复算最大差2.22e−16通过。[D32协调终验](../reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。D31三臂仍全部未超过C=0.231533661，固定融合保留。
 
-当前执行[D32具体决定](../reports/pub_01/s03/incremental_continuity/reliability_fusion/run01/COORDINATOR_NEXT_DECISION.md)：既有TRAIN缓存的目标梯度/人员权重/512与3840时间尺度诊断，0专家NN、0优化，不读VAL数组或求VAL梯度。源/预算/合成通过即执行，待真实诊断后再冻下一方法。goal ACTIVE，未完成SOTA/独立泛化/创新目标；无新数据、患者、旧测试或PR合并。
+当前执行[真实OOF校准可行性](../reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/COORDINATOR_NEXT_DECISION.md)：既有TRAIN元数据分组、全上游排除与实际成本；先核原426记录/70共享训练人/37family及49人305个人记录覆盖，再决定一个有界矩阵，不自动新fit、增加网络或重开测试。goal ACTIVE，未完成SOTA/独立泛化/创新目标；无新数据、患者或PR合并。
 
 # 历史入口（D31执行前）：SS07 D30已核验，D31实现与冻结准备
 
