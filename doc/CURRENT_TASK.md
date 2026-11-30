@@ -1,8 +1,8 @@
-# 当前入口：SS07 D30已核验，审定后续方法增量
+# 当前入口：SS07 D30已核验，D31实现与冻结准备
 
 2026-11-30：D30九条固定融合输出规则正式完成，0新fit，真实EXIT0；全部4512原单模型块完全一致。独立缓存/原目标复算6768混合块、735人表、75story行通过，最大误差2.11e−15。跨架构等权r=0.231533661，高于W=0.216585948、WW=0.223545712、TT=0.224720245，三个固定组合r均提高；C平均MSE0.235785952略低于WW0.235999739，但1024组合MSE反向。[协调独立结果](../reports/pub_01/s03/incremental_continuity/fixed_fusion_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。
 
-固定C作为后续强性能参考，WW/TT用于控制普通集成效应。继续同SS07的有界方法研究，下一训练矩阵尚未冻结；没有动态gate、新拟合、alpha搜索或新测试启动。当前结果只支持已用开发集上的互补收益，不证明连续机制、SOTA或论文新意；goal保持ACTIVE。原D27/D29/D30、旧test/外部均冻结。
+固定C作为后续强性能参考，WW/TT用于控制普通集成效应。D31的[具体协调决定](../reports/pub_01/s03/incremental_continuity/fixed_fusion_diagnostic/run01/COORDINATOR_NEXT_DECISION.md)已写：冻结专家、K常数/I当前/H过去96点特征，3seed共9fit、固定5epoch；原TRAIN统计与个人TRAIN平均alpha/特征归零干预。执行者正在实现和核算实际预算，实际源一次审阅通过即执行；尚无新拟合、alpha搜索或新测试启动。当前结果只支持已用开发集上的互补收益，不证明连续机制、SOTA或论文新意；goal保持ACTIVE。原D27/D29/D30、旧test/外部均冻结。
 
 # 历史入口（D30执行前）：SS07 D29已核验，D30固定融合准备执行
 

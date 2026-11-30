@@ -2,7 +2,7 @@
 
 2026-11-30：D30九条固定规则已执行完成，原4512单模型块完全复现；协调从49人缓存及原目标独立重算6768混合块、735人表及75story行，最大标量差2.11e−15。跨架构等权融合r=0.231533661，高于个人Sea-Wave0.216585948、双Sea-Wave0.223545712和双Transformer0.224720245；三个固定组合的r方向一致。MSE总体略优于双Sea-Wave但并非每组合均优，全部仍为开发VAL，普通集成不称新方法或SOTA。[D30独立审阅](../reports/pub_01/s03/incremental_continuity/fixed_fusion_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。
 
-持续goal保持ACTIVE。保留C/WW/TT三类固定融合参考，基于实际误差互补审定后续有界方法方案；当前没有新融合训练或alpha网格启动。D29/D30冻结，不重启；旧test/外部、患者、新数据、服务器Git和PR合并边界不变。
+持续goal保持ACTIVE。保留C/WW/TT三类固定融合参考；D31已形成[具体协调决定](../reports/pub_01/s03/incremental_continuity/fixed_fusion_diagnostic/run01/COORDINATOR_NEXT_DECISION.md)，执行者正在实现冻结专家的K/I/H三臂、3seed、固定5epoch，共9个小gate拟合的代码/预算准备。实际源一次核对通过后正式执行，无需重复用户许可；目前没有新优化或alpha网格启动。D29/D30冻结，不重启；旧test/外部、患者、新数据、服务器Git和PR合并边界不变。
 
 # 历史入口（D30执行前）：D29已独立核验，执行D30固定融合诊断
 

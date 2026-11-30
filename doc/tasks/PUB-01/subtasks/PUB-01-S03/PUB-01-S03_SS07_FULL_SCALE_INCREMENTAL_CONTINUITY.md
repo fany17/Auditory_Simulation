@@ -1,5 +1,7 @@
 # PUB-01-S03_SS07 — 全量强基线上的连续性增量研究
 
+> 2026-11-30 D31有界决定已形成：冻结专家，K常数/I当前/H过去特征三臂、3seed固定5epoch共9fit，执行者进入实现/预算冻结准备，具体源审阅后执行。见[协调决定](../../../../../reports/pub_01/s03/incremental_continuity/fixed_fusion_diagnostic/run01/COORDINATOR_NEXT_DECISION.md)。尚未启动新优化，不用VAL拟合统计或选择alpha，不扩大测试/数据。
+
 > 2026-11-30 D30正式执行与独立缓存复算已完成：C开发r=0.231533661，超过单W0.216585948及WW0.223545712/TT0.224720245，三固定组合r均成立；MSE方向并非全面一致。保留固定融合强参考，下一有界方法方案待具体审定，无新拟合或alpha网格启动。[D30独立结果](../../../../../reports/pub_01/s03/incremental_continuity/fixed_fusion_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。普通集成及开发收益不构成SOTA/创新证明，持续goal ACTIVE。
 
 > 2026-11-30用户恢复自动goal ACTIVE。D29全部147项及完整原始EEG独立复算已完成，个人Transformer r=0.214140595，仍低于个人Sea-Wave 0.216585948。当前执行D30固定等权互补诊断与同架构双seed控制，具体边界见[协调决定](../../../../../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/COORDINATOR_NEXT_DECISION.md)；0新拟合，不重开旧测试/外部。D29结论见[独立审阅](../../../../../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/COORDINATOR_FINAL_REVIEW.md)，持续目标未达到。
@@ -16,7 +18,7 @@
 |---|---|
 | Subtask ID | PUB-01-S03_SS07 |
 | Parent Node / Task | PUB-01-S03 / PUB-01 |
-| Status | ACTIVE — D29/D30完成并独立复算；D30固定跨架构融合开发r0.231533661超过单W及WW/TT，保留为强参考，审定下一有界方法增量。持续goal未达到；无新拟合启动，旧test/外部/患者/PR合并边界不变 |
+| Status | ACTIVE — D29/D30完成并独立复算；D30固定跨架构融合开发r0.231533661超过单W及WW/TT，保留为强参考。D31 K/I/H三臂9fit进入实现与冻结准备，尚无新优化；持续goal未达到，旧test/外部/患者/PR合并边界不变 |
 | Patient Data | FORBIDDEN |
 | Upstream | SS02 与 SS06 已冻结；不改写其结果 |
 | Inputs | 2203 上既有合法 SparrKULee 资产、原 Transformer/XLSR19 功能实现、原 fold4 清单及完整训练配置；2026-11-02真人授权的ds004408 v1.0.8公开EEG/对应音频/必要metadata（固定b2d91784，唯一新范围） |
