@@ -1,4 +1,10 @@
-# 当前入口：SS07 D29已核验，D30固定融合准备执行
+# 当前入口：SS07 D30已核验，审定后续方法增量
+
+2026-11-30：D30九条固定融合输出规则正式完成，0新fit，真实EXIT0；全部4512原单模型块完全一致。独立缓存/原目标复算6768混合块、735人表、75story行通过，最大误差2.11e−15。跨架构等权r=0.231533661，高于W=0.216585948、WW=0.223545712、TT=0.224720245，三个固定组合r均提高；C平均MSE0.235785952略低于WW0.235999739，但1024组合MSE反向。[协调独立结果](../reports/pub_01/s03/incremental_continuity/fixed_fusion_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。
+
+固定C作为后续强性能参考，WW/TT用于控制普通集成效应。继续同SS07的有界方法研究，下一训练矩阵尚未冻结；没有动态gate、新拟合、alpha搜索或新测试启动。当前结果只支持已用开发集上的互补收益，不证明连续机制、SOTA或论文新意；goal保持ACTIVE。原D27/D29/D30、旧test/外部均冻结。
+
+# 历史入口（D30执行前）：SS07 D29已核验，D30固定融合准备执行
 
 2026-11-30实际核查：D29全部147项成功退出，无失败；1253epoch/9,240,069更新，8项选中−1。独立保存证据审计与完整原始EEG→147份选中权重→2256评分块复算均通过，r/MSE最大差低于3.4e−16。个人Transformer r=0.214140595，相对共享+0.031800655，相对个人Sea-Wave−0.002445354；三seed均未超过Sea-Wave，MSE也较差。[完整协调审阅](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/COORDINATOR_FINAL_REVIEW.md)。原队列1536060及辅助均已完成，不重启。
 

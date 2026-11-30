@@ -1,4 +1,10 @@
-# 当前入口：D29已独立核验，执行D30固定融合诊断
+# 当前入口：D30已核验，固定融合取得开发性能增益
+
+2026-11-30：D30九条固定规则已执行完成，原4512单模型块完全复现；协调从49人缓存及原目标独立重算6768混合块、735人表及75story行，最大标量差2.11e−15。跨架构等权融合r=0.231533661，高于个人Sea-Wave0.216585948、双Sea-Wave0.223545712和双Transformer0.224720245；三个固定组合的r方向一致。MSE总体略优于双Sea-Wave但并非每组合均优，全部仍为开发VAL，普通集成不称新方法或SOTA。[D30独立审阅](../reports/pub_01/s03/incremental_continuity/fixed_fusion_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。
+
+持续goal保持ACTIVE。保留C/WW/TT三类固定融合参考，基于实际误差互补审定后续有界方法方案；当前没有新融合训练或alpha网格启动。D29/D30冻结，不重启；旧test/外部、患者、新数据、服务器Git和PR合并边界不变。
+
+# 历史入口（D30执行前）：D29已独立核验，执行D30固定融合诊断
 
 2026-11-30自动goal已恢复ACTIVE。D29全部147项完成，独立原始EEG复算147权重/2256块通过，最大r/MSE误差低于3.4e−16。个人Transformer开发r=0.214140595，高于共享起点0.182339940，但三个seed均低于个人Sea-Wave（均值0.216585948）；不宣称SOTA。[协调审阅](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/COORDINATOR_FINAL_REVIEW.md)。原D29队列已退出，不再启动。
 
