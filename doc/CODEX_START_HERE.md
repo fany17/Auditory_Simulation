@@ -1,4 +1,10 @@
-# 当前入口：D30已核验，固定融合取得开发性能增益
+# 当前入口：D31已独立核验，固定融合保留；D32仅TRAIN诊断
+
+2026-11-30：D31 K/I/H三臂×三seed、固定5轮全部完成，23580更新、真实EXIT0。独立缓存/保存状态/全11280评分块复算通过，最大差7.73e−14。新三臂的r与MSE均未超过固定C；H平均r=0.231420751，低于C=0.231533661及K/去时间变化控制，未建立本候选历史贡献。[D31协调终验](../reports/pub_01/s03/incremental_continuity/reliability_fusion/run01/COORDINATOR_FINAL_REVIEW.md)。
+
+持续goal ACTIVE，当前执行[D32有界TRAIN目标/权重诊断](../reports/pub_01/s03/incremental_continuity/reliability_fusion/run01/COORDINATOR_NEXT_DECISION.md)：只用既有缓存和初始/原最终小gate，0专家NN、0optimizer、无VAL梯度/alpha网格，核对训练目标、人员和时间尺度权重。实际代码/预算/必要合成检查通过即执行，不重复用户许可；诊断后再决定方法变化。D27/D29/D30/D31与旧test/外部冻结，原数据/患者/服务器Git/PR边界不变。当前增益仍属开发VAL，未建立SOTA。
+
+# 历史入口（D31执行前）：D30已核验，固定融合取得开发性能增益
 
 2026-11-30：D30九条固定规则已执行完成，原4512单模型块完全复现；协调从49人缓存及原目标独立重算6768混合块、735人表及75story行，最大标量差2.11e−15。跨架构等权融合r=0.231533661，高于个人Sea-Wave0.216585948、双Sea-Wave0.223545712和双Transformer0.224720245；三个固定组合的r方向一致。MSE总体略优于双Sea-Wave但并非每组合均优，全部仍为开发VAL，普通集成不称新方法或SOTA。[D30独立审阅](../reports/pub_01/s03/incremental_continuity/fixed_fusion_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。
 

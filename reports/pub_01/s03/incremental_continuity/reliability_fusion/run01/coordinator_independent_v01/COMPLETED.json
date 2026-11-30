@@ -1,0 +1,6772 @@
+{
+  "passed": true,
+  "protocol_sha256": "149c209b5ce6a799730744cbf173e670bc1c95b18a268fcb4cb6e7ccabe644d1",
+  "source_sha256": "bd7bbb6b9e9e21e5769d9fefc7ebd321aedd58560beab12807233082f96974bf",
+  "production_completion_sha256": "4614bd3d56d948987ce4a62f00c84aed300427a412f70a6eb26f61b465b74218",
+  "independent_feature_method": "direct FIR convolution, no production import",
+  "numeric_tolerance": 1e-08,
+  "maximum_absolute_errors": {
+    "TRAIN_power_spotcheck": 0.0,
+    "I_mean": 0.0,
+    "I_std": 0.0,
+    "H_mean": 7.72715225139109e-14,
+    "H_std": 2.1094237467877974e-14,
+    "TRAIN_personal_alpha": 1.3322676295501878e-15,
+    "Bound_personal_alpha": 1.3322676295501878e-15,
+    "block_r": 2.886579864025407e-15,
+    "block_MSE": 4.163336342344337e-16,
+    "person_r": 2.220446049250313e-16,
+    "person_MSE": 1.3877787807814457e-16,
+    "rule_r": 5.551115123125783e-17,
+    "rule_MSE": 5.551115123125783e-17,
+    "story_r": 1.1102230246251565e-16,
+    "story_MSE": 1.6653345369377348e-16
+  },
+  "decoded_epoch_states": 45,
+  "TRAIN_records_recomputed": 915,
+  "raw_TRAIN_target_reads": 915,
+  "raw_TRAIN_power_spotchecks": 9,
+  "raw_VAL_EEG_power_reads": 49,
+  "VAL_blocks": 11280,
+  "people_rows": 735,
+  "story_rows": 75,
+  "rules": [
+    {
+      "seed": 1024,
+      "arm": "K",
+      "r": 0.23072300772325288,
+      "MSE": 0.24019311274992544
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "r": 0.23060459325706426,
+      "MSE": 0.24029272683930913
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "r": 0.23068562796695463,
+      "MSE": 0.24026244605790745
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "r": 0.2307211329514852,
+      "MSE": 0.2401936842645988
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "r": 0.23069024241272265,
+      "MSE": 0.2402407660342856
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "r": 0.23217665278371533,
+      "MSE": 0.23319015507029806
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "r": 0.23203467635074362,
+      "MSE": 0.23330770637641743
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "r": 0.23215014122654057,
+      "MSE": 0.23321727671639816
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "r": 0.23217925720446334,
+      "MSE": 0.23318802872535024
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "r": 0.23217241039803382,
+      "MSE": 0.23319401101078407
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "r": 0.2314345476368487,
+      "MSE": 0.23416597264775235
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "r": 0.2313143004018812,
+      "MSE": 0.2343338724451079
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "r": 0.23142648298143081,
+      "MSE": 0.234209286956733
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "r": 0.23143679329758032,
+      "MSE": 0.23416423229826805
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "r": 0.2314595442055037,
+      "MSE": 0.23418352819001026
+    }
+  ],
+  "group_means": {
+    "K": {
+      "r": 0.23144473604793894,
+      "MSE": 0.2358497468226586
+    },
+    "I": {
+      "r": 0.23131785666989635,
+      "MSE": 0.23597810188694482
+    },
+    "H": {
+      "r": 0.23142075072497534,
+      "MSE": 0.2358963365770129
+    },
+    "H0": {
+      "r": 0.23144572781784292,
+      "MSE": 0.2358486484294057
+    },
+    "H_PERSONAL": {
+      "r": 0.2314407323387534,
+      "MSE": 0.23587276841169333
+    }
+  },
+  "people": [
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.264520002948976,
+      "MSE": 0.13339872887410167
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2641721040313415,
+      "MSE": 0.13358495483521485
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.264478716557717,
+      "MSE": 0.13340959809375344
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.264517070239212,
+      "MSE": 0.13340107632510662
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.26449305744018586,
+      "MSE": 0.13342022282244725
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.32432464750390494,
+      "MSE": 0.12973701704421248
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.32400329457937743,
+      "MSE": 0.13003313160962887
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3243056308730566,
+      "MSE": 0.12975441526617268
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3243204534620224,
+      "MSE": 0.12974034097736994
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.32429028982464553,
+      "MSE": 0.12976419323529761
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4504034351715202,
+      "MSE": 0.11337954555154864
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4501072346322932,
+      "MSE": 0.1135241228921
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4503746848457867,
+      "MSE": 0.1134085329058297
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.45039958788920514,
+      "MSE": 0.11338142224691758
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4503386593620081,
+      "MSE": 0.11341099728324609
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3362153270498293,
+      "MSE": 0.12232071332043307
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3358983573535401,
+      "MSE": 0.12238683062040721
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.33615326629656156,
+      "MSE": 0.1223303417201457
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.33620672510177657,
+      "MSE": 0.12232200613696288
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3360992234737731,
+      "MSE": 0.12233818780953001
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.26572080043811813,
+      "MSE": 0.1342320493915799
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2654956193994233,
+      "MSE": 0.1343603284034181
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.26568408000236843,
+      "MSE": 0.13426865059596485
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2657188340832385,
+      "MSE": 0.13423349381507146
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2656791775921364,
+      "MSE": 0.1342620876385114
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4149096827404961,
+      "MSE": 0.11894035616156576
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.41470691513238317,
+      "MSE": 0.11913924278000736
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4148202152999963,
+      "MSE": 0.11897980624033365
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.41490711454070406,
+      "MSE": 0.118942797889188
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.41486809992996876,
+      "MSE": 0.11897947665098642
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.47130498381434355,
+      "MSE": 0.10684254176499586
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4712621958093466,
+      "MSE": 0.10685659340618427
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4714403562012754,
+      "MSE": 0.10682277571333855
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.47129948213600464,
+      "MSE": 0.10684342746783819
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4712835750312255,
+      "MSE": 0.10684598842983944
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.21012248892271929,
+      "MSE": 0.1318245612754191
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.210050876831656,
+      "MSE": 0.1318543637659783
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.21003954107656234,
+      "MSE": 0.13183578927482875
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.21011899522913874,
+      "MSE": 0.13182531405377315
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.21007576340408432,
+      "MSE": 0.13183459353906454
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.12366439456351436,
+      "MSE": 0.13627786227813615
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.12368594963165012,
+      "MSE": 0.1362747276837605
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.12361451579881892,
+      "MSE": 0.13628267192834337
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.12366319997546663,
+      "MSE": 0.1362780351852897
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.12365585052223167,
+      "MSE": 0.13627909382823314
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.1399802987873101,
+      "MSE": 0.13575711827318215
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.1400917795648519,
+      "MSE": 0.13578339849518883
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.13990721543373694,
+      "MSE": 0.13576782756781583
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.13998047023000246,
+      "MSE": 0.13575759260897968
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.13998337780076692,
+      "MSE": 0.13576830141365018
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3220007630074065,
+      "MSE": 0.13198118914563514
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3217812126117007,
+      "MSE": 0.13232105296128452
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.32202346908558116,
+      "MSE": 0.13197316519102986
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3219977350384147,
+      "MSE": 0.1319852119982035
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3219892098920413,
+      "MSE": 0.1319965152020554
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2903789324334115,
+      "MSE": 0.13584871460292797
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2896018307770512,
+      "MSE": 0.1362634132465215
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.29037967495078365,
+      "MSE": 0.1358322889604369
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2903718596177324,
+      "MSE": 0.13585318088087098
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2903517466308962,
+      "MSE": 0.13586587873456418
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.25558467576217364,
+      "MSE": 0.12847840561147159
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.25564808595359423,
+      "MSE": 0.1284797437662049
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.255511139799145,
+      "MSE": 0.1284876035776374
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.25557916743872994,
+      "MSE": 0.12847895305971385
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2554288075552487,
+      "MSE": 0.12849390217333817
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2289165893460101,
+      "MSE": 0.14067799007896442
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.22865113731377829,
+      "MSE": 0.1412307429124622
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.228911919526902,
+      "MSE": 0.14073360105099783
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.22891419466236504,
+      "MSE": 0.1406832599070996
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.22888887038942932,
+      "MSE": 0.14073850428023527
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.15295223149977438,
+      "MSE": 0.13733617630507364
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.1527319705587539,
+      "MSE": 0.13736452957817977
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.15293962048822707,
+      "MSE": 0.1373538827421475
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.15295040112347483,
+      "MSE": 0.13733702764240338
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.15290590414787072,
+      "MSE": 0.13735735635444568
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.25729820091846434,
+      "MSE": 0.13087453427076978
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2571549513563434,
+      "MSE": 0.13094346268619703
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.25732450500825604,
+      "MSE": 0.1308775513892239
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2572907439421671,
+      "MSE": 0.13087604805103215
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2572581357795236,
+      "MSE": 0.13088266783078362
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.35213797772198063,
+      "MSE": 0.12749086067895882
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.35161873681693545,
+      "MSE": 0.12781423726866356
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.35217453852091174,
+      "MSE": 0.1274713491909838
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.35213258081780563,
+      "MSE": 0.127493905495554
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3521675386315186,
+      "MSE": 0.12747415029305634
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.18705838770131555,
+      "MSE": 0.13277792456697143
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.18705962785026856,
+      "MSE": 0.13279130025560903
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.18701466573598813,
+      "MSE": 0.13278532960513661
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.18705536688738864,
+      "MSE": 0.13277831522527778
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.18699000508339866,
+      "MSE": 0.13278674424672038
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3192913201684587,
+      "MSE": 0.1250681831925746
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.31948990995419574,
+      "MSE": 0.12508553806588976
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3192875405472577,
+      "MSE": 0.1250746403497145
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.31929026858484355,
+      "MSE": 0.12506867301797084
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3192771810395165,
+      "MSE": 0.12507465192186146
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.36389372487484645,
+      "MSE": 0.11937726010864344
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3637558319909118,
+      "MSE": 0.11940338407871716
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3639173155461512,
+      "MSE": 0.11937949624859646
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3638907796894036,
+      "MSE": 0.11937747900304774
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3638345015354946,
+      "MSE": 0.1193817102231198
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3087482617965653,
+      "MSE": 0.12589684279220092
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.308252999717323,
+      "MSE": 0.12602595072034578
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.30874963557361756,
+      "MSE": 0.12590843512226196
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.30873947886940445,
+      "MSE": 0.12589849183352086
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3085960325333878,
+      "MSE": 0.12592542470260656
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3697814580409592,
+      "MSE": 0.12183795037173566
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3695198094430463,
+      "MSE": 0.12192620692915071
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3697616995115741,
+      "MSE": 0.12185169748834186
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3697761229538806,
+      "MSE": 0.12183919428026434
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.36971043108480256,
+      "MSE": 0.12185448019675751
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.22246211108219113,
+      "MSE": 0.13767679503942007
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2223051832646006,
+      "MSE": 0.1378986739643025
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.22250056726963693,
+      "MSE": 0.13770829435216791
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.22245615215145648,
+      "MSE": 0.13767963343419046
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2223818459382047,
+      "MSE": 0.13771498910205737
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16005682369208454,
+      "MSE": 0.14264568935946667
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.1600485577594574,
+      "MSE": 0.14267477051635424
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.1600546402463097,
+      "MSE": 0.14265365417382062
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.1600578630044063,
+      "MSE": 0.14264604023912725
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16006553421691647,
+      "MSE": 0.14264867587612098
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.32641944552099184,
+      "MSE": 0.12776384971258264
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.3261974896406782,
+      "MSE": 0.12781908558429142
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.32640922491431074,
+      "MSE": 0.12777366506544835
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.3264151823454206,
+      "MSE": 0.12776445189282282
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.3264312306972613,
+      "MSE": 0.127762186258427
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.10625642471279269,
+      "MSE": 0.14944142216397044
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.10612716575165847,
+      "MSE": 0.14948339582102918
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.10620366486117074,
+      "MSE": 0.1494726605363134
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.10625380430546515,
+      "MSE": 0.1494425045790369
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.10618341793558071,
+      "MSE": 0.14947133800157747
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16334769405234748,
+      "MSE": 0.14863731469975638
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16321951765700501,
+      "MSE": 0.1486804053571973
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16312864893738496,
+      "MSE": 0.14869500529699367
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16334095899857706,
+      "MSE": 0.14863918259818604
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16311960881987392,
+      "MSE": 0.14870039301461058
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11920194147135635,
+      "MSE": 0.3795999147363306
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11926035416895428,
+      "MSE": 0.3795827460604135
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11898658959370764,
+      "MSE": 0.3796468914492455
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11920601095839922,
+      "MSE": 0.37959893120613203
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11901244500965558,
+      "MSE": 0.3796457088365216
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.08809833823968784,
+      "MSE": 0.43613378526158436
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.08816340704682951,
+      "MSE": 0.4363722837289121
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.0881128015797313,
+      "MSE": 0.43601177851501394
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.08809858771416268,
+      "MSE": 0.43614288418044955
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.08809716590328859,
+      "MSE": 0.43609237014327534
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.18074069939979423,
+      "MSE": 0.45785681567780917
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.18075955547164083,
+      "MSE": 0.45790863291535616
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.18076574523590483,
+      "MSE": 0.4578664920141249
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.18074281661307282,
+      "MSE": 0.4578567051632587
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.18078755783515696,
+      "MSE": 0.4578544001338005
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11991970549929411,
+      "MSE": 0.39177137385059435
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11988536203332101,
+      "MSE": 0.39181946156505204
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11982995773250792,
+      "MSE": 0.39183569935136153
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11992254511252559,
+      "MSE": 0.39176893887270847
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11989161686954931,
+      "MSE": 0.3917953716763439
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.10083580844716254,
+      "MSE": 0.4376798198546864
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.10078309469942665,
+      "MSE": 0.43794538123634236
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.10081871148589724,
+      "MSE": 0.43770253327632025
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.10083781146768375,
+      "MSE": 0.43768541240351655
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.10084460600367291,
+      "MSE": 0.4377044460400047
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.1964452819842203,
+      "MSE": 0.36231780480914366
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.19645705961156182,
+      "MSE": 0.3623077718270633
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.1961447984605056,
+      "MSE": 0.36234765344688463
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.19644973208928773,
+      "MSE": 0.36231784864297667
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.19631157810955302,
+      "MSE": 0.362317045387587
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.16923707464606125,
+      "MSE": 0.4851189766023621
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.16874177345694297,
+      "MSE": 0.48636792843591636
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.16923599975923498,
+      "MSE": 0.48512975376783785
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.16923272096259837,
+      "MSE": 0.48513630200336105
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.16924951823242904,
+      "MSE": 0.4850693722452476
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.3442568504909881,
+      "MSE": 0.17499857375616176
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.3442752130499975,
+      "MSE": 0.17486781047928954
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.3444589697343842,
+      "MSE": 0.1748061376419132
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.34425217283501747,
+      "MSE": 0.17500189763770377
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.34437246578897396,
+      "MSE": 0.17491588668391286
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2798556348787348,
+      "MSE": 0.27205355125225533
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2798863466128928,
+      "MSE": 0.2718918269311619
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.28002862412369683,
+      "MSE": 0.27184239856322934
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2798515188779783,
+      "MSE": 0.2720573850274258
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2799996968515631,
+      "MSE": 0.27191768868230387
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.21979602012581007,
+      "MSE": 0.32471064180867026
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.21979779026129495,
+      "MSE": 0.32459797135787366
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2197543259714651,
+      "MSE": 0.32462532982210285
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.21979747655055296,
+      "MSE": 0.32471274372543396
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.21975510430261008,
+      "MSE": 0.3246544719814085
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.21851314017292842,
+      "MSE": 0.1516994135071054
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.21810702675031898,
+      "MSE": 0.1513561272016239
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.21841754950319198,
+      "MSE": 0.15182773291791504
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.21850680289130822,
+      "MSE": 0.15169211922251327
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.21860346291133106,
+      "MSE": 0.1518045906608602
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.11668363713057815,
+      "MSE": 0.193818366258634
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.11662579859714235,
+      "MSE": 0.19378320693799006
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.1168275924046011,
+      "MSE": 0.1938558251297194
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.11668170737832016,
+      "MSE": 0.19381401583169047
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.11670524208038988,
+      "MSE": 0.193867720307167
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.08788567539721164,
+      "MSE": 0.15248150219666315
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.0878435210439512,
+      "MSE": 0.1524083250900641
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.08803731710847763,
+      "MSE": 0.152451095751978
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.0878810770956064,
+      "MSE": 0.15248117251493218
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.08799749786947564,
+      "MSE": 0.15248994695845286
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.12984064615085325,
+      "MSE": 0.4340023993136057
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.12988171079792615,
+      "MSE": 0.4340157756326583
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.12945149554130805,
+      "MSE": 0.43419815680510937
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.12984179147687988,
+      "MSE": 0.43399934389297146
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1298015680597063,
+      "MSE": 0.43410205469408925
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.15699390260928295,
+      "MSE": 0.41616864976271706
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.15704141319665837,
+      "MSE": 0.4161730630498301
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.15686982059202548,
+      "MSE": 0.4161900860786341
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.15699752857947263,
+      "MSE": 0.41616829127581667
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1568989026210775,
+      "MSE": 0.416178214687832
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.26119806963476117,
+      "MSE": 0.4391947712735403
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2612232757594066,
+      "MSE": 0.43919446441089594
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.26123389388610224,
+      "MSE": 0.440552158105069
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2611947121745856,
+      "MSE": 0.4391785103908821
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.26132788144474456,
+      "MSE": 0.4398536569690548
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.22271194992862958,
+      "MSE": 0.4106743884850756
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2226922949712273,
+      "MSE": 0.41067087139079544
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.22248190243469163,
+      "MSE": 0.41111701015428725
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2227140816502467,
+      "MSE": 0.41066916242760276
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.22254744641838908,
+      "MSE": 0.4110527350290631
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.14890936888083436,
+      "MSE": 0.4234169113969836
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1488931948814742,
+      "MSE": 0.4234170362109733
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.14869132293624995,
+      "MSE": 0.42377339533956443
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1489131959875386,
+      "MSE": 0.42341222647593546
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.14879342910171325,
+      "MSE": 0.42355736248720893
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.13896476101389713,
+      "MSE": 0.4931705710907669
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1389384545533232,
+      "MSE": 0.4932235911259036
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1389925352595617,
+      "MSE": 0.49315285208387094
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.13896787378265776,
+      "MSE": 0.4931680742382411
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.13900046516404055,
+      "MSE": 0.49314173600632044
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23423990737640643,
+      "MSE": 0.4873272101172596
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2343658929444103,
+      "MSE": 0.4875537959331544
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2342620064840922,
+      "MSE": 0.4873238864730555
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23423956242043886,
+      "MSE": 0.4873305686374172
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23424111898410768,
+      "MSE": 0.48731500420355717
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23728331204410635,
+      "MSE": 0.42504918332090874
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23725115044919662,
+      "MSE": 0.4251376742972734
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23701860663930252,
+      "MSE": 0.426009963697788
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.237286238511957,
+      "MSE": 0.4250375647857876
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23709759991133048,
+      "MSE": 0.4257596162191069
+    },
+    {
+      "seed": 1024,
+      "arm": "K",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.14606456864428766,
+      "MSE": 0.4936963037771898
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1461130338550851,
+      "MSE": 0.4937442811033149
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1460645110050486,
+      "MSE": 0.4937002968046616
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.14607495617477534,
+      "MSE": 0.4936933705637655
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.14613843245865935,
+      "MSE": 0.49367542458373087
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.26475927578172687,
+      "MSE": 0.13420609145944712
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.26456934868284254,
+      "MSE": 0.1343980195845842
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.26469921184904294,
+      "MSE": 0.13424379391213298
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2647635944951325,
+      "MSE": 0.13420155006346574
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2647497374123502,
+      "MSE": 0.13421608187988604
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.31474015767939617,
+      "MSE": 0.13405417690117408
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3141410165637584,
+      "MSE": 0.1344080562390726
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3146113727515038,
+      "MSE": 0.13413556884269132
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.31474986088894374,
+      "MSE": 0.1340464777782714
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.31471229477221485,
+      "MSE": 0.13407625742408935
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4634176372474163,
+      "MSE": 0.11107477836395088
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4631635987071839,
+      "MSE": 0.11117018745766644
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4633800668125116,
+      "MSE": 0.1110864018175033
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4634239428163338,
+      "MSE": 0.1110721832165079
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.46343905521751033,
+      "MSE": 0.11106595252226313
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3322472932456947,
+      "MSE": 0.1218758377073736
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.33229041890694805,
+      "MSE": 0.12187425676939438
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.33223481190464393,
+      "MSE": 0.1218789776525025
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3322515024955783,
+      "MSE": 0.12187535316231309
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3322652907655054,
+      "MSE": 0.1218737691044556
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.264238918456112,
+      "MSE": 0.13236454481816487
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.26398932177453804,
+      "MSE": 0.13250784157049356
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.26421883635843524,
+      "MSE": 0.13238806509184442
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.26424473586119973,
+      "MSE": 0.1323612863203475
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.26423154849424013,
+      "MSE": 0.13236866500523556
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.40516172486193025,
+      "MSE": 0.12087018950583532
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4044990116714927,
+      "MSE": 0.12111447872579316
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4049277345342394,
+      "MSE": 0.1209534470586783
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4051733932155643,
+      "MSE": 0.12086397713668534
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.40514543071986053,
+      "MSE": 0.12087885987442762
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4745036923258619,
+      "MSE": 0.10660622679404502
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.47442055732280075,
+      "MSE": 0.10662287304320708
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.47452290370509864,
+      "MSE": 0.1065997267615266
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4745110534388205,
+      "MSE": 0.10660465096801541
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4745732937218096,
+      "MSE": 0.10659131080370195
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2007924543316521,
+      "MSE": 0.13334491710569557
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2008140185083218,
+      "MSE": 0.13337520631792898
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.20083648347455318,
+      "MSE": 0.13334259611663393
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2007921392282483,
+      "MSE": 0.13334415023643675
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.20079098516017158,
+      "MSE": 0.1333416325991904
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.1304251125132958,
+      "MSE": 0.13557061986206528
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.13047652125161224,
+      "MSE": 0.1355761840024449
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.1304458470940289,
+      "MSE": 0.13557183093623726
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.13042674160379322,
+      "MSE": 0.13557059637337615
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.13043400309732106,
+      "MSE": 0.13557050706819335
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.14381682470575674,
+      "MSE": 0.13454543451312648
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.14379360550903408,
+      "MSE": 0.1345529521170456
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.14380019589296397,
+      "MSE": 0.13454680678808947
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.14381550161842688,
+      "MSE": 0.13454526586749427
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.143809695179581,
+      "MSE": 0.1345445542317361
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.32844714018955384,
+      "MSE": 0.12734561765924138
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.32820757437520914,
+      "MSE": 0.12757598889166136
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.32832743151506444,
+      "MSE": 0.12739174887781585
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3284502820048704,
+      "MSE": 0.12734113695370117
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3284462464922891,
+      "MSE": 0.12734688921769818
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.28559744655222374,
+      "MSE": 0.1380482888857389
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.28507345764112035,
+      "MSE": 0.13841701714617824
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.28551600669322863,
+      "MSE": 0.13810442849106702
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2856020879793522,
+      "MSE": 0.13804047111668993
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2856044301902868,
+      "MSE": 0.1380365210467464
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.25674225117039745,
+      "MSE": 0.12879864648711586
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2568305557640694,
+      "MSE": 0.12879894400281647
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2568503590447325,
+      "MSE": 0.1287907552892652
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.25674841977658464,
+      "MSE": 0.1287981093584685
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.25678281044605694,
+      "MSE": 0.12879511931580476
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2507133351569674,
+      "MSE": 0.1337542795542119
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2503954486096292,
+      "MSE": 0.1339460582755603
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2505860736532568,
+      "MSE": 0.13379995491094257
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2507145226071386,
+      "MSE": 0.13375127876181309
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.250712321587886,
+      "MSE": 0.13375680811243146
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.14996197186230276,
+      "MSE": 0.13785124811172283
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.149818860593925,
+      "MSE": 0.13789002789854873
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.14996449628381317,
+      "MSE": 0.13784782391909509
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.14996741073229009,
+      "MSE": 0.13784934223642953
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.15000441997884323,
+      "MSE": 0.137836312237748
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2629660936373362,
+      "MSE": 0.12968563623889756
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2627159049685281,
+      "MSE": 0.12977027341354355
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2629297010901845,
+      "MSE": 0.12969387680140823
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2629742823514221,
+      "MSE": 0.1296834482808846
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.26299191973485336,
+      "MSE": 0.1296787317427108
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3571068326822105,
+      "MSE": 0.12516311138511346
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.35673593556881883,
+      "MSE": 0.12535898655907754
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.35714119166555525,
+      "MSE": 0.12517958498363463
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3571134258854053,
+      "MSE": 0.1251598180082132
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.35711409271240524,
+      "MSE": 0.12515948463819562
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.1825545451021637,
+      "MSE": 0.13534386208119925
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.18248747666704965,
+      "MSE": 0.1354245800804523
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.18255134667723205,
+      "MSE": 0.1353537311999999
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.18256084783175044,
+      "MSE": 0.13534154744145319
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.1825770790871945,
+      "MSE": 0.13533557704206078
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3201441778380837,
+      "MSE": 0.1248323402121087
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3200589930630044,
+      "MSE": 0.12487601190232038
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3201545560293609,
+      "MSE": 0.12483496337639584
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3201445676269094,
+      "MSE": 0.1248312884000825
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3201453550093685,
+      "MSE": 0.1248290426932471
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.36042913232381407,
+      "MSE": 0.11955051897267202
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3604247002687349,
+      "MSE": 0.11956043519274596
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.36038792963878213,
+      "MSE": 0.11955817495798295
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.36042985417156437,
+      "MSE": 0.11955061760639578
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.36043411338768633,
+      "MSE": 0.11955131240892328
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2995926168243737,
+      "MSE": 0.12583955152895568
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.29930528469326245,
+      "MSE": 0.12591324474149873
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2995778207718604,
+      "MSE": 0.1258453745432112
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.29960520283667674,
+      "MSE": 0.12583733906683076
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.29964125424403804,
+      "MSE": 0.12583100177000325
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3802132901197413,
+      "MSE": 0.12118965372506964
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3800327382844145,
+      "MSE": 0.12125410082651472
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3801714773581692,
+      "MSE": 0.12120580666571958
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3802224114798359,
+      "MSE": 0.1211863097620991
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3802239301189143,
+      "MSE": 0.12118575281575653
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.22239074302771075,
+      "MSE": 0.14044584194915619
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.22195419354449022,
+      "MSE": 0.1408424988644197
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.22239216927628144,
+      "MSE": 0.14051251644092408
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.22239863097568044,
+      "MSE": 0.1404385634499136
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2223738825458144,
+      "MSE": 0.14046138025478416
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16664715255530493,
+      "MSE": 0.14100931664711044
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16656425818880846,
+      "MSE": 0.14104724039171695
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16664181196922098,
+      "MSE": 0.1410122685714298
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16664305743630708,
+      "MSE": 0.14100883819709725
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16662481835477455,
+      "MSE": 0.14100674053824594
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.32314338820043165,
+      "MSE": 0.12799671331564508
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.32289323069010567,
+      "MSE": 0.12805663451699087
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.32318337724144064,
+      "MSE": 0.12799569084032755
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.32315363402473596,
+      "MSE": 0.12799499992361574
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.3231971134150184,
+      "MSE": 0.12798773411480988
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.09911953245773726,
+      "MSE": 0.15241203134895043
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.09909651835289011,
+      "MSE": 0.15246400126175003
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.09905650329903283,
+      "MSE": 0.15242180091904534
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.09911118613176483,
+      "MSE": 0.15241106562925788
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.0990679380427212,
+      "MSE": 0.1524060976961431
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16093662129321729,
+      "MSE": 0.14828486594815762
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16079218434918624,
+      "MSE": 0.1483233811273216
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16097435213308037,
+      "MSE": 0.14827743330656293
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.1609460881500788,
+      "MSE": 0.14828213860331024
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16098225674591493,
+      "MSE": 0.14827170489216362
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11851845661431669,
+      "MSE": 0.3767456960093809
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11858814689322952,
+      "MSE": 0.3767174934356556
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.1185253654153918,
+      "MSE": 0.37674101638860363
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11851590532996376,
+      "MSE": 0.3767464139786782
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11852069531207293,
+      "MSE": 0.37674506647339895
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.10182743809119843,
+      "MSE": 0.44244707804817235
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.10191637720478414,
+      "MSE": 0.44253014873943824
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.101851894764622,
+      "MSE": 0.4424669818306677
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.10182015570710501,
+      "MSE": 0.4424473944962547
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.10177573411661933,
+      "MSE": 0.4424493485853978
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.17631362416740845,
+      "MSE": 0.45587609351828806
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.17632191321996823,
+      "MSE": 0.45592204718836876
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.17627705791187445,
+      "MSE": 0.45590276365990556
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.17630789337728037,
+      "MSE": 0.4558779984157439
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.1762650197985383,
+      "MSE": 0.45589217250076447
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11922251984055764,
+      "MSE": 0.39001817062471494
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11928758749587522,
+      "MSE": 0.3900249740722694
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11920224703131647,
+      "MSE": 0.3900356027399652
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11921765659977561,
+      "MSE": 0.39002148011292237
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11923209157473691,
+      "MSE": 0.39001164752451245
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11662421375217534,
+      "MSE": 0.4278835505983841
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11675217186763867,
+      "MSE": 0.42843301777449366
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11671270687894314,
+      "MSE": 0.4280858914495984
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11661936603413622,
+      "MSE": 0.42786996077533795
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11667038758234838,
+      "MSE": 0.4280146822718537
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.19077093024701197,
+      "MSE": 0.3628046744733924
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.19097915519863726,
+      "MSE": 0.3627790344184653
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.19076734505988635,
+      "MSE": 0.36280555113159796
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.19076494955985296,
+      "MSE": 0.36280505741698976
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.1907924392436913,
+      "MSE": 0.3628033202930477
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.17548652031542172,
+      "MSE": 0.4429400667219686
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.1746192909653659,
+      "MSE": 0.4450615591292305
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.17518494005794769,
+      "MSE": 0.44365317089147366
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.1754971120449046,
+      "MSE": 0.44291403641731586
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.17536777552597102,
+      "MSE": 0.44323076644798454
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.32848974460972036,
+      "MSE": 0.13591900156767908
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.3279738313874012,
+      "MSE": 0.13566120842252052
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.3283068099668212,
+      "MSE": 0.13580246858694323
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.32850046331881594,
+      "MSE": 0.13592509000242178
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.3283397503999373,
+      "MSE": 0.13583545878040493
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2985546618028381,
+      "MSE": 0.23052840816068443
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2982536177435381,
+      "MSE": 0.22973077945861436
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2984888929353035,
+      "MSE": 0.23021384740028225
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2985611292990775,
+      "MSE": 0.23054195483586476
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2984725994984716,
+      "MSE": 0.23035998207693234
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.20953756090772474,
+      "MSE": 0.2197327940042211
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.20968809409375533,
+      "MSE": 0.22052765239586877
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2095281803539414,
+      "MSE": 0.2197168519981239
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.20953449467509247,
+      "MSE": 0.21969862103783755
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.20953258075665349,
+      "MSE": 0.2196773621303838
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2328245501702642,
+      "MSE": 0.1470239116433416
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.23200970288509876,
+      "MSE": 0.14679293713769223
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.23238051073194615,
+      "MSE": 0.14690549493054775
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.23283965722298175,
+      "MSE": 0.14702763031798266
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2326626980621323,
+      "MSE": 0.14698485529158223
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.12514101313427162,
+      "MSE": 0.18350680123972363
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.12509324514141376,
+      "MSE": 0.18337770620341962
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.12514818777336886,
+      "MSE": 0.18347749675155428
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.12514403242858754,
+      "MSE": 0.18351124006499625
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.12513087324608832,
+      "MSE": 0.18349203825239147
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.0920777148357639,
+      "MSE": 0.1621963994353449
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.09220920617584936,
+      "MSE": 0.16208898567390687
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.0921485343283359,
+      "MSE": 0.16211622473393503
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.09207795704821771,
+      "MSE": 0.16219666451681802
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.09207751175814241,
+      "MSE": 0.16219618682885198
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1275149278353752,
+      "MSE": 0.4301035236921853
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.12758138586956125,
+      "MSE": 0.4300516743098429
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.12747468684846058,
+      "MSE": 0.4301412142468856
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.12751661874900716,
+      "MSE": 0.43010717196993276
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.12752015414837922,
+      "MSE": 0.43011487697594947
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1533299228930376,
+      "MSE": 0.4196217023691955
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.15329354900509176,
+      "MSE": 0.41958721155567996
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.15335639218905972,
+      "MSE": 0.4196240262797698
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.15333022036864855,
+      "MSE": 0.41962471140436725
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.15333076173639149,
+      "MSE": 0.4196306215475236
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.256095721676116,
+      "MSE": 0.41979466214055167
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.25568536433028644,
+      "MSE": 0.41978496896458306
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.25611485166760495,
+      "MSE": 0.4198426521603708
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2561083485236475,
+      "MSE": 0.4198014283933305
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.25604292643227233,
+      "MSE": 0.4197665535224593
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2277224100375698,
+      "MSE": 0.4106029652050924
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.22771103771901044,
+      "MSE": 0.4104450093182682
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2276937934731811,
+      "MSE": 0.4106385084285122
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.22772310255181888,
+      "MSE": 0.41061073149018856
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2277255339176881,
+      "MSE": 0.410639847475461
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.15166387132357714,
+      "MSE": 0.4186996657529371
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.15169452095030375,
+      "MSE": 0.4186507309133865
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.15165239258586172,
+      "MSE": 0.4187090182579599
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1516621065155279,
+      "MSE": 0.4187024738639874
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.15166569097461435,
+      "MSE": 0.4186967481755927
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1412136887244162,
+      "MSE": 0.4699990716391905
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.14112271796766035,
+      "MSE": 0.4703280554882391
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1412288473746473,
+      "MSE": 0.4700847503145401
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1412097530561302,
+      "MSE": 0.46998873761039317
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.14122128889716745,
+      "MSE": 0.4700191340634974
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.24497169921913647,
+      "MSE": 0.47892347794006557
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.24494046832562533,
+      "MSE": 0.4792177256762469
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.24499195752167702,
+      "MSE": 0.4789651979276884
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.24497024091606373,
+      "MSE": 0.47891867388161563
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.24497107120716252,
+      "MSE": 0.47892140267445726
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2384817152862451,
+      "MSE": 0.4188814527949844
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23851874316395533,
+      "MSE": 0.4187304789337255
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23842111722150916,
+      "MSE": 0.41894223813991344
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23847598061482575,
+      "MSE": 0.418892814613385
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23846564908313764,
+      "MSE": 0.4189132226076192
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.14946371877549083,
+      "MSE": 0.4600040897831607
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.14991427906060878,
+      "MSE": 0.4605147323137896
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.14981613929146986,
+      "MSE": 0.4602024417820029
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.14944808141283264,
+      "MSE": 0.45999131800662874
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1495895595968102,
+      "MSE": 0.46010744397770237
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.25003744682443213,
+      "MSE": 0.13297555654578014
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2495913516043875,
+      "MSE": 0.1331190213278858
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2499741671170832,
+      "MSE": 0.13299783880318752
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.25004301840739956,
+      "MSE": 0.1329736841337484
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-001",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2500587412406578,
+      "MSE": 0.13296839279760084
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3307927838309108,
+      "MSE": 0.131107043100429
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3305434725373914,
+      "MSE": 0.1315545807975882
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3308449834354369,
+      "MSE": 0.13117276444108444
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.330797054334363,
+      "MSE": 0.1311013724634405
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-002",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3307976008051393,
+      "MSE": 0.13110064626322526
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.46385680164075505,
+      "MSE": 0.10844269341516309
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4637794751132054,
+      "MSE": 0.10847982829917596
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.46392222442483194,
+      "MSE": 0.10843569869499611
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4638583138583485,
+      "MSE": 0.10844245197431893
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-003",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.4638781546299628,
+      "MSE": 0.10843931398181957
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3255230146576343,
+      "MSE": 0.12262401444663633
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3253494819880159,
+      "MSE": 0.12263298209658083
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.325715390459974,
+      "MSE": 0.12260799528216143
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.32553511578686156,
+      "MSE": 0.1226230604530165
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-005",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3257810916080884,
+      "MSE": 0.12260375380903185
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2659528209721334,
+      "MSE": 0.13100364325110112
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.265821901776823,
+      "MSE": 0.1311356722666248
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.265900134529276,
+      "MSE": 0.13101048670075283
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.26595369847010353,
+      "MSE": 0.1310018707503062
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-007",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.26595855219515496,
+      "MSE": 0.13099176191046744
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.41467127873086784,
+      "MSE": 0.11783336247544184
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.41403647398915117,
+      "MSE": 0.1180699220085601
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.41447274921334404,
+      "MSE": 0.11787835419747118
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.41467870465655804,
+      "MSE": 0.11783044578071213
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-008",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.41476726101178063,
+      "MSE": 0.11779555940652076
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.47697130889563427,
+      "MSE": 0.10612006537911839
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.47702319873184784,
+      "MSE": 0.10612967422386609
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.47698638400468246,
+      "MSE": 0.1061190783474877
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.47697316354899133,
+      "MSE": 0.10611951598767462
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-009",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.47697973767182644,
+      "MSE": 0.10611756015980384
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2074634858156368,
+      "MSE": 0.1316974036003876
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.20742201303883126,
+      "MSE": 0.13172128935967395
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.20750809282240326,
+      "MSE": 0.1316945628086677
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.20746770603002135,
+      "MSE": 0.13169678155649062
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-010",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2075199025044759,
+      "MSE": 0.13168905356960184
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.12555544075182445,
+      "MSE": 0.13604913003798183
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.12540316189324413,
+      "MSE": 0.1360636485578732
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.12546487366777265,
+      "MSE": 0.13605549947439483
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.12555705551012605,
+      "MSE": 0.1360490553446292
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-011",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.12560154707363216,
+      "MSE": 0.1360471569378509
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.1460273884259281,
+      "MSE": 0.13624319196818455
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.14622548855697623,
+      "MSE": 0.13631233101715107
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.14608058145305325,
+      "MSE": 0.13624144025466114
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.14602955103976106,
+      "MSE": 0.13624146044924396
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-012",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.1460499872665925,
+      "MSE": 0.13622490527016995
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.31334501471248205,
+      "MSE": 0.12996108538931347
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.312591638981156,
+      "MSE": 0.13034322005687157
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.31322459243898765,
+      "MSE": 0.13003020319145459
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3133497089353627,
+      "MSE": 0.1299570455143814
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-013",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.31334562682948036,
+      "MSE": 0.12996055883044058
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.29218833729222415,
+      "MSE": 0.13492134591631674
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.29133583887633224,
+      "MSE": 0.13535610700335504
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.29198580817029374,
+      "MSE": 0.13499233833365817
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2921958266429035,
+      "MSE": 0.13491645829022564
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-014",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.29223033981057417,
+      "MSE": 0.13489391119928823
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.24999655743293625,
+      "MSE": 0.12912936825428473
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.24999408118424213,
+      "MSE": 0.1291384087761634
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.250114687083876,
+      "MSE": 0.12912058792634867
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2500012855080872,
+      "MSE": 0.12912900350284348
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-015",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2501164575183286,
+      "MSE": 0.12912019388494808
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2295479428400967,
+      "MSE": 0.1359564268634577
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.22887383597739744,
+      "MSE": 0.1363392922599301
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.22943734919348652,
+      "MSE": 0.13599347150338106
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.22955900145170674,
+      "MSE": 0.1359516168534006
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-016",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.22959932071053532,
+      "MSE": 0.13593407690801637
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.1453561628364032,
+      "MSE": 0.13707849245257947
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.1451384199363661,
+      "MSE": 0.13712651743385548
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.14525031818496872,
+      "MSE": 0.13707740141854152
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.14535691198187103,
+      "MSE": 0.13707731923430966
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-018",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.14536507592467063,
+      "MSE": 0.13706383712103862
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2514352858206793,
+      "MSE": 0.13004412321874606
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2514587511297971,
+      "MSE": 0.13007158711573097
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.25144800133043027,
+      "MSE": 0.13004477840693424
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2514393635971709,
+      "MSE": 0.13004338925916986
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-019",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2514724809438434,
+      "MSE": 0.13003741659767826
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3504155046505998,
+      "MSE": 0.12997518769654595
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3489476539554649,
+      "MSE": 0.1306485066180488
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.35002385140519665,
+      "MSE": 0.13014853111143967
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3504278938305162,
+      "MSE": 0.12996845223002207
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-020",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.350351469188775,
+      "MSE": 0.13000997655961383
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.1773099010166344,
+      "MSE": 0.13352129637393015
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.17712564084603877,
+      "MSE": 0.13355379997194833
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.17735432027792505,
+      "MSE": 0.13352070180468517
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.17731796047813253,
+      "MSE": 0.13352054328010302
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-021",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.17751567600906357,
+      "MSE": 0.13350209029045437
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3136008497584546,
+      "MSE": 0.12474833454415633
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3136105699460771,
+      "MSE": 0.12476233067628492
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3136005355322542,
+      "MSE": 0.12474696904340687
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.313600954735744,
+      "MSE": 0.12474807526172738
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-022",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.31360119532633496,
+      "MSE": 0.12474307369127914
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3608317412239528,
+      "MSE": 0.11923392744301933
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3609678701174574,
+      "MSE": 0.11922408383989287
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.360920753356434,
+      "MSE": 0.11922851981055756
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3608353036882069,
+      "MSE": 0.11923368756523978
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-023",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3609223994233755,
+      "MSE": 0.11922795829900883
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3063282630078808,
+      "MSE": 0.12566981184923484
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3061446039850785,
+      "MSE": 0.12573605729956433
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.30633599863738137,
+      "MSE": 0.1256659812078241
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.30633274038126695,
+      "MSE": 0.12566856584358418
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-024",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3063861283462461,
+      "MSE": 0.1256536414712904
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3729842982236739,
+      "MSE": 0.12312587772259603
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.37261673243642474,
+      "MSE": 0.12330162910270351
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3730242556089836,
+      "MSE": 0.12312082225261115
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3729903598597744,
+      "MSE": 0.12312285791187517
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-025",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.3730479177769624,
+      "MSE": 0.12309404785320434
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.24089665345911532,
+      "MSE": 0.13545984176451661
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.24085237697196987,
+      "MSE": 0.1356901647166762
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.24092017233157953,
+      "MSE": 0.13547272438957375
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2408970219735625,
+      "MSE": 0.13545710597655009
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-026",
+      "story": "audiobook_5_2",
+      "blocks": 15,
+      "r": 0.2409002927409025,
+      "MSE": 0.1354291171103871
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16940934858937087,
+      "MSE": 0.1426167804741906
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.1694316887735457,
+      "MSE": 0.14267443698241827
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16937984784306137,
+      "MSE": 0.1426284266119557
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16940569728247262,
+      "MSE": 0.1426161993323567
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-043",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.16935080070101674,
+      "MSE": 0.1426076779469442
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.3296174644521906,
+      "MSE": 0.1273246125700738
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.32948863667393835,
+      "MSE": 0.12737593119075216
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.32956435512860655,
+      "MSE": 0.1273338698203194
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.32961889743135153,
+      "MSE": 0.12732383979949172
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-044",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.3296149254068086,
+      "MSE": 0.12732597558659223
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.10369585077856563,
+      "MSE": 0.15079082664468815
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.10358364509056303,
+      "MSE": 0.15084699914319136
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.10359929201577119,
+      "MSE": 0.1507999898110363
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.10369172509343867,
+      "MSE": 0.15079083099120857
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-045",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.1035950850687911,
+      "MSE": 0.15079118061481175
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.15644895806898523,
+      "MSE": 0.1479653965615865
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.1562635264669178,
+      "MSE": 0.14802182332730301
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.1565510200790758,
+      "MSE": 0.14795145780187127
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.1564567725905575,
+      "MSE": 0.14796385132708373
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-046",
+      "story": "podcast_15",
+      "blocks": 15,
+      "r": 0.15666092589561936,
+      "MSE": 0.14792326173621387
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.12236774535479625,
+      "MSE": 0.37728176253579143
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.12247634544026295,
+      "MSE": 0.37720371495163574
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.12240264808543166,
+      "MSE": 0.37722368320154587
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.12236735218512124,
+      "MSE": 0.37728294875287416
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-049",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.12237486039870313,
+      "MSE": 0.3772550191030014
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.08803442915178586,
+      "MSE": 0.4490624797445708
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.08796890486359875,
+      "MSE": 0.44924722509243176
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.08795630200755611,
+      "MSE": 0.44911428465068953
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.08803164576108978,
+      "MSE": 0.4490607245737467
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-051",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.08803011537343548,
+      "MSE": 0.44905976152687627
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.18053841652684346,
+      "MSE": 0.4562082251966756
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.18050206218491618,
+      "MSE": 0.45663983389838986
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.18043580800661024,
+      "MSE": 0.4563497718110005
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.18053787611484629,
+      "MSE": 0.4562043205568385
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-052",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.1805416504275217,
+      "MSE": 0.4562327864431606
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11639274644616954,
+      "MSE": 0.3932433566222283
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11652743032511463,
+      "MSE": 0.39322464344050984
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11643820892687756,
+      "MSE": 0.39321603488422063
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.11638738575894075,
+      "MSE": 0.39324579557503747
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-053",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.1164509184701441,
+      "MSE": 0.3932168088703021
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.10067687359862966,
+      "MSE": 0.42454032755510934
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.10095174919834524,
+      "MSE": 0.42492147280043163
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.10087911426197682,
+      "MSE": 0.42466105403419535
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.10066977136144895,
+      "MSE": 0.42453387684413424
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-054",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.10075462944829174,
+      "MSE": 0.4246114094984531
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.1956144125207866,
+      "MSE": 0.36209556925120273
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.19580371186754725,
+      "MSE": 0.36200935480091073
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.1956658392929579,
+      "MSE": 0.36204562487081554
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.1956091614356451,
+      "MSE": 0.36209836256060157
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-055",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.195675893005452,
+      "MSE": 0.36206281674371565
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.1804249487394897,
+      "MSE": 0.43565598144058487
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.18000613244731123,
+      "MSE": 0.4372730799204397
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.18022013079773283,
+      "MSE": 0.4362387779146033
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.1804322414332621,
+      "MSE": 0.4356412171669442
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-056",
+      "story": "podcast_21",
+      "blocks": 17,
+      "r": 0.18020284291184066,
+      "MSE": 0.43610175907469934
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.33129983937329416,
+      "MSE": 0.12988718321534812
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.33062843209286463,
+      "MSE": 0.1296488252010147
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.33098234567520696,
+      "MSE": 0.12976460536453266
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.3313086638408621,
+      "MSE": 0.12989134429913435
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-057",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.33113713331311706,
+      "MSE": 0.1298118786063671
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2770099862573399,
+      "MSE": 0.2700377500969901
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.27717349579070283,
+      "MSE": 0.2696790910004997
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.27702286462700404,
+      "MSE": 0.26990285324127805
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.27701021192871983,
+      "MSE": 0.27003880909951555
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-058",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2769950171109345,
+      "MSE": 0.26999850849944323
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2223955811733387,
+      "MSE": 0.23695147941622838
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.22230477343271549,
+      "MSE": 0.23798542882170318
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.22226083310695857,
+      "MSE": 0.23773483838635676
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2223960569072474,
+      "MSE": 0.23692837808597322
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-059",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.22237676159270475,
+      "MSE": 0.23765356309811922
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.22721766863355566,
+      "MSE": 0.1260796037095576
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.22693070883983693,
+      "MSE": 0.12623371984037188
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2271967854751013,
+      "MSE": 0.1260547718931526
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.22722451774975833,
+      "MSE": 0.12607535821547655
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-060",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.2272433645901883,
+      "MSE": 0.12606366521664267
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.13470480002410648,
+      "MSE": 0.1900457120010198
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.13468324414243854,
+      "MSE": 0.18931732559283293
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.13464122040378151,
+      "MSE": 0.18948785931824183
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.13470429967884975,
+      "MSE": 0.19005830315378922
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-061",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.13471816171662318,
+      "MSE": 0.18956278886733746
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.07849016841181049,
+      "MSE": 0.1601593534601109
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.07881315222137464,
+      "MSE": 0.15983980250871818
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.07874478521042291,
+      "MSE": 0.15989584378347904
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.07848671187428437,
+      "MSE": 0.16016369179887516
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-062",
+      "story": "audiobook_13_2",
+      "blocks": 14,
+      "r": 0.07854364231458168,
+      "MSE": 0.16009202802754285
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1317785493377579,
+      "MSE": 0.4390480524643898
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.13190882439904517,
+      "MSE": 0.43890494170821615
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.13167379338192767,
+      "MSE": 0.4390867282102189
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.13177554444474485,
+      "MSE": 0.4390546357530949
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-063",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.13180482780086517,
+      "MSE": 0.43898998621495056
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1696781634105905,
+      "MSE": 0.41772979204604505
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1699389251849612,
+      "MSE": 0.41765369496993754
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1697709557363522,
+      "MSE": 0.4177000113194485
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.16967055592757083,
+      "MSE": 0.4177329694754852
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-064",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.16975793480257206,
+      "MSE": 0.4176963933329037
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2565144342252476,
+      "MSE": 0.42312908952640915
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2560593145240071,
+      "MSE": 0.4230186202274914
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2566312082239362,
+      "MSE": 0.4230474426667046
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2565257029714122,
+      "MSE": 0.42313607597595815
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-065",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2562710325640747,
+      "MSE": 0.42298117637971844
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23795894069025003,
+      "MSE": 0.40829190792505243
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2378662876852599,
+      "MSE": 0.4081019826135374
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2377510552374953,
+      "MSE": 0.40825719449260495
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2379624340417665,
+      "MSE": 0.40829743729494505
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-066",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23793345073475738,
+      "MSE": 0.40825227903992434
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1417286960156959,
+      "MSE": 0.423629887062756
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.14192710797411423,
+      "MSE": 0.42360055623666953
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1417753752866244,
+      "MSE": 0.4236164179444601
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1417275283723361,
+      "MSE": 0.42363125463116813
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-067",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.14175541895136776,
+      "MSE": 0.4235953297861565
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.13300600461457696,
+      "MSE": 0.4448612369052638
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.13380821072489194,
+      "MSE": 0.4460172978217921
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.13358289261987358,
+      "MSE": 0.44576916603167854
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.13300102987406723,
+      "MSE": 0.44484480168268586
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-068",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1332575100064259,
+      "MSE": 0.44573915881259324
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2364613684426089,
+      "MSE": 0.475458943482286
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2364124701320061,
+      "MSE": 0.4758169591053283
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2364207500671643,
+      "MSE": 0.4755483082910585
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2364620179046317,
+      "MSE": 0.47545679319124196
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-069",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.2364540890401797,
+      "MSE": 0.47548146397904434
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23776624122504267,
+      "MSE": 0.4077257884569498
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23782904348392478,
+      "MSE": 0.4076860395698022
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23781440389251515,
+      "MSE": 0.40767498456955387
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23776324578273228,
+      "MSE": 0.40772796683303286
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-070",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.23785605577091928,
+      "MSE": 0.4076585888336528
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.16997291532186706,
+      "MSE": 0.5113903376658342
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.17025886215829686,
+      "MSE": 0.5129062942179528
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.17002560602043257,
+      "MSE": 0.5117743105496133
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.16997810912743805,
+      "MSE": 0.5113737760274278
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "subject": "sub-071",
+      "story": "podcast_30",
+      "blocks": 16,
+      "r": 0.1699136620963417,
+      "MSE": 0.5115796115485954
+    }
+  ],
+  "CPU_seconds": 23.692911456,
+  "elapsed_seconds": 23.877018868923187,
+  "peak_RSS_bytes": 812539904,
+  "new_expert_NN_calls": 0,
+  "new_optimizer_updates": 0,
+  "new_selection": false,
+  "independent_test": false,
+  "scientific_goal_achieved": false
+}

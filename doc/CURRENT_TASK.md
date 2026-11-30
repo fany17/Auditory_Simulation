@@ -1,4 +1,10 @@
-# 当前入口：SS07 D30已核验，D31实现与冻结准备
+# 当前入口：SS07 D31完成并独立核验，D32只读诊断接续
+
+2026-11-30：D31正式9fit/23580更新及15规则完成，真实EXIT0；独立复算915条TRAIN缓存统计、45状态和11280评分块通过，最大差7.73e−14。K/I/H平均r=0.231444736/0.231317857/0.231420751，三个seed均低于固定C=0.231533661，MSE亦较差。H>I但低于K/H0/H个人TRAIN均值，故无新增性能或历史贡献。[协调终验](../reports/pub_01/s03/incremental_continuity/reliability_fusion/run01/COORDINATOR_FINAL_REVIEW.md)。保留C，封存本次gate，不增加轮次或权重搜索。
+
+当前执行[D32具体决定](../reports/pub_01/s03/incremental_continuity/reliability_fusion/run01/COORDINATOR_NEXT_DECISION.md)：既有TRAIN缓存的目标梯度/人员权重/512与3840时间尺度诊断，0专家NN、0优化，不读VAL数组或求VAL梯度。源/预算/合成通过即执行，待真实诊断后再冻下一方法。goal ACTIVE，未完成SOTA/独立泛化/创新目标；无新数据、患者、旧测试或PR合并。
+
+# 历史入口（D31执行前）：SS07 D30已核验，D31实现与冻结准备
 
 2026-11-30：D30九条固定融合输出规则正式完成，0新fit，真实EXIT0；全部4512原单模型块完全一致。独立缓存/原目标复算6768混合块、735人表、75story行通过，最大误差2.11e−15。跨架构等权r=0.231533661，高于W=0.216585948、WW=0.223545712、TT=0.224720245，三个固定组合r均提高；C平均MSE0.235785952略低于WW0.235999739，但1024组合MSE反向。[协调独立结果](../reports/pub_01/s03/incremental_continuity/fixed_fusion_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。
 
