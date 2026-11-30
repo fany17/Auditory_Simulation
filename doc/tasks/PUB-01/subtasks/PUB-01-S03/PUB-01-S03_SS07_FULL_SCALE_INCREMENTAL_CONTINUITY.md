@@ -1,6 +1,6 @@
 # PUB-01-S03_SS07 — 全量强基线上的连续性增量研究
 
-> 2026-11-30最新：已完成真实OOF元数据/成本核算，选择[D33唯一来源留出矩阵](../../../../../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_DECISION.md)。既有D24 fold0全49人覆盖、85校准记录，复用三套T共享链；新W共享77/W个人14/T个人3固定轮数，297专家fit+18门控fit、正式16,948,959更新。HELD/IS校准来源及FULL/HELPER部署、C/TT/WW和历史干预完整呈现。当前IMPLEMENTATION_AUTHORIZED，代码/实际预算/必要工程核对通过即执行，尚无新fit启动。固定C开发r0.231533661保留，goal ACTIVE，旧测试/外部边界不变。
+> 2026-11-30 最新：D33 V03 已正式运行，代码 `8c2c327`，8 worker / 双 L40；协调实际核验首批 1,900 更新及全部进程身份。297 专家 + 18 门控、16,948,959 更新和完整 90 条评分仍按冻结方案。T 恢复准则失败保留且 resume 已禁用；仅从原冻结起点训练，中断须报协调，不自动恢复或重跑。[独立启动审阅](../../../../../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_LAUNCH_REVIEW.md)。当前无新完整性能结果，固定 C 开发 r=0.231533661 保留，goal ACTIVE，旧测试/外部边界不变。
 
 > 2026-11-30 D32完成：18固定状态/90目标行真实退出，K初始15关键项独立协方差复算最大差2.22e−16；45组TRAIN目标和r均改善，D31九项VAL却下降。没有MSE静态梯度范数主导或重汇总后方向翻转的证据，不据此改loss/人员权重训练。[D32终验](../../../../../reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。当前仅做[真正OOF分组与成本可行性](../../../../../reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/COORDINATOR_NEXT_DECISION.md)，核所有上游排除、每人覆盖、完整训练成本后再冻唯一矩阵；尚无新增fit/NN，固定C与旧结果保留。
 

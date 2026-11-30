@@ -1,8 +1,8 @@
-# 当前入口：D33单次来源留出融合，具体实现已授权
+# 当前入口：SS07 D33 V03 正式训练中
 
-2026-11-30：真实元数据可行性核算完成，选定唯一[D33具体矩阵](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_DECISION.md)。复用已核验D24 fold0共享T链，282条共享/220条个人TRAIN，85条校准覆盖全49人。新W共享77轮、W个人14轮、T个人3轮固定末轮，共297专家fit；同校准记录的HELD/IS输入各K/I/H三seed固定5轮，共18gate。两部署来源及固定C、同架构双seed和历史干预完整保留。正式优化上限16,948,959更新，工程成本单列。
+2026-11-30：D33 唯一矩阵已正式启动，代码 `8c2c327`、协议 V03 `504c963102480c46e73369b08b62810ac9cf71b8f31b3e95d427d5f684a804c2`。协调直接核验 2203 supervisor PID1742077 / UID1012 / startticks131229983，8 worker 身份及 4 CPU 绑定一致，首个快照合计 1,900 次更新、双 L40 各 99% 利用率，无正式失败。[独立启动审阅](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_LAUNCH_REVIEW.md)。
 
-原PUB接续代码、精确资源/缓存账本和必要工程；协调实际源一次核对通过即全矩阵执行，无需再等用户许可。当前状态IMPLEMENTATION_AUTHORIZED，尚未启动新拟合，不能把预算或smoke写成结果。D30固定C开发r=0.231533661仍为必须面对的强性能参考。旧test/外部、患者、新数据、服务器Git及自动合并PR边界不变，goal ACTIVE，未证实SOTA。
+原 PUB 继续原 `s03_source_held_reliability_20261130/input_v03` 队列，完整 297 专家 + 18 门控、正式 16,948,959 更新及 90 条评分规则。T 断点续训未通过，已在入口禁用；若中断需协调处理，禁止自动恢复、覆盖或重跑。原失败及 13 次工程更新保留。先看实际进程/计数，不因观察超时重启。当前无 D33 完整成绩；C=0.231533661 仍为开发强参考，goal ACTIVE，旧 test/外部/患者/自动合并 PR 边界不变。
 
 # 历史入口（D33决定前）：D32诊断完成；核算真实OOF校准可行性
 
