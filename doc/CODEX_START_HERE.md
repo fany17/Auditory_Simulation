@@ -1,4 +1,10 @@
-# 当前入口：SS07 D29 个人强对照正式训练中
+# 当前入口：D29已独立核验，执行D30固定融合诊断
+
+2026-11-30自动goal已恢复ACTIVE。D29全部147项完成，独立原始EEG复算147权重/2256块通过，最大r/MSE误差低于3.4e−16。个人Transformer开发r=0.214140595，高于共享起点0.182339940，但三个seed均低于个人Sea-Wave（均值0.216585948）；不宣称SOTA。[协调审阅](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/COORDINATOR_FINAL_REVIEW.md)。原D29队列已退出，不再启动。
+
+下一轮D30执行[具体协调决定](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/COORDINATOR_NEXT_DECISION.md)：既有个人Transformer/Sea-Wave固定等权混合，另有两类同架构双seed控制，共9条规则、同49人/752块；0拟合，不选择人群/权重/时移。先绑定实际源/预算并审阅，然后执行一次预测并复用所有规则。旧test/外部、患者、新数据、服务器Git和PR合并均关闭；原执行会话正在接管实现，尚无D30结果。294项L2-SP训练暂缓，持续目标未完成。
+
+# 历史入口（2026-11-19）：SS07 D29 个人强对照正式训练中
 
 2026-11-19，D29 已实际启动 49 人 × 3 seed 的个人 Transformer 适配。固定原强 FT+Ccap 起点、D27 的个人 TRAIN/VAL、512/hop6/B8、最多21轮/patience5，按个人 VAL 选点并保留 epoch−1 回退。工程与独立源码审阅已通过；8个worker实际并发，独立观测累计21,100次更新、两卡100%利用率、无失败且首两worker身份连续。[冻结方案](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/PLAN_V01.md) · [协议](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/PROTOCOL_V01.json) · [独立启动核验](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/COORDINATOR_LAUNCH_OBSERVATION.json)。
 

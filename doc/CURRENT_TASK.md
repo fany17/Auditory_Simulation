@@ -1,4 +1,12 @@
-# 当前入口：SS07 D29 正式个人适配强对照
+# 当前入口：SS07 D29已核验，D30固定融合准备执行
+
+2026-11-30实际核查：D29全部147项成功退出，无失败；1253epoch/9,240,069更新，8项选中−1。独立保存证据审计与完整原始EEG→147份选中权重→2256评分块复算均通过，r/MSE最大差低于3.4e−16。个人Transformer r=0.214140595，相对共享+0.031800655，相对个人Sea-Wave−0.002445354；三seed均未超过Sea-Wave，MSE也较差。[完整协调审阅](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/COORDINATOR_FINAL_REVIEW.md)。原队列1536060及辅助均已完成，不重启。
+
+当前唯一下一执行为D30：在既有个人权重上固定0.5跨架构混合，并比较相同循环seed配对的T-T与SW-SW，共9条固定规则；全49人和原752块，0optimizer、0校准重拟合，不按VAL选混合系数/人群。完整范围、实际预算、数据与资源边界见[COORDINATOR_NEXT_DECISION](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/COORDINATOR_NEXT_DECISION.md)。执行者完成具体源码/协议后由协调核对即执行；当前尚无新融合结果，不提前推断互补或连续机制。294项收缩训练暂缓。
+
+用户已在应用恢复自动goal ACTIVE。完整科研目标保持：可靠超过强基线并形成可评估投稿的创新/泛化/消融/成本证据；开发结果和普通集成都不能代替这些要求。旧D27/D26/D28、旧test/DTU/ds004408已看结果冻结，无新数据、患者、服务器Git或自动PR合并。
+
+# 历史入口（2026-11-19）：SS07 D29 正式个人适配强对照
 
 2026-11-19 已开始实际训练，共49人×三seed=147fit；每人从同 seed 原完整 Transformer FT+Ccap 出发，沿用 D27 个人 TRAIN 记录/顺序、512/hop6/B8、21轮上限/patience5和个人 VAL 选点，含原起点回退。独立核对原752块、可微物理拼接/梯度、精确预算、源与权重、保存空间通过；8个worker已并发，观测累计21,100次真实更新、两卡100%、无失败、原进程连续。[独立启动核验](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/COORDINATOR_LAUNCH_OBSERVATION.json)。代码 `a8d5397`；[PLAN](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/PLAN_V01.md) / [PROTOCOL](../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/PROTOCOL_V01.json)。
 

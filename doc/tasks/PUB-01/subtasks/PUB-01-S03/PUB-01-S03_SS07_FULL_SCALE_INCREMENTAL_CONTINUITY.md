@@ -1,5 +1,7 @@
 # PUB-01-S03_SS07 — 全量强基线上的连续性增量研究
 
+> 2026-11-30用户恢复自动goal ACTIVE。D29全部147项及完整原始EEG独立复算已完成，个人Transformer r=0.214140595，仍低于个人Sea-Wave 0.216585948。当前执行D30固定等权互补诊断与同架构双seed控制，具体边界见[协调决定](../../../../../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/COORDINATOR_NEXT_DECISION.md)；0新拟合，不重开旧测试/外部。D29结论见[独立审阅](../../../../../reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/COORDINATOR_FINAL_REVIEW.md)，持续目标未达到。
+
 > 2026-11-18 用户明确“继续执行 goal”：此前暂停已撤销，SS07 继续执行。D27 独立复算与局部后端归因已完成，原严格失败保留；下一轮先补齐匹配个人适配的强 Transformer 对照。性能/SOTA 优先、现有公开数据边界和无测试调参要求不变。
 
 > 2026-11-06用户最新决定：『有性能提升就行，核心目标是SOTA』。性能提升和同任务SOTA比较优先；连续性是可选手段，历史机制降为解释性对照，不再作为性能候选推进硬门。D26三臂均可成为候选。仍不将开发集上涨当SOTA、不同任务指标混比或按测试调参。
@@ -12,7 +14,7 @@
 |---|---|
 | Subtask ID | PUB-01-S03_SS07 |
 | Parent Node / Task | PUB-01-S03 / PUB-01 |
-| Status | ACTIVE — 全量原强基线及D4-D11/授权ds004408结果冻结；最新完整FT条件历史9fit×20轮/710100更新完成，全部selected−1、best-trained H低于锚点.0063–.0079，收益门FALSE。独立手写/非零last19/目标/图文审阅通过，5PNG完整HTML已归档；本候选封存，持续goal未达到，无自动新实验/患者/外部重开/PR合并 |
+| Status | ACTIVE — D29个人适配强对照147fit/2256块独立复算完成，仍未超过个人Sea-Wave；当前D30固定等权融合与同架构双seed控制，具体协调决定已形成，尚无D30结果。持续goal未达到；旧test/外部/患者/PR合并边界不变 |
 | Patient Data | FORBIDDEN |
 | Upstream | SS02 与 SS06 已冻结；不改写其结果 |
 | Inputs | 2203 上既有合法 SparrKULee 资产、原 Transformer/XLSR19 功能实现、原 fold4 清单及完整训练配置；2026-11-02真人授权的ds004408 v1.0.8公开EEG/对应音频/必要metadata（固定b2d91784，唯一新范围） |
@@ -20,7 +22,7 @@
 | Acceptance | 有效的同协议性能增益与机制证据；阴性实验照实交付，不以跑通或最高单 seed 作为研究目标完成 |
 | Validation | Technical / Acceptance / Parent consistency + 协调端独立复核 |
 | Files Allowed to Change | 本任务书、SS07 新代码/config/tests/reports、父任务 amendment/登记/入口；旧结果只读 |
-| Last Updated | 2026-11-01 |
+| Last Updated | 2026-11-30 |
 
 2026-11-02资源/编排接续（0真实NN）：传输v2保持1395718，原16输出逐SHA复用、8网络/2DSP/BLAS1/4h新stage且记总elapsed。19历史模型资产/54历史关联与统计预审通过；最终仅新Z/P缓存使用2203/sata5自有0700无symlink目录，home+cache合计3GiB/全SS07 NPY28GiB/各盘20GiB，19GiB备选未启用。旧waiting队列1426629核UID/start_ticks/argv/无children/无NN后终止留痕，新唯一evaluate_v3+queue_v2 PID1445704只等全380实际freeze及协调绑定protocol/新queue SHA才能一次三seed预测。五实际结果图/228逐seed逐人表与事先固定示例呈现规则已预定，旧model/数学检查不重复。
 

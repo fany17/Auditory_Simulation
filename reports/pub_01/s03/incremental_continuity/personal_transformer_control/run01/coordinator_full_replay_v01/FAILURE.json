@@ -1,0 +1,9 @@
+{
+  "error": "Independent functional inference parity",
+  "traceback": "Traceback (most recent call last):\n  File \"/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/COORDINATOR_FULL_REPLAY_20261130.py\", line 339, in <module>\n    run()\n  File \"/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/COORDINATOR_FULL_REPLAY_20261130.py\", line 207, in run\n    require(max(errors['latent_max_abs'], errors['head_max_abs']) <= 1e-6, 'Independent functional inference parity')\n  File \"/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/COORDINATOR_FULL_REPLAY_20261130.py\", line 36, in require\n    raise AssertionError(why)\nAssertionError: Independent functional inference parity\n",
+  "process": {
+    "pid": 1544367,
+    "uid": 1012,
+    "startticks": 130157870
+  }
+}
