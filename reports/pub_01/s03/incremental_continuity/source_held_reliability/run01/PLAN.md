@@ -1,6 +1,8 @@
 # D33实现与预算
 
-当前为实际实现/工程阶段，尚无正式训练或新科学分数。科学矩阵以[协调决定](COORDINATOR_DECISION.md)为准：唯一既有D24 fold0，297专家固定末轮（W initial77、W个人14、T个人3），18个HELD/IS来源K/I/H门控固定5轮，FULL/HELPER部署和干预共90条seed级评分。不运行其它分折。
+当前状态（2026-11-30）：**V03正式训练已启动，D33 ACTIVE**。冻结代码/协议已提交推送 `8c2c327`；唯一launcher PID1742060、supervisor PID1742077（UID1012/startticks131229983）。已实际确认8名worker四核绑定并持续更新；原始启动与独立复核见[启动观察](COORDINATOR_LAUNCH_OBSERVATION.json)。尚无完整科学评分，不能把启动或工程通过当作性能改善。T仅允许新建训练，恢复继续禁止。
+
+以下为启动前制定的方案与工程历史。科学矩阵以[协调决定](COORDINATOR_DECISION.md)为准：唯一既有D24 fold0，297专家固定末轮（W initial77、W个人14、T个人3），18个HELD/IS来源K/I/H门控固定5轮，FULL/HELPER部署和干预共90条seed级评分。不运行其它分折。
 
 四个执行源为scripts下 `pub_01_s03_ss07_source_held.py`、`_core.py`、`_evaluate.py`、`_launch.py`。2203新根 `/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_source_held_reliability_20261130`。原D24/D27/D29/D30/D31只读，无新下载、旧test、外部或患者数据。
 
