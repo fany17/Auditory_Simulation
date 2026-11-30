@@ -2,7 +2,7 @@
 
 > 2026-11-30 最新：D33 V03 已正式运行，代码 `8c2c327`，8 worker / 双 L40；协调实际核验首批 1,900 更新及全部进程身份。297 专家 + 18 门控、16,948,959 更新和完整 90 条评分仍按冻结方案。T 恢复准则失败保留且 resume 已禁用；仅从原冻结起点训练，中断须报协调，不自动恢复或重跑。[独立启动审阅](../../../../../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_LAUNCH_REVIEW.md)。当前无新完整性能结果，固定 C 开发 r=0.231533661 保留，goal ACTIVE，旧测试/外部边界不变。
 
-> 12:24 UTC 调度更新：原8worker继续训练，只通过独立守护暂缓新准入，优先完成三个W共享训练；原parent状态T是有意暂停调度，守护与实际身份见[运行调度审阅](../../../../../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/resource_admission_v01/REVIEW.md)。原科学预算及12h资源界未改，勿擅自恢复parent或重启模型。
+> 13:02 UTC 调度更新：[V02实际交接](../../../../../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/resource_admission_v02/REVIEW.md)完成。V01主动退役后原parent真实收取5项T成功、准入下一5项T；V02 outer1805262/watch1805264持续监督，原3项W未中断。仅当前W_INITIAL墙钟上限显式改为24h，其他fit12h及科学预算不变。parent状态T是有意暂停准入，其内存仍保留旧12h逻辑，不能擅自CONT或重启模型；先核V02与worker实际身份。
 
 > 2026-11-30 D32完成：18固定状态/90目标行真实退出，K初始15关键项独立协方差复算最大差2.22e−16；45组TRAIN目标和r均改善，D31九项VAL却下降。没有MSE静态梯度范数主导或重汇总后方向翻转的证据，不据此改loss/人员权重训练。[D32终验](../../../../../reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。当前仅做[真正OOF分组与成本可行性](../../../../../reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/COORDINATOR_NEXT_DECISION.md)，核所有上游排除、每人覆盖、完整训练成本后再冻唯一矩阵；尚无新增fit/NN，固定C与旧结果保留。
 
