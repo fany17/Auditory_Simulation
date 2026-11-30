@@ -1,0 +1,149 @@
+{
+  "passed": true,
+  "process": {
+    "pid": 1615732,
+    "uid": 1012,
+    "startticks": 130563791,
+    "affinity": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "protocol_sha256": "149c209b5ce6a799730744cbf173e670bc1c95b18a268fcb4cb6e7ccabe644d1",
+  "source_sha256": "d2de2fc9018d9d6b91b6a7eafbc5d6c64595852f945d23ba6d2afa217f184db5",
+  "core_sha256": "3b4cb5418eb5c1a59b83d82c2a54ec102b2434cf22b0aca2f50617f7f896d493",
+  "counts": {
+    "T_model_records": 915,
+    "W_model_records": 915,
+    "T_input_windows": 595122,
+    "T_retained_windows": 537123,
+    "T_calls": 9300,
+    "W_calls": 13146,
+    "W_input_sample_times": 54725511,
+    "optimizer_updates": 23580,
+    "TRAIN_EEG_reads": 915,
+    "TRAIN_target_reads": 915,
+    "VAL_EEG_reads": 49,
+    "VAL_expert_NN_calls": 0
+  },
+  "rules": [
+    {
+      "seed": 1024,
+      "arm": "K",
+      "people": 49,
+      "r": 0.23072300772325294,
+      "MSE": 0.24019311274992544
+    },
+    {
+      "seed": 1024,
+      "arm": "I",
+      "people": 49,
+      "r": 0.23060459325706426,
+      "MSE": 0.24029272683930913
+    },
+    {
+      "seed": 1024,
+      "arm": "H",
+      "people": 49,
+      "r": 0.23068562796695463,
+      "MSE": 0.24026244605790745
+    },
+    {
+      "seed": 1024,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.23072113295148514,
+      "MSE": 0.2401936842645988
+    },
+    {
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.23069024241272265,
+      "MSE": 0.2402407660342856
+    },
+    {
+      "seed": 2026,
+      "arm": "K",
+      "people": 49,
+      "r": 0.23217665278371533,
+      "MSE": 0.23319015507029803
+    },
+    {
+      "seed": 2026,
+      "arm": "I",
+      "people": 49,
+      "r": 0.23203467635074365,
+      "MSE": 0.23330770637641743
+    },
+    {
+      "seed": 2026,
+      "arm": "H",
+      "people": 49,
+      "r": 0.23215014122654062,
+      "MSE": 0.23321727671639816
+    },
+    {
+      "seed": 2026,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.23217925720446334,
+      "MSE": 0.2331880287253503
+    },
+    {
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.23217241039803382,
+      "MSE": 0.23319401101078413
+    },
+    {
+      "seed": 31415,
+      "arm": "K",
+      "people": 49,
+      "r": 0.2314345476368487,
+      "MSE": 0.23416597264775232
+    },
+    {
+      "seed": 31415,
+      "arm": "I",
+      "people": 49,
+      "r": 0.2313143004018812,
+      "MSE": 0.23433387244510787
+    },
+    {
+      "seed": 31415,
+      "arm": "H",
+      "people": 49,
+      "r": 0.23142648298143081,
+      "MSE": 0.23420928695673301
+    },
+    {
+      "seed": 31415,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.23143679329758032,
+      "MSE": 0.23416423229826805
+    },
+    {
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.2314595442055037,
+      "MSE": 0.2341835281900103
+    }
+  ],
+  "elapsed_seconds": 328.35295264888555,
+  "CPU_seconds": 319.57576879799996,
+  "peak_RSS_bytes": 4149399552,
+  "peak_CUDA_reserved": 1811939328,
+  "peak_CUDA_allocated": 1684461056,
+  "cache_bytes": 1706207388,
+  "root_bytes_before_receipt": 1714067695,
+  "real_VAL_expert_NN_calls": 0,
+  "old_test_external_reads": 0,
+  "expert_updates": 0,
+  "new_gate_fits": 9
+}
