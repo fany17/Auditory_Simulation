@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "decision": "AUTHORIZE_FROZEN_FORMAL_MATRIX",
+  "protocol_sha256": "a3b8147de984afa4b01fd5f87e3ae8549ca882e9f344207d20dc382f5dc6c2c7",
+  "reviewer_thread": "01a134e4-2036-7e02-81e9-1289a07606f2",
+  "reviewed_UTC": "2026-11-19T02:22:54.884223+00:00",
+  "reviewed_source_hashes": {
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_core.py": "0d07c2fa1c7857aadf4d02f35403032a09e1f1a4770aca1e1c358f17ec1b4be9",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_engineering.py": "f699215766328843187a7094b3373d2ded227e656af211edc2f22402c3d4209b",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_freeze.py": "92c8dd45dcca20da68693d304c6affef31fad6705a02e7ad4fb2fc31157ffda6",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_physical_check.py": "022df746c86115040866dc530116cd07587fca9dc40b832413ce2a23b0d4c040",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_prepare.py": "08396c64d810384bd52d4ae565216af8c128aa76e4f849becad37945e9114d27",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_queue.py": "9c3819bcd8bf22bf818b021f59bf5607ee7db9ca3069156c1e8b51dd023185c9",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_report.py": "fc03ee526be30e3f55a5c66808a6d56f0710b650c8fcd41fe532f3174cdcbf72",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_sizing.py": "da672337cbd785ea9c1d612113e91cf08b84ced6d4285f4a3552ea32de9e43ea",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_train.py": "4d2df36eb56deb0f2b3a9f99e3848b709b99b07bff6bcdaaa63c9c86ed6a1747",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_worker.py": "873ff7fbf902f3a461cc60366de03e408bfcaaf2c002a29310ee45ff1714d294",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/PLAN_V01.md": "898d3458d5b34b1168b1f1b27d33d473d1d22a357fa643d19a622387a6d71880",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/report01/PEOPLE.csv": "7c8280ae5694491b3d26ce634941af8b59a36254583c197d24e5fff01cced81a",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/report01/FIT_COSTS.json": "5d3ce1a1e08d819a1f0b8db353ca030eaaa50decde64d2eb6c6adfa88ed26f5c"
+  },
+  "engineering_hashes": {
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/ENGINEERING_PROTOCOL_V01.json": "f66bce5183509e4a34387af41d2cfc57f38158fccabcb6ae2d08e3007ef1331f",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/engineering/COMPLETED.json": "b3a624bffea2e663f696c318ce0fa98a90a73d2a255a78418077c91d9a3d3429",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/engineering/EXIT.json": "cabd1578d18cb4edf5c9283c9acf1bbbc18fc536921a45b3028e33780e34f13a",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/engineering/PHYSICAL_BATCH_INDEPENDENT_CHECK.json": "06b86c1443c0d28bc054114c66fbf19f23efbc6df0bc2de55f3b1866ac34fd39",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/engineering/CHECKPOINT_SIZING.json": "f47f79f06885790470c122c05e0ae907e777dc1abf9bd18f64fe19da5ac6fe2d"
+  },
+  "independent_exact_D27_cohort_order_and_VAL_match": true,
+  "independent_budget_arithmetic": {
+    "records": 305,
+    "physical512_spans": 2846186,
+    "optimizer_updates": 355800,
+    "nominal_target_points": 1457247232
+  },
+  "formal_fits": 147,
+  "source_review": [
+    "Original full Transformer encoder and head, fixed differentiable current-only Ccap, no engineer checkpoint reuse.",
+    "Physical512 target loss and full record native192/Hann coordinate gradient verified against independent synthetic enumeration.",
+    "Original AdamW/scheduler order, B8 sequential records and tails, own-VAL strictly higher selection with epoch-minus1 incumbent.",
+    "Authentic per-worker Popen wait, staged 2/4/8 resource admission, no automatic retry or undisclosed resume.",
+    "Final CURRENT and SELECTED binding, bounded serialization sizes and scalar report source reviewed."
+  ],
+  "fixed_Ccap": {
+    "coefficients": 626688,
+    "biases": 192,
+    "total": 626880
+  },
+  "limitations": [
+    "Repeated development VAL with seen people; not independent confirmation or SOTA.",
+    "Temporal access, global pretraining, fixed readout and dropout differ from Sea-Wave; only stated personal data/target/budget rules matched.",
+    "Shared native-window dropout and Hann edge exclusions retained and disclosed.",
+    "Selected-weight numerical replay and scientific review remain required after results.",
+    "Resume state material saved but restoration execution unimplemented and untested."
+  ],
+  "new_model_forwards_in_this_review": 0,
+  "new_signal_payload_reads_in_this_review": 0,
+  "scientific_goal_achieved": false
+}

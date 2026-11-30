@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "audit_kind": "Independent saved evidence and tensor metadata audit, no production imports",
+  "protocol_sha256": "a3b8147de984afa4b01fd5f87e3ae8549ca882e9f344207d20dc382f5dc6c2c7",
+  "source_sha256": "3d08039817a3cc6471d6fa1441b7f0494edc37b919441eda93ab10856be3e986",
+  "assertions": 133775,
+  "cases": 147,
+  "trained_epochs": 1253,
+  "total_updates": 9240069,
+  "incumbent_plus_epoch_rows": 1400,
+  "selected_blocks": 2256,
+  "final_artifact_bindings": 294,
+  "decoded_checkpoint_pairs": 147,
+  "optimizer_parameter_counters_per_case": 166,
+  "fallback_cases": 8,
+  "stop_counts": {
+    "PATIENCE5": 147
+  },
+  "maximum_saved_incumbent_block_error": 2.220446049250313e-16,
+  "original_shared_inherited_optimizer_updates": 3081065,
+  "inherited_Ccap_ridge_solutions": 27,
+  "independent_role_means": {
+    "Transformer_shared": {
+      "r": 0.18233993959935071,
+      "MSE": 0.24237888898863477
+    },
+    "Transformer_personal": {
+      "r": 0.2141405947298908,
+      "MSE": 0.243423110154357
+    },
+    "SeaWave_personal": {
+      "r": 0.2165859484172767,
+      "MSE": 0.23814533207964286
+    }
+  },
+  "audit_CPU_seconds": 28.314733715,
+  "audit_wall_seconds": 74.55551935499534,
+  "raw_signal_payload_reads": 0,
+  "neural_model_instantiations": 0,
+  "new_NN_forward_windows": 0,
+  "new_training_updates": 0,
+  "raw_to_prediction_replay_performed": false,
+  "tensor_checkpoint_decoding_performed": true,
+  "resume_execution_tested": false,
+  "synthetic_expected_error_rejections": 2,
+  "numerical_replay_owner": "Coordinator chat01a134e4-2036-7e02-81e9-1289a07606f2",
+  "scientific_goal_achieved": false
+}
