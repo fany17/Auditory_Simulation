@@ -2,7 +2,7 @@
 
 2026-11-30：D33 唯一矩阵已正式启动，代码 `8c2c327`、协议 V03 `504c963102480c46e73369b08b62810ac9cf71b8f31b3e95d427d5f684a804c2`。协调直接核验 2203 supervisor PID1742077 / UID1012 / startticks131229983，8 worker 身份及 4 CPU 绑定一致，首个快照合计 1,900 次更新、双 L40 各 99% 利用率，无正式失败。[独立启动审阅](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_LAUNCH_REVIEW.md)。
 
-运行调度补充（13:02 UTC）：[V02 交接核验](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/resource_admission_v02/REVIEW.md)已完成，outer1805262 / watch1805264 实际存活；V01 已主动退役，原 parent 已真实收取5项T成功并准入下一5项T。三个原W进程持续训练，仅这三项 W_INITIAL 墙钟上限明确修订为24h，其他fit仍12h，固定科学更新预算不变。原 supervisor1742077 的 T 状态是有意暂停新准入，worker没有收到信号或恢复/重跑。原parent内存仍是12h逻辑；健康W完成前由V02持续监督，不能自行CONT。先核当前守护及worker的实际PID/UID/ticks，勿凭旧状态文件重启。
+最新运行核验（2026-12-01 00:08 UTC）：三项 W_INITIAL 均自然完成固定77轮、各1,209,439更新，原 parent 已真实回收本波8项成功退出。V02守护正常退出并恢复同一 supervisor1742077 / UID1012 / startticks131229983；新8项T实际四核绑定、累计8,200更新，快照13 completed / 276 pending / 8 active。[阶段完成与队列续行核验](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/resource_admission_v02/COMPLETION_REVIEW.md)。仅原三项W的24h修订已随完成结束，其余fit仍按原12h及资源边界执行。先核当前队列与worker实际身份；勿重启已退出守护或已完成模型。此前[V02交接](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/resource_admission_v02/REVIEW.md)保留为历史证据。
 
 原 PUB 继续原 `s03_source_held_reliability_20261130/input_v03` 队列，完整 297 专家 + 18 门控、正式 16,948,959 更新及 90 条评分规则。T 断点续训未通过，已在入口禁用；若中断需协调处理，禁止自动恢复、覆盖或重跑。原失败及 13 次工程更新保留。先看实际进程/计数，不因观察超时重启。当前无 D33 完整成绩；C=0.231533661 仍为开发强参考，goal ACTIVE，旧 test/外部/患者/自动合并 PR 边界不变。
 
