@@ -1,4 +1,10 @@
-# 当前入口：SS07 D35 完整训练及独立数值核验已完成
+# 当前入口：SS07 D35 已终验，D36 残差诊断接续
+
+2026-12-03：D35 全147项、独立保存状态/缓存核验及完整七图正文已通过有限制终验，个人HQ均r=0.188496636，仍低于强C/K约0.23153/0.23160，尚无SOTA证据。完整结果与归档收束，原训练队列已结束，不重启或追加HQ网格。[图文终验](../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/COORDINATOR_FINAL_REVIEW.md)。
+
+当前接续唯一[D36协调决定](../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/COORDINATOR_NEXT_DECISION.md)：既有D33 fold0全85条CAL/49人、三seed HELD及IS T/W/C残差的预定七频段诊断，0新NN/optimizer，不读旧VAL/test/外部。先核实际cache身份、合法连续3840段、Parseval/交叉恒等式与统计聚合，具体源一次核对后执行。无新模型训练或频带权重搜索授权；剩余共有误差不等于可预测机制。旧源/数据/患者/服务器Git/自动PR合并边界不变，科研goal ACTIVE。
+
+# 历史入口：SS07 D35 完整训练及独立数值核验已完成
 
 2026-12-03：147 项个人 HQ 全部真实成功退出，5,864,581 更新、809 轮。协调独立核全部保存状态、严格选点、成本及原目标/选中缓存评分，147 项 / 2,256 块最大差 3.89e-16，0 新 NN / optimizer / 仿射重拟合。[独立结果审阅](../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/COORDINATOR_RESULT_REVIEW.md) · [真实审计回执](../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/coordinator_cache_audit_v01/COMPLETED.json)。
 
