@@ -1,8 +1,6 @@
 # PUB-01-S03_SS07 — 全量强基线上的连续性增量研究
 
-> 2026-11-30 最新：D33 V03 已正式运行，代码 `8c2c327`，8 worker / 双 L40；协调实际核验首批 1,900 更新及全部进程身份。297 专家 + 18 门控、16,948,959 更新和完整 90 条评分仍按冻结方案。T 恢复准则失败保留且 resume 已禁用；仅从原冻结起点训练，中断须报协调，不自动恢复或重跑。[独立启动审阅](../../../../../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_LAUNCH_REVIEW.md)。当前无新完整性能结果，固定 C 开发 r=0.231533661 保留，goal ACTIVE，旧测试/外部边界不变。
-
-> 2026-12-01 00:08 UTC 最新运行核验：三项 W_INITIAL 均自然完成77轮/各1,209,439更新，V02守护正常退出，同一原 supervisor1742077 已恢复并真实回收本波8项成功。当前快照13 completed / 276 pending / 8 active，新8项T实际四核绑定且累计8,200更新。[阶段完成与队列续行核验](../../../../../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/resource_admission_v02/COMPLETION_REVIEW.md)。原三项W的24h修订已随完成结束，其他fit仍12h及原资源边界；不重启旧守护或已完成模型。此前[V02交接](../../../../../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/resource_admission_v02/REVIEW.md)保留为历史证据，科学协议不变。
+> 2026-12-02 最新：D33完整297专家+18门控、16,948,959更新及90规则已真实退出0；独立缓存/保存状态复算通过，0新专家NN。FULL-HELD-K r=0.231595782，仅比C高0.000062121；去book5_2后优势转负，H未建立连续历史收益。完整报告/七图审阅通过有限制，归档提交收束中。下一仅准备官方HappyQuokka EEG-only/完整DECAF的同协议源码接口与预算，实际矩阵待协调冻结，不自动训练或重开旧test/外部。持续goal ACTIVE，未达SOTA/投稿目标。[独立审阅](../../../../../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_FINAL_CACHE_REVIEW.md)。
 
 > 2026-11-30 D32完成：18固定状态/90目标行真实退出，K初始15关键项独立协方差复算最大差2.22e−16；45组TRAIN目标和r均改善，D31九项VAL却下降。没有MSE静态梯度范数主导或重汇总后方向翻转的证据，不据此改loss/人员权重训练。[D32终验](../../../../../reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。当前仅做[真正OOF分组与成本可行性](../../../../../reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/COORDINATOR_NEXT_DECISION.md)，核所有上游排除、每人覆盖、完整训练成本后再冻唯一矩阵；尚无新增fit/NN，固定C与旧结果保留。
 
@@ -26,7 +24,7 @@
 |---|---|
 | Subtask ID | PUB-01-S03_SS07 |
 | Parent Node / Task | PUB-01-S03 / PUB-01 |
-| Status | ACTIVE — D29–D32完成；D33唯一fold0来源留出矩阵正式运行，297专家+18门控固定终点。2026-12-01快照13专家完成/8运行中，三项W_INITIAL已完成，完整90规则性能尚未出齐。D30固定C r0.231533661仍为强开发参考，持续goal未达到，旧test/外部/患者/PR合并边界不变 |
+| Status | ACTIVE — D33全矩阵完成并独立核验；K开发增益极小且story敏感，H未过历史门。完整归档收束，准备官方HappyQuokka/DECAF同协议强对照接口与预算，未新增训练；goal/SOTA/独立泛化目标仍未达到 |
 | Patient Data | FORBIDDEN |
 | Upstream | SS02 与 SS06 已冻结；不改写其结果 |
 | Inputs | 2203 上既有合法 SparrKULee 资产、原 Transformer/XLSR19 功能实现、原 fold4 清单及完整训练配置；2026-11-02真人授权的ds004408 v1.0.8公开EEG/对应音频/必要metadata（固定b2d91784，唯一新范围） |

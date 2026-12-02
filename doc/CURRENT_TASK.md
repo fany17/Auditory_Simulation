@@ -1,10 +1,10 @@
-# 当前入口：SS07 D33 V03 正式训练中
+# 当前入口：SS07 D33 完整完成并独立核验，科研 goal 继续
 
-2026-11-30：D33 唯一矩阵已正式启动，代码 `8c2c327`、协议 V03 `504c963102480c46e73369b08b62810ac9cf71b8f31b3e95d427d5f684a804c2`。协调直接核验 2203 supervisor PID1742077 / UID1012 / startticks131229983，8 worker 身份及 4 CPU 绑定一致，首个快照合计 1,900 次更新、双 L40 各 99% 利用率，无正式失败。[独立启动审阅](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_LAUNCH_REVIEW.md)。
+2026-12-02：原 V03 唯一矩阵已完成297项专家训练、18项门控、16,948,959次正式更新和全部90条评分。真实EVALUATE_EXIT/SUPERVISOR_EXIT/EXIT均为0，原监督及评价进程均已退出，不重启旧队列。协调从保存状态与缓存独立核297专家、90门控epoch、134物理记录、67,680块/4,410人表/90规则，最大block r差6.328e-15；该核验不重放EEG→专家NN。[独立核验及科学结论](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_FINAL_CACHE_REVIEW.md)。
 
-最新运行核验（2026-12-01 00:08 UTC）：三项 W_INITIAL 均自然完成固定77轮、各1,209,439更新，原 parent 已真实回收本波8项成功退出。V02守护正常退出并恢复同一 supervisor1742077 / UID1012 / startticks131229983；新8项T实际四核绑定、累计8,200更新，快照13 completed / 276 pending / 8 active。[阶段完成与队列续行核验](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/resource_admission_v02/COMPLETION_REVIEW.md)。仅原三项W的24h修订已随完成结束，其余fit仍按原12h及资源边界执行。先核当前队列与worker实际身份；勿重启已退出守护或已完成模型。此前[V02交接](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/resource_admission_v02/REVIEW.md)保留为历史证据。
+FULL-HELD-K开发r=0.231595782，对原固定C=0.231533661仅+0.000062121；三seed均正，但去掉audiobook_5_2后为负，H未稳定超过常数/归零控制。当前仍非SOTA或历史机制证据。完整报告与七图已实际审阅，执行者继续轻量归档/提交。[完整报告](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/REPORT.md)。新专家实测277.141 worker小时，不沿用原93小时估算。
 
-原 PUB 继续原 `s03_source_held_reliability_20261130/input_v03` 队列，完整 297 专家 + 18 门控、正式 16,948,959 更新及 90 条评分规则。T 断点续训未通过，已在入口禁用；若中断需协调处理，禁止自动恢复、覆盖或重跑。原失败及 13 次工程更新保留。先看实际进程/计数，不因观察超时重启。当前无 D33 完整成绩；C=0.231533661 仍为开发强参考，goal ACTIVE，旧 test/外部/患者/自动合并 PR 边界不变。
+下一工作仍在SS07：先准备官方HappyQuokka EEG-only与完整DECAF同协议强方法对照，核实源码、teacher/部署差异、时间权限、归一化和真实预算，再冻结唯一矩阵；当前无新增训练。D1–D33结果、旧test/外部冻结，只有原TRAIN/VAL可用于后续开发；无新数据、患者、服务器Git、下游或自动PR合并。整体goal ACTIVE，未以本轮完成缩减研究目标。
 
 # 历史入口（D33决定前）：SS07 D32完成，接续真实OOF分组与成本核算
 
