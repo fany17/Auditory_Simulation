@@ -1,4 +1,10 @@
-# 当前入口：SS07 D33 完整完成并独立核验，科研 goal 继续
+# 当前入口：SS07 D34 强方法矩阵已审定，进入实现与有界工程
+
+2026-12-02：采用官方HQ规格、DECAF匹配EEG-only、完整固定代码DECAF三个角色×三seed，共9个从头fit；只用原426 TRAIN/49 VAL，旧test/外部关闭。HQ5秒/1000轮，改为每10轮部署VAL选最佳并同时保留末轮；DECAF lag0、224当前/224过去/末192历史，最多10轮/patience3。全部仍为内部开发，不称论文原条件或SOTA。[实际执行决定](../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_EXECUTION_DECISION.md)。
+
+协调已审读实际源码接口和预算，并独立核窗口与全部752块支持。神经更新上限272100；另9次TRAIN-only全局正仿射尺度校准，三项固定历史诊断无额外EEG前向。授权执行者直接实现与最多12次真实TRAIN工程更新，核数值/缓存/梯度/状态/资源；实际运行源码与工程回执经一次核对后正式启动，无需用户再许可。目前尚无D34训练结果。D33已完整报告、归档、核验并推送，不重跑旧矩阵；goal ACTIVE。
+
+# 历史入口：SS07 D33 完整完成并独立核验
 
 2026-12-02：原 V03 唯一矩阵已完成297项专家训练、18项门控、16,948,959次正式更新和全部90条评分。真实EVALUATE_EXIT/SUPERVISOR_EXIT/EXIT均为0，原监督及评价进程均已退出，不重启旧队列。协调从保存状态与缓存独立核297专家、90门控epoch、134物理记录、67,680块/4,410人表/90规则，最大block r差6.328e-15；该核验不重放EEG→专家NN。[独立核验及科学结论](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_FINAL_CACHE_REVIEW.md)。
 
