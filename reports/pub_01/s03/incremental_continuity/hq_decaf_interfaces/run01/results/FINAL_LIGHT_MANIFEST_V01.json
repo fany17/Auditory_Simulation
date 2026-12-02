@@ -1,0 +1,926 @@
+{
+  "files": [
+    {
+      "path": "COMPLETED.json",
+      "bytes": 25059,
+      "sha256": "ab6b0742c3caa440c238cf58a1d0c02dbc93e3fe0568cfbac3be215be484c8b2"
+    },
+    {
+      "path": "FROZEN_V02.json",
+      "bytes": 92,
+      "sha256": "a244a23e3c28d86ba40182922ab4300210148f262bb285cae43aa298c9b95dd7"
+    },
+    {
+      "path": "PROTOCOL_V02.json",
+      "bytes": 161259,
+      "sha256": "a765b234314ed542cfada690c5b162f3ce50ea9252d646e451bb73b64b6bafc6"
+    },
+    {
+      "path": "QUEUE_STATE.json",
+      "bytes": 276,
+      "sha256": "ae4dcb4825857b9b1e32e675ef0902abaf5860f9fed0f2b801c3a43b46ded5aa"
+    },
+    {
+      "path": "REPORT_SOURCE_V01.py",
+      "bytes": 11870,
+      "sha256": "dadcfed284d9c38a2d513f32a05fba101d9c77ec2f82dde3d4dd3d02d3370274"
+    },
+    {
+      "path": "REPORT_V01_EXIT.json",
+      "bytes": 190,
+      "sha256": "918686d3439ef2484c5ed35b5684e5853e9963a725fcda7503bc1ddb15922ac9"
+    },
+    {
+      "path": "SERVER_ONLY_ARTIFACTS.json",
+      "bytes": 12908,
+      "sha256": "fa0872219dbc3849fceeef6e89ba3929c2fb5d77eb44fb05d5eb9ed1fd08bc77"
+    },
+    {
+      "path": "SUPERVISOR_EXIT.json",
+      "bytes": 70,
+      "sha256": "4b4ad60648b5ec49cc781264dccace183c9a7c510de81ed4bdbef7adfc0f12fb"
+    },
+    {
+      "path": "SUPERVISOR_PROCESS.json",
+      "bytes": 63,
+      "sha256": "c7f2807ade04b84b4c6abc24d84f4bf4dcf417c015514d703c231db90f617fdc"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/CACHE_MANIFEST.json",
+      "bytes": 18432,
+      "sha256": "e282cbe258fafdf77ee713cacaf3541e1104d4f1fcc91629b8efbbafb39ea1c4"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/CALIBRATION_RECEIPT.json",
+      "bytes": 543,
+      "sha256": "9f4e09d2ecf16a9e944684119ef000080773acd46932db91dba6d8f0802023c9"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/COMPLETED.json",
+      "bytes": 2095,
+      "sha256": "d921d7051dd44622dfec137e8aad70abc05a223fce376a4acfb564e44d2a82b0"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/EXIT.json",
+      "bytes": 146,
+      "sha256": "b891b1e35a1d8f9d85cf43f89b3a9a5ffa616c60625f7f85ba280f5f37058047"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/HISTORY.json",
+      "bytes": 4127,
+      "sha256": "6699630f5588b8b6c3e2aafbcd928c8ca10d99e249ad717bbc90409a2e47ab0c"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/PARENT_OBSERVED_PROCESS.json",
+      "bytes": 63,
+      "sha256": "bdfdcfe36e5078c8f005a8151d91f2df03c8b67095027cad252cc139573b7ba9"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/PREIMPORT.json",
+      "bytes": 257,
+      "sha256": "2888003f561887fdf5a07aa7f44d91ff1c028b77e4640d72f4093bfdd96d4ef9"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/PROGRESS.json",
+      "bytes": 130,
+      "sha256": "b9d5285faa398211dde14fea7982565320228515cb568002a504bf5ed1361fcd"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/SELECTED.json",
+      "bytes": 529,
+      "sha256": "2e2250d647869414ee1b679888d74bdbac3bebb6ce954eb68043f6f7d88dc8d8"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/STARTED.json",
+      "bytes": 355,
+      "sha256": "a70f0cae3c755837345e1332d9d40ba86a16ad7bc4c0103d41503fee84ddce7b"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/WORKER.log",
+      "bytes": 225,
+      "sha256": "b4f794dfeaea330f1723d53c2cfbe1f15b066dca0e452f180782865f45530233"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/original_BLOCKS.csv",
+      "bytes": 152505,
+      "sha256": "46c3359590672238269fd4dafd5bfa9d9c6bb52e920a3cdb638ca352844b0b47"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/original_NATIVE.csv",
+      "bytes": 2288,
+      "sha256": "14eb4cce047f3e89767933a2bfe90799888ff97111bb78f0b4a5db5e23ec14b0"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/original_PEOPLE.csv",
+      "bytes": 6106,
+      "sha256": "c66325aa54338a5ed2b5b192d5d75f278d4c98b31c37ecefa0a82c2a1c03cb35"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed1024/original_STORIES.csv",
+      "bytes": 294,
+      "sha256": "69c6f3d0e7ba45e3e26f36ffde94ac60a28a51704702c4f9d4cd86d1bf8e0271"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/CACHE_MANIFEST.json",
+      "bytes": 18432,
+      "sha256": "baab8ecc8bcc87cbb1eec912b296d65b2a159641b8320ed2f56855eb752f6241"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/CALIBRATION_RECEIPT.json",
+      "bytes": 543,
+      "sha256": "010eb85480382b103d83e670621a8151a87dec0a0a0a93972e10d67b95d7e6d1"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/COMPLETED.json",
+      "bytes": 2109,
+      "sha256": "7dbb5ca55aacd73daabd4ed34f8679b0821787759b9044f826cbc7414505a94c"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/EXIT.json",
+      "bytes": 145,
+      "sha256": "7520af3bec46388757e8896fb72f357c7531a0e1adf32e07ae1c498c19941dcf"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/HISTORY.json",
+      "bytes": 4149,
+      "sha256": "3a466e641c6ae0917dbcd01ecba79afa7a04d1b3eb12baf814abd7732fda2c2a"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/PARENT_OBSERVED_PROCESS.json",
+      "bytes": 63,
+      "sha256": "ddf1736b36174f4d9e98afa597935a6fc0df4b28b8dcefff256a4a8c3fc08400"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/PREIMPORT.json",
+      "bytes": 257,
+      "sha256": "766a2dd4297631d74464103c25b08454e2a6950d5fec760b26e127ad21a6ed77"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/PROGRESS.json",
+      "bytes": 129,
+      "sha256": "f90a623278f3ef9bba0ee92725f45beec418a37e7ac56a4e4449f8dbd3424cd5"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/SELECTED.json",
+      "bytes": 535,
+      "sha256": "ff1a4af0bfc298d0d7fecc34188b590bc4ba537217e40e5069e20d6b5e2fe927"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/STARTED.json",
+      "bytes": 355,
+      "sha256": "ef84c22ef6c6854321d1cb18c6f120caeb9e93ef00c26eaa4686a1a79961f1ba"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/WORKER.log",
+      "bytes": 225,
+      "sha256": "b4f794dfeaea330f1723d53c2cfbe1f15b066dca0e452f180782865f45530233"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/original_BLOCKS.csv",
+      "bytes": 152578,
+      "sha256": "45c4beac9a135a05d5a090f445e854df9b4b227f7f4971c1f2471c6f9fdbb9dc"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/original_NATIVE.csv",
+      "bytes": 2282,
+      "sha256": "442c9d83989ec798c454124285a11ef0f6e1a25c2e499949391766a924cf4ff6"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/original_PEOPLE.csv",
+      "bytes": 6098,
+      "sha256": "93cc53bbc29e199192236c565bf7709c557c4ab1d32c29ad69826e60c6205c76"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed2026/original_STORIES.csv",
+      "bytes": 295,
+      "sha256": "a62f7fe24687f794cc1369db0961d76773d2d8a27f054eaea9aba7c0f4f11430"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/CACHE_MANIFEST.json",
+      "bytes": 18433,
+      "sha256": "89b88ce4692ce9a5e34a6c69182c0fb45bf97bbd9817a107db22bda28b221b04"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/CALIBRATION_RECEIPT.json",
+      "bytes": 544,
+      "sha256": "05e998888b630485fe0ec527e7f993460ea8d01be18e070e0efeb96b02aa3851"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/COMPLETED.json",
+      "bytes": 2106,
+      "sha256": "f67f7dde2312db5566f5eaa88a79eb37188362df743a10e0914f902966e9227b"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/EXIT.json",
+      "bytes": 146,
+      "sha256": "3d05b9a8238cd2e56654cdd860996ac363bef81ae9fc6c387a8919e213474be1"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/HISTORY.json",
+      "bytes": 4127,
+      "sha256": "0702e67d41b3162c0c589dcff25e087ab7b4bbe596263598934144b6b3aa1230"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/PARENT_OBSERVED_PROCESS.json",
+      "bytes": 63,
+      "sha256": "072193297a9296dcd4e9ebba8e55424dcbd827ba840129b82c283be709da2497"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/PREIMPORT.json",
+      "bytes": 257,
+      "sha256": "f88ed4272d75321fab11bd7ac66d301bd2a9ff75bb9826a5e033ffa406b63ea4"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/PROGRESS.json",
+      "bytes": 131,
+      "sha256": "b0dca39aab2971a4140f4c517309be2f73ef3dcf9afa7249eebe997869683b5a"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/SELECTED.json",
+      "bytes": 534,
+      "sha256": "13a31e2f1a93daad48d599b9b83e172f6ba54440c1a8c3c4b2c796fcb2a451e1"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/STARTED.json",
+      "bytes": 356,
+      "sha256": "7712260b81431f75960e181d548cef14c310990cada26fd84c405094b2846db5"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/WORKER.log",
+      "bytes": 225,
+      "sha256": "b4f794dfeaea330f1723d53c2cfbe1f15b066dca0e452f180782865f45530233"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/original_BLOCKS.csv",
+      "bytes": 152644,
+      "sha256": "aef2f1b6181f334f8d5ae847dffd34c45ba415f4cbbf453e6f6a393ac9e58d5a"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/original_NATIVE.csv",
+      "bytes": 2287,
+      "sha256": "b04ee5dfeac3074792d702d36deaeb319f49f70b10077f086cb5d3f18511dcce"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/original_PEOPLE.csv",
+      "bytes": 6117,
+      "sha256": "ac806fbaf790b1effdf28a0d3ab59fc161c8714e920dca870b6ef8c91a22ee3d"
+    },
+    {
+      "path": "fits/DECAF_EEG_seed31415/original_STORIES.csv",
+      "bytes": 295,
+      "sha256": "d09577e969f8cafdb92a73cc8d6312f50e4f3ed918e4c9410d9e5095c0835e57"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/CACHE_MANIFEST.json",
+      "bytes": 18433,
+      "sha256": "3fdcb5db9920d3988fcfa59db768bccb71c0219f877efe91e5e87d81cffa9a3a"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/CALIBRATION_RECEIPT.json",
+      "bytes": 544,
+      "sha256": "632bf7b3325d894d307c29e411364ee6a100b24c25b66ef5dbeb6bfe5c4b8dda"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/COMPLETED.json",
+      "bytes": 2859,
+      "sha256": "c9bcb289fe6967ad02b4637677677d58a03e34a4d54ade37ba5aae4ba187dd9e"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/EXIT.json",
+      "bytes": 146,
+      "sha256": "5e5ae575b325df40ba5ab3f8aefd4a8904380c2d0b897ae4a89f642c3f7b17e6"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/HISTORY.json",
+      "bytes": 2590,
+      "sha256": "d73183b471a1e4cf1791ac54a6481811c83dbb389eaa24cf79f0123b12692b5b"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/PARENT_OBSERVED_PROCESS.json",
+      "bytes": 63,
+      "sha256": "db51e060740dcb03929cb35ef0abe348f5fb66c47265e40a1278923707679801"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/PREIMPORT.json",
+      "bytes": 257,
+      "sha256": "b36fcfef290f2aff4905fdf21d25d41ce6b9ee792aa7522def13b1563890bec7"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/PROGRESS.json",
+      "bytes": 130,
+      "sha256": "5778e95644af178e72de80aefd30cabaf2c2fda9343936119dbc83cf4be50c36"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/SELECTED.json",
+      "bytes": 533,
+      "sha256": "f0c1a00c7c46a2d48b1c49e8cb45d16712640b0fc8f9eb69fffc258c905315c0"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/STARTED.json",
+      "bytes": 356,
+      "sha256": "96620d6ba5c4d39e6c7c6e8bc3597304ad753264edeb62d8650ef92a57fc1fc3"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/WORKER.log",
+      "bytes": 225,
+      "sha256": "b4f794dfeaea330f1723d53c2cfbe1f15b066dca0e452f180782865f45530233"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/original_BLOCKS.csv",
+      "bytes": 153000,
+      "sha256": "fd4be900aafe90a0c8b80c26763c4b18faf25e0fe15377729b6cf55c312af887"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/original_NATIVE.csv",
+      "bytes": 2292,
+      "sha256": "23d1b7f55da4a40d53c05f4ea7f8e89d44fe89959c9e8e35aeef5248590a8c33"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/original_PEOPLE.csv",
+      "bytes": 6117,
+      "sha256": "ddaa6d266dd98736f73e7c02587c74eacaeb5d894fe85adb057c4cd83b107735"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/original_STORIES.csv",
+      "bytes": 295,
+      "sha256": "ea392e222a53b5422310fc5b2977d249591aab0dd1799e576bff92816d64cdf6"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/prior0_BLOCKS.csv",
+      "bytes": 152553,
+      "sha256": "2d2fde12de0fb908da3f1f01e72fcdedca79a337b9e95aa26a5aa7c99ca757b6"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/prior0_NATIVE.csv",
+      "bytes": 2282,
+      "sha256": "656f290ea838cfee93cb281296b3aa37ad6ed9d8f48cea5a522404fcdef98b88"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/prior0_PEOPLE.csv",
+      "bytes": 6100,
+      "sha256": "2e86f994d217a8dd885a3193b0973778633c0413fd972597344670e78e8bcee0"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/prior0_STORIES.csv",
+      "bytes": 297,
+      "sha256": "9b8d758649cdaa4f64bcc73f2048ba2a10ba6db8af57e233b0e2f6f7d378a615"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/reverse_BLOCKS.csv",
+      "bytes": 153100,
+      "sha256": "2da422c0bd42cb2030b7a01f045b287a0a4e73ad236eda9e3aab8d2566ca520f"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/reverse_NATIVE.csv",
+      "bytes": 2292,
+      "sha256": "eb8394e3744315147b7d10e08f78c74c4b237fb58aa92b06bae8f545db1db41a"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/reverse_PEOPLE.csv",
+      "bytes": 6119,
+      "sha256": "f7118cd8c8dafcd330008b6499ed6bbb5f4d7ed654d39eb066c354e0f42a9f0b"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed1024/reverse_STORIES.csv",
+      "bytes": 296,
+      "sha256": "4abccb71e65d2fce833e307c32ddeff0002c04cc246b5fca5be5aa1a5e3c7b43"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/CACHE_MANIFEST.json",
+      "bytes": 18433,
+      "sha256": "2839e0adaa464253421364431e82f2924da55e39a99c34d68d71057259037e4b"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/CALIBRATION_RECEIPT.json",
+      "bytes": 544,
+      "sha256": "f194d6f241515d77028b9e66cd2d551ec4dc765a5b221d69b3d0bf0b985c679f"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/COMPLETED.json",
+      "bytes": 2867,
+      "sha256": "3675b32327a6b4c2e134c4d6b4700c96923b8cf3541b01206561554efe9e6ab1"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/EXIT.json",
+      "bytes": 146,
+      "sha256": "b34d07ed456078f195d8444c1380fbc95a2132754e67dedf9f6519d18c376978"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/HISTORY.json",
+      "bytes": 2068,
+      "sha256": "a5a49f14ef3880a554ea5d6f365b3a83ac4b7bda43d3d239dffddaca5f84b47e"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/PARENT_OBSERVED_PROCESS.json",
+      "bytes": 63,
+      "sha256": "003e2276801f2e0f45248d37587e59dbdeb848e0e37304345e70383902be19a3"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/PREIMPORT.json",
+      "bytes": 257,
+      "sha256": "c8f221905338995bbaa5e1c818b16dc3625344100185fb25998813d46ccb5f87"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/PROGRESS.json",
+      "bytes": 131,
+      "sha256": "14bebf860554cea9531b71037621b1349d347a94c5835a99517fdf5d187191cf"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/SELECTED.json",
+      "bytes": 534,
+      "sha256": "fed064335974b83be8bd3d262d7c6a74d8e485c3fd6b9a6094f509c434499d1e"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/STARTED.json",
+      "bytes": 356,
+      "sha256": "5bf283e80e34af7f9ba1d77189534ed95a94319f3765055ce4f47f71852d86e5"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/WORKER.log",
+      "bytes": 225,
+      "sha256": "b4f794dfeaea330f1723d53c2cfbe1f15b066dca0e452f180782865f45530233"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/original_BLOCKS.csv",
+      "bytes": 153143,
+      "sha256": "c61124bf1125898c7459538b9b76c1e6d5559aa62a68303e6379ea2ba4bcef0c"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/original_NATIVE.csv",
+      "bytes": 2287,
+      "sha256": "80e7488e2e74a9ecb09c7aa0e72c71eb6d9332aa8f26473b416c11902e3dc3ff"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/original_PEOPLE.csv",
+      "bytes": 6113,
+      "sha256": "40c0c164a8c9aa5c2d5740d736e50a07d49d79b1c2a01da66ff6404574a34422"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/original_STORIES.csv",
+      "bytes": 293,
+      "sha256": "555341f94d018757bfb9d35f81710460121d5c08c151ebb14b61620873a8a32d"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/prior0_BLOCKS.csv",
+      "bytes": 152671,
+      "sha256": "86530f720080a9c6a2faf94e6d71808db432684afe9b6d401963661f6acfb221"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/prior0_NATIVE.csv",
+      "bytes": 2282,
+      "sha256": "81218dc6903ec92c1ec2d00e8e354b505831558486039de062225b0a364338de"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/prior0_PEOPLE.csv",
+      "bytes": 6093,
+      "sha256": "52adcacd7ceec5936585c290f83fcff678756ec2e3fed25fa0800e5005e295b6"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/prior0_STORIES.csv",
+      "bytes": 291,
+      "sha256": "fecee45f2f579c69b07ceb5b72b18db44c00316ed4c6cecd9644f7dd08aa282d"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/reverse_BLOCKS.csv",
+      "bytes": 153262,
+      "sha256": "8ed7653137c0c82128595ca82cc2ffac22cdd59e5ca2d52ded0df12622e6c6cf"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/reverse_NATIVE.csv",
+      "bytes": 2303,
+      "sha256": "e1c262efb845d8127988a3965c56e251e58041e31bd0389635243d2f6eee80db"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/reverse_PEOPLE.csv",
+      "bytes": 6122,
+      "sha256": "8806c324a0671bafa0551efce8e8306df78b06212f6ad9618d659eb3def57225"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed2026/reverse_STORIES.csv",
+      "bytes": 294,
+      "sha256": "ee8c3598478a5cddb570a9f7b1dd6a86b9967714d3ef89f1d6588ae3b136ee60"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/CACHE_MANIFEST.json",
+      "bytes": 18434,
+      "sha256": "6b676e744d3778d27fb68a9ff4ef38364058d8aed5aa3033bc21ba7cfbf3ee88"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/CALIBRATION_RECEIPT.json",
+      "bytes": 545,
+      "sha256": "c21492b766b5350c7b5d659639e59cb691f1468fbea7be9000da201b38bb1213"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/COMPLETED.json",
+      "bytes": 2860,
+      "sha256": "888785b58803a2d39d1d355f02a51b3bb310a0cc62f8b4c32a3ff4edeed74485"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/EXIT.json",
+      "bytes": 146,
+      "sha256": "8260e2d1690b19e39b73af1830fd0cec6888fc7014b5e85d20e012dba101de44"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/HISTORY.json",
+      "bytes": 2073,
+      "sha256": "775ac351e52e2f2e85338e4dc6414dd785192cd8ac4d53bddfd3ea7522c1936e"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/PARENT_OBSERVED_PROCESS.json",
+      "bytes": 63,
+      "sha256": "98b9c7da32bc36fab6ee5bafed78ae07e1c512fc4003f40b6ce76b69ccaf83e2"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/PREIMPORT.json",
+      "bytes": 257,
+      "sha256": "3b42fc0344f1b5f2cdcb695a331cc20445701b6c5f6419b514fb0a380e594aa3"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/PROGRESS.json",
+      "bytes": 132,
+      "sha256": "5e7a9b25be066e414dd36adaf132849a0437617108de92b109bd59ed54474737"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/SELECTED.json",
+      "bytes": 533,
+      "sha256": "e01be3449f5d2a21c9107a5e3b5e4ad0088cab547a55dfed6e2ad01a01bd37f8"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/STARTED.json",
+      "bytes": 357,
+      "sha256": "d3309c75eaeb5308da41066a66ab55948de4cbc61f2c5b0979d9360815cf6c8f"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/WORKER.log",
+      "bytes": 225,
+      "sha256": "b4f794dfeaea330f1723d53c2cfbe1f15b066dca0e452f180782865f45530233"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/original_BLOCKS.csv",
+      "bytes": 152957,
+      "sha256": "03331302581ac92ae3d04544cf17c036f198aaf9e784afdc5674c2300beea959"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/original_NATIVE.csv",
+      "bytes": 2291,
+      "sha256": "2028b82599eff72394ac701e4447ea8d97c59aee359043009ae3fb67dc631610"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/original_PEOPLE.csv",
+      "bytes": 6119,
+      "sha256": "49a2dc6416551a0433b017fb957830e270b6b680d5b4ef0981ca9278c80b8a3c"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/original_STORIES.csv",
+      "bytes": 296,
+      "sha256": "4f9d60ad1cdebcf0620d4a6f02ffaf5b0fb7d8c1e46666502b3aee0b790c252d"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/prior0_BLOCKS.csv",
+      "bytes": 152638,
+      "sha256": "a1ca90dca1e8dfef86b8e484aab4fa2ec5d0f902f111d21dd0b50849d33dff6c"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/prior0_NATIVE.csv",
+      "bytes": 2286,
+      "sha256": "08552077a317a535ec704ea5dce7c17210e03466ee52d5ed795dcf80076cf107"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/prior0_PEOPLE.csv",
+      "bytes": 6087,
+      "sha256": "53c2b49ac1ba2fe08fbdf64d64d2c2a975388de46dde166d7d3a22a73d0ae6c7"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/prior0_STORIES.csv",
+      "bytes": 295,
+      "sha256": "82705e12a581d0273e730fd53b1ce1d2c81f3b8b18fb887156409bc42b3d4b8b"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/reverse_BLOCKS.csv",
+      "bytes": 153096,
+      "sha256": "7f8aab3881ec8140a8c9a7ec4d28fb021f5b818ae8bfe0c7ea18af936c1371c4"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/reverse_NATIVE.csv",
+      "bytes": 2300,
+      "sha256": "b4d7271cded95329b2654c2f2541034cc130edaf525371f20f2a0f9628a1f7ef"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/reverse_PEOPLE.csv",
+      "bytes": 6122,
+      "sha256": "648c52eeebd7fd927f2084f3a3bf1b4a6cfedc772d023368fcc21af9bbc6ed73"
+    },
+    {
+      "path": "fits/DECAF_FULL_seed31415/reverse_STORIES.csv",
+      "bytes": 293,
+      "sha256": "ed1b5634c4a80495355ecf4026133db87d3e46fb5df3335db1e3672b678ad2cc"
+    },
+    {
+      "path": "fits/HQ_seed1024/CACHE_MANIFEST.json",
+      "bytes": 18425,
+      "sha256": "41c0341b9441e60c5fdcc9dfc4e49c2ce2a1b0c8cb5e384fae1a9631aa5872f9"
+    },
+    {
+      "path": "fits/HQ_seed1024/CALIBRATION_RECEIPT.json",
+      "bytes": 536,
+      "sha256": "4829bb286371c3b15259577968ae50828f88da75779b4ebe5a15f5c608dc243b"
+    },
+    {
+      "path": "fits/HQ_seed1024/COMPLETED.json",
+      "bytes": 2096,
+      "sha256": "1ab476684c6ec3e3a4ec25e6bc7a0d5fa2120d55a1ca7e65e000c1586e309e62"
+    },
+    {
+      "path": "fits/HQ_seed1024/EXIT.json",
+      "bytes": 145,
+      "sha256": "dcb4e81508930f733d4945cf4d3d52cecad8a9e664544258b6ffaa0e26810c91"
+    },
+    {
+      "path": "fits/HQ_seed1024/HISTORY.json",
+      "bytes": 250918,
+      "sha256": "d99acb4f88522e7c5ee2c6576fab24d639377ccb4b2e3e93691ecd71fe8e23ff"
+    },
+    {
+      "path": "fits/HQ_seed1024/PARENT_OBSERVED_PROCESS.json",
+      "bytes": 63,
+      "sha256": "ab0d45dbc508cb08c011ff73225c5c1ff275fba15d7928ce2c35163b536c05f0"
+    },
+    {
+      "path": "fits/HQ_seed1024/PREIMPORT.json",
+      "bytes": 257,
+      "sha256": "f8478fb2579a3dc83e3712bda8fc5c521d9fd397b2138986e0f76cf9119c7c5b"
+    },
+    {
+      "path": "fits/HQ_seed1024/PROGRESS.json",
+      "bytes": 122,
+      "sha256": "ddef0e3c23da6021c793c71d35f65d85fa4680d69cb241ff5fb7b9b0bce1d2f5"
+    },
+    {
+      "path": "fits/HQ_seed1024/SELECTED.json",
+      "bytes": 527,
+      "sha256": "b0a4a6897764b485737eabebf6bbeea649f612f9b7ee24baecad5a6d3cff4079"
+    },
+    {
+      "path": "fits/HQ_seed1024/STARTED.json",
+      "bytes": 348,
+      "sha256": "6df24b4b31f172b9cb34e3a2fd2f87a9fc622f3c7d1d8861bc45acc05661cf75"
+    },
+    {
+      "path": "fits/HQ_seed1024/WORKER.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "fits/HQ_seed1024/original_BLOCKS.csv",
+      "bytes": 152411,
+      "sha256": "75dbaac3f4303ae2077c9115a6634d5de09df69ab280b943e7eccedc72f69fb8"
+    },
+    {
+      "path": "fits/HQ_seed1024/original_NATIVE.csv",
+      "bytes": 2276,
+      "sha256": "b7a26b2497c882a3f5e75ddd00e534b9dfac481714791282cccf29ddf0eb740c"
+    },
+    {
+      "path": "fits/HQ_seed1024/original_PEOPLE.csv",
+      "bytes": 6104,
+      "sha256": "9981eca4a82e51910db600878fc81fc0c701835a7019302e174bc36cffa74031"
+    },
+    {
+      "path": "fits/HQ_seed1024/original_STORIES.csv",
+      "bytes": 293,
+      "sha256": "b4fe6de1187e524b4ea7e8166351cd3bfa20bb1bd00df673cfd272a2d4f346f1"
+    },
+    {
+      "path": "fits/HQ_seed2026/CACHE_MANIFEST.json",
+      "bytes": 18425,
+      "sha256": "a6a102ae01bd54e9e187d029758c8ba7edbffacf97d5a3f10459a09de8b1537d"
+    },
+    {
+      "path": "fits/HQ_seed2026/CALIBRATION_RECEIPT.json",
+      "bytes": 536,
+      "sha256": "84e9e8d0c19122feb27f17744d828d06bcbe63f64cf24e7171707bf5231976f3"
+    },
+    {
+      "path": "fits/HQ_seed2026/COMPLETED.json",
+      "bytes": 2099,
+      "sha256": "0bc64177deff5211dae062dfefb26a0f0a05d7d4c9bc2131e9a834157e001c8e"
+    },
+    {
+      "path": "fits/HQ_seed2026/EXIT.json",
+      "bytes": 146,
+      "sha256": "d52b561be9abd2b0c780ad9690eef1424cf32574d534dacf1a0c25328b35919c"
+    },
+    {
+      "path": "fits/HQ_seed2026/HISTORY.json",
+      "bytes": 250949,
+      "sha256": "99f0a753320877a7cce92169221635cd805bef296e8cd3f9eebe7166abfd6a4b"
+    },
+    {
+      "path": "fits/HQ_seed2026/PARENT_OBSERVED_PROCESS.json",
+      "bytes": 63,
+      "sha256": "e674be094c9d9421adbdc997998a22e7dad7eb40767ee723298cd4973a348f95"
+    },
+    {
+      "path": "fits/HQ_seed2026/PREIMPORT.json",
+      "bytes": 257,
+      "sha256": "1ff852e81faccbb2ad8ebdd4f5fffa740c1e374901c43e5376f982eb22d65d14"
+    },
+    {
+      "path": "fits/HQ_seed2026/PROGRESS.json",
+      "bytes": 122,
+      "sha256": "5845e835adb7b7e0dc5dae094a029a32b75221201982864c756598258e709149"
+    },
+    {
+      "path": "fits/HQ_seed2026/SELECTED.json",
+      "bytes": 526,
+      "sha256": "ae65ffa3777fe760644840d15c609fa31641f33a665247e5af2c05f0035a806e"
+    },
+    {
+      "path": "fits/HQ_seed2026/STARTED.json",
+      "bytes": 348,
+      "sha256": "97ec8f4432914f0f7207019e570a84e3e75716b8863382839bd470d5c6231b5a"
+    },
+    {
+      "path": "fits/HQ_seed2026/WORKER.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "fits/HQ_seed2026/original_BLOCKS.csv",
+      "bytes": 152567,
+      "sha256": "fb8093890ef53b9cba985f5ae1708fa980e06e347f08f0a8f116fcba2b614073"
+    },
+    {
+      "path": "fits/HQ_seed2026/original_NATIVE.csv",
+      "bytes": 2280,
+      "sha256": "8e06a2821863e19e1933dcf2f8778587cfbbc1bc6080dcc458bb823246f573cf"
+    },
+    {
+      "path": "fits/HQ_seed2026/original_PEOPLE.csv",
+      "bytes": 6097,
+      "sha256": "39980ce8e7a2c17ff46c61278e3064d5259c896deb3f1aba5eca32770addd994"
+    },
+    {
+      "path": "fits/HQ_seed2026/original_STORIES.csv",
+      "bytes": 297,
+      "sha256": "166dc3a6da7004379696597d2381ff979d953860e64ec4a9f0151e737cae38a5"
+    },
+    {
+      "path": "fits/HQ_seed31415/CACHE_MANIFEST.json",
+      "bytes": 18426,
+      "sha256": "748bc8099e5485d7eb30f9afa18f2f3c6a3c85c2a350601be780b869568d356a"
+    },
+    {
+      "path": "fits/HQ_seed31415/CALIBRATION_RECEIPT.json",
+      "bytes": 537,
+      "sha256": "626d9bf3ed0b19f3e406486ec94f98273773924e15eb59f38ad35fbe1a80d1e0"
+    },
+    {
+      "path": "fits/HQ_seed31415/COMPLETED.json",
+      "bytes": 2092,
+      "sha256": "53fa1063cfde678eac92a6095b0cbf7d07d4de801775eb9e0d969a52c0985047"
+    },
+    {
+      "path": "fits/HQ_seed31415/EXIT.json",
+      "bytes": 146,
+      "sha256": "a115367c04815f1b40690b6bbce7e8214b7400a9fd389c8737efdba36e301d9e"
+    },
+    {
+      "path": "fits/HQ_seed31415/HISTORY.json",
+      "bytes": 250950,
+      "sha256": "3cf8e609dd9fc0a5fb5533d45baf28f3d27ccb3276ef9b5296e29eebe995a3ea"
+    },
+    {
+      "path": "fits/HQ_seed31415/PARENT_OBSERVED_PROCESS.json",
+      "bytes": 63,
+      "sha256": "389325246d6729df77b0589e9dd90ac79cc9d4bf0f0ba4848e6a82944732bbd6"
+    },
+    {
+      "path": "fits/HQ_seed31415/PREIMPORT.json",
+      "bytes": 257,
+      "sha256": "8fac6080cebc9830e01cf7c46aa36f2902912de965aa8b6acbfead60bf1affff"
+    },
+    {
+      "path": "fits/HQ_seed31415/PROGRESS.json",
+      "bytes": 122,
+      "sha256": "b798f36155c825162534b12ee63d697a744a4562233ae0b724196fac1cfb036b"
+    },
+    {
+      "path": "fits/HQ_seed31415/SELECTED.json",
+      "bytes": 523,
+      "sha256": "27015c9ee64e82d613c102e298128999c1a5099f334b25511293cfa04104ad55"
+    },
+    {
+      "path": "fits/HQ_seed31415/STARTED.json",
+      "bytes": 349,
+      "sha256": "c2d4620ec44c2bf1e4d5ea096cb626bc0505cd467a104d30a3663332ac660eac"
+    },
+    {
+      "path": "fits/HQ_seed31415/WORKER.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "fits/HQ_seed31415/original_BLOCKS.csv",
+      "bytes": 152530,
+      "sha256": "4ab10cbb05491df90bca952a4a002aa727e305ab36fa8e235d6f37efddd5eb01"
+    },
+    {
+      "path": "fits/HQ_seed31415/original_NATIVE.csv",
+      "bytes": 2280,
+      "sha256": "f47cbd5ffa73f60fa75e60b0c71f6c0837d886705244b414588acd1b6560e813"
+    },
+    {
+      "path": "fits/HQ_seed31415/original_PEOPLE.csv",
+      "bytes": 6103,
+      "sha256": "c5f353f62deaf27d277cbcd0c9015e2bf90264b20e594ef82e9dbd00a2bfd167"
+    },
+    {
+      "path": "fits/HQ_seed31415/original_STORIES.csv",
+      "bytes": 292,
+      "sha256": "36fefe87d06ea93b425e4911f65a4cd03bc094fdd806dce2f3116a8501162ff9"
+    },
+    {
+      "path": "report_v01/01_MAIN_PERFORMANCE.png",
+      "bytes": 110323,
+      "sha256": "e7a4a22b90caa6a27d88610379ad4835f43c8c7c5f5133f561bc7521b68956e7"
+    },
+    {
+      "path": "report_v01/02_PAIRED_SEED_CONTRASTS.png",
+      "bytes": 123550,
+      "sha256": "49161cb0b481fb542ae71b96497d60be2a960d4d2f7e1338984ebc988106a790"
+    },
+    {
+      "path": "report_v01/03_VALIDATION_SELECTION.png",
+      "bytes": 132245,
+      "sha256": "52a76213343fbdc16f9d09d4ac8f8f93820513f0f62ef2798bbc94692fa5e0ae"
+    },
+    {
+      "path": "report_v01/04_STORY_HETEROGENEITY.png",
+      "bytes": 147363,
+      "sha256": "6ea644136aff61b18b0faaadfd5dda4bd7b36a92cda1218e86b80420f7afc4ed"
+    },
+    {
+      "path": "report_v01/05_SUPPORT_AND_PEOPLE.png",
+      "bytes": 98700,
+      "sha256": "e2a33558a7b012abdc92a0860f6b3c51cec414c0836fd5514e543c45d7215445"
+    },
+    {
+      "path": "report_v01/06_ACTUAL_COSTS.png",
+      "bytes": 53684,
+      "sha256": "4954bfb099b8c22f94c23ef30782d34590c073279a9f3525d2723c6225ffbb95"
+    },
+    {
+      "path": "report_v01/07_TRAINING_OBJECTIVES.png",
+      "bytes": 162060,
+      "sha256": "f1c12febf1d209d7c60c7d446616bb7f6a406796090eb95aae8fc7033f1f7cf2"
+    },
+    {
+      "path": "report_v01/COMPLETED.json",
+      "bytes": 1510,
+      "sha256": "7a88493c1edd8a8a08967b99d1d938b1effe1fd8660f7f6ebfe9c8e6f7f69c4f"
+    },
+    {
+      "path": "report_v01/COSTS.csv",
+      "bytes": 1214,
+      "sha256": "abb6adc1b61de88c3e13e0d8fab12edb2759ae3b8eabf1a0d1100fe4cb7b8c9f"
+    },
+    {
+      "path": "report_v01/LEAVE_ONE_STORY_OUT.csv",
+      "bytes": 2350,
+      "sha256": "61003724876be57866e403521a5c27b550f81994f233e798cfd5b8a53851809a"
+    },
+    {
+      "path": "report_v01/METHOD_MEANS.csv",
+      "bytes": 357,
+      "sha256": "a94579001bf87071754d352b2d5dcac11f3ca620f0dbe8a29afe36d45b4c94cb"
+    },
+    {
+      "path": "report_v01/PAIR_DELTAS.csv",
+      "bytes": 1229,
+      "sha256": "9f4ad4ef58b8eee5dc470121bb352154cca7d3fca96144e23d71e4462361a2e9"
+    },
+    {
+      "path": "report_v01/PEOPLE.csv",
+      "bytes": 76881,
+      "sha256": "db588b7ebd7c48071a5ff934dbbdc2b773ffab3a88c7d5332895f9ab957a4445"
+    },
+    {
+      "path": "report_v01/PERSON_DELTAS.csv",
+      "bytes": 76963,
+      "sha256": "9bceaeb7cad3a15fe271858bf35f719c8396dd082bdbffbfd343e64be917994d"
+    },
+    {
+      "path": "report_v01/RULES.csv",
+      "bytes": 1779,
+      "sha256": "22e31752e34c496ab260d3ee8f88e46f1caf8b76f77dd14ff4f2175ee66a7229"
+    },
+    {
+      "path": "report_v01/STORY_DELTAS.csv",
+      "bytes": 2308,
+      "sha256": "a18f10cd91a1dc22bc851829a99fd4af5c1d83c48ea17bb068cd3958aa22895c"
+    }
+  ],
+  "server_only_artifacts": 42,
+  "no_array_or_checkpoint_payloads": true
+}

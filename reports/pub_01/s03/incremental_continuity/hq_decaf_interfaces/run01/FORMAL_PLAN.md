@@ -1,5 +1,7 @@
 # D34 完整九fit：实际源码、冻结预算与执行状态
 
+最新状态：九fit已全部真实退出0，共174695更新/3037完整epoch/337次部署验证，原监督器已退出；独立缓存数值与完整中文图文均PASS_WITH_LIMITATIONS，增益未成立。[完整结果](REPORT.md)。下文保留原启动计划和首个真实更新快照，不代表当前仍在运行。D35科学矩阵见[实际决定](COORDINATOR_NEXT_DECISION.md)，其正式fit尚未启动。
+
 2026-12-02。正式矩阵已由[协调决定](COORDINATOR_EXECUTION_DECISION.md)确定。12次真实TRAIN工程更新完成并实际退出0；新loss修正与坐标/缓存/非finite差异检查均为合成，0额外真实optimizer更新、0 VAL性能pilot。协调已实际审读最终V02，核38源/资产、521路径stamp、四份工程实际0退出及全部预算，2203 `EXECUTION_REVIEW.json` 已绑定a765b234…并放行。**唯一正式队列已真实启动：supervisor3433090/UID1012/startticks147227595；首两项HQ worker3433094/ticks147227600与3433097/ticks147227612分别绑定CPU0–3/GPU-be77、CPU4–7/GPU-cd05，自身PREIMPORT/STARTED一致，首快照均epoch50/300更新。**继续原九fit，不重复启动、恢复或按中途分数改动。
 
 ## 当前唯一正式版本

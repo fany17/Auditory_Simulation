@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "source_sha256": "dadcfed284d9c38a2d513f32a05fba101d9c77ec2f82dde3d4dd3d02d3370274",
+  "method_means": [
+    {
+      "method": "HQ",
+      "r": 0.18109932385238703,
+      "MSE": 0.24229079852290566
+    },
+    {
+      "method": "DECAF_EEG",
+      "r": 0.14817065920308573,
+      "MSE": 0.24652303195747016
+    },
+    {
+      "method": "DECAF_FULL",
+      "r": 0.08078837876483742,
+      "MSE": 0.24901658619201786
+    },
+    {
+      "method": "FULL_PRIOR0",
+      "r": 0.10695733068409674,
+      "MSE": 0.2645931819148124
+    },
+    {
+      "method": "FULL_REVERSE",
+      "r": 0.07396136545797559,
+      "MSE": 0.24989030172141236
+    },
+    {
+      "method": "C",
+      "r": 0.23153366103791093,
+      "MSE": 0.23578595215903672
+    },
+    {
+      "method": "D33_K",
+      "r": 0.23159578211163515,
+      "MSE": 0.23574523741825762
+    }
+  ],
+  "seed_rules": 21,
+  "people_rows": 1029,
+  "paired_seed_rows": 18,
+  "story_rows": 30,
+  "figures": 7,
+  "NN": 0,
+  "optimizer_updates": 0,
+  "PT_NPY_NPZ_reads": 0,
+  "new_fits": 0,
+  "elapsed_seconds": 1.7056938731111586,
+  "exploratory_repeated_development": true,
+  "inherited_C_and_D33K_source": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_source_held_reliability_20261130/PEOPLE.csv",
+  "limitations": [
+    "No independent test/SOTA inference",
+    "Three initialization seeds are not new stimuli",
+    "Only5 shared stories; leave-one-story sensitivity is descriptive",
+    "Native PCC aggregation differs from60sec blocks"
+  ]
+}

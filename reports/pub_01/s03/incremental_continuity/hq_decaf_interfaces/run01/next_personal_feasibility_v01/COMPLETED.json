@@ -1,0 +1,48 @@
+{
+  "status": "METADATA_FEASIBILITY_ONLY_NO_NEW_MATRIX_AUTHORIZED",
+  "source_sha256": "607c9b12f24628011c51b3b63a0d35b8d2259adb14fcff73213201a837dd7c1b",
+  "input_sha256": "f433f21f7652dc4953c2de1950db05b09ae88baa4519f7a4f1238287e801f70c",
+  "people": 49,
+  "records": 305,
+  "unique_personal_TRAIN_points": 17232052,
+  "per_all49_one_pass": {
+    "windows": 2846186,
+    "updates": 355800,
+    "nominal_target_points": 1457247232,
+    "valid_target_points": 1457169056,
+    "native320_unique_inputs_across_ordered_B8_batches": 968582,
+    "native320_input_sample_times": 309946240
+  },
+  "all147_21epoch_cap": {
+    "windows": 179309718,
+    "updates": 22415400,
+    "nominal_target_points": 91806575616,
+    "valid_target_points": 91801650528,
+    "native320_unique_inputs_across_ordered_B8_batches": 61020666,
+    "native320_input_sample_times": 19526613120
+  },
+  "ordered_B8_not_shuffled": true,
+  "max_native_inputs_in_one_batch": 5,
+  "TRAIN_records_with_partial320_tail": 305,
+  "tail_affected_supervision_spans_per_pass": 7632,
+  "tail_affected_valid_target_presentations_per_pass": 694553,
+  "VAL_all752_unchanged_by_tail_adapter": true,
+  "tail_adapter": "input[N-320:N] only for leftover target suffix; do not alter earlier full320 tiles; no padding/no changed N",
+  "missing_without_adapter_not_silently_dropped": true,
+  "GPU_time_projection": "UNMEASURED: B64/320 timing is not B<=max6 native-window timing; no new NN allowed here",
+  "declared_HQ_model_bytes": 44377092,
+  "checkpoint_budget": {
+    "all147_CURRENT_full_and_SELECTED_model_bytes": 26247870768,
+    "eight_atomic_full_state_allowance_bytes": 1073438816,
+    "alternative_both_full_state_bytes": 39448876488
+  },
+  "SATA_free": 107153780736,
+  "SATA_reserve": 68719476736,
+  "SATA_available_after_reserve": 38434304000,
+  "current_ROOT_proposal_bytes": 34359738368,
+  "scientific_array_reads": 0,
+  "NN": 0,
+  "optimizer_updates": 0,
+  "new_fits": 0,
+  "old_test_external_reads": 0
+}
