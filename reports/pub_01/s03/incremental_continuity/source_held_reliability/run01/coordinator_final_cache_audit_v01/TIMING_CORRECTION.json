@@ -1,0 +1,18 @@
+{
+  "type": "metadata_interpretation_correction",
+  "original_receipt_preserved": true,
+  "original_source_preserved": true,
+  "original_completion_sha256": "d5ddd9b46b01f55dcef313eff9b87a44c4065ee56ce20ea8e7143ea0d04c6853",
+  "invalid_field": "COMPLETED.json.elapsed_seconds",
+  "invalid_value": 1407784.896232193,
+  "reason": "The run timer variable start was reassigned to a scoring block start coordinate before the final elapsed calculation.",
+  "valid_wall_time_source": "COORDINATOR_CACHE_AUDIT_V01_EXIT.json.elapsed_seconds",
+  "valid_process_wall_seconds": 58.961282128002495,
+  "true_Popen_wait": true,
+  "exit_code": 0,
+  "valid_CPU_seconds": 62.744190894000006,
+  "scientific_values_changed": false,
+  "audit_repeated": false,
+  "expert_NN_calls_added": 0,
+  "optimizer_updates_added": 0
+}
