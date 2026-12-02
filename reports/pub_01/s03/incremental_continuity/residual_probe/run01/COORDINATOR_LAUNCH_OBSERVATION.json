@@ -1,0 +1,66 @@
+{
+  "UTC": "2026-12-02T23:10:24Z",
+  "performance_read": false,
+  "PROCESS.json": {
+    "PID": 3535827,
+    "UID": 1012,
+    "startticks": 152524728,
+    "actual_live": {
+      "UID": 1012,
+      "startticks": 152524728,
+      "state": "S"
+    }
+  },
+  "WORKER_PROCESS.json": {
+    "PID": 3535828,
+    "UID": 1012,
+    "startticks": 152524732,
+    "actual_live": {
+      "UID": 1012,
+      "startticks": 152524732,
+      "state": "R"
+    }
+  },
+  "PREIMPORT.json": {
+    "PID": 3535828,
+    "UID": 1012,
+    "startticks": 152524732,
+    "CPUs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "CUDA_VISIBLE_DEVICES": "",
+    "protocol_sha256": "b9db6092608fb4970646e26f122a630b79ace6d94859be533470494716482ecc"
+  },
+  "PROGRESS.json": {
+    "phase": "MOMENTS",
+    "counts": {
+      "cache_hash_bytes": 261991024,
+      "EEG_record_opens": 85,
+      "HELD_wave_opens": 85,
+      "HELD_mask_opens": 85,
+      "EEG_common_sample_times_checked": 4595952,
+      "MOMENT_design_calls": 334,
+      "MOMENT_feature_target_points": 1282560,
+      "MOMENT_feature_scalar_elements": 2708766720,
+      "moment_response_values": 5130240,
+      "Gram_lower_product_terms": 2861812039680,
+      "Gram_full_equivalent_product_terms": 5720915312640
+    },
+    "records": 24
+  }
+}

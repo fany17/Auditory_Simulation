@@ -1,3 +1,9 @@
+# 当前入口：D37 原唯一真实 EEG 残差探针已启动
+
+2026-12-03。原 input_v02 / 协议 b9db6092608fb4970646e26f122a630b79ace6d94859be533470494716482ecc 已通过实际源码/合成/预算审阅，执行代码提交5e9d635。监督3535827/UID1012/ticks152524728、worker3535828/UID1012/ticks152524732实际存活，CPU0–15、CUDA空；协调首轮观察已处理24条record的1,282,560个目标点充分统计，无失败。[执行审阅](../reports/pub_01/s03/incremental_continuity/residual_probe/run01/COORDINATOR_EXECUTION_REVIEW.md) · [真实启动观察](../reports/pub_01/s03/incremental_continuity/residual_probe/run01/COORDINATOR_LAUNCH_OBSERVATION.json)。
+
+只跟进原server2203根 `/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_probe_20261203`，不重启、不恢复、不追加λ/lag或按中途分数改矩阵。完整10次分解/232向量、11条outer输出完成且真实退出后，协调按已冻结audit计划核选点/全部外层缓存及4个原EEG预定段。当前尚无D37完整性能结果；D36完整图文归档已核验封存，旧VAL/test/外部及患者/新数据/服务器Git/自动PR边界不变，goal ACTIVE。
+
 # 当前入口：D36 图文终验完成，D37 有界 EEG 残差探针进入实现
 
 2026-12-03。D36 原计算收尾 EXIT1 保留，只读 finalizer EXIT0 与有限独立审计 EXIT0 已核，五图和完整中文正文通过 PASS_WITH_LIMITATIONS；没有新的模型性能或 SOTA 结果。[终验](../reports/pub_01/s03/incremental_continuity/residual_spectrum/run01/COORDINATOR_FINAL_REVIEW.md)。D36 精确提交/归档收束，不重跑 FFT 或上游专家。

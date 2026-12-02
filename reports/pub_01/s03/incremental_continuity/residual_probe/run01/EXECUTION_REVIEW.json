@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "protocol_sha256": "b9db6092608fb4970646e26f122a630b79ace6d94859be533470494716482ecc",
+  "synthetic_sha256": "c3e4cc5b3782891e51b4b0d31b026ded1353cb549ce4908b438aecf5a7ca3a62",
+  "reviewed_runtime_sources": {
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_probe_20261203/input_v02/pub_01_s03_ss07_residual_probe.py": "c3ac5501c15c34565c0338cb9b6213deb61d0d28f81d58b6c24b4cf9d2f9e840",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_probe_20261203/input_v02/pub_01_s03_ss07_residual_probe_core.py": "7bb50a6aeaee4df60e9346c3a65f2b8888e2935c71ed3e5aa32faaed96fc95d8",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_probe_20261203/input_v02/pub_01_s03_ss07_residual_probe_synthetic.py": "7c28b57c993cc95c929ac03594f0bb55a17b9c4022de0b80990c623424770d65",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_probe_20261203/input_v02/pub_01_s03_ss07_residual_probe_run.py": "ab9c768b193437245961073ccbd11ab30a5477d6d9b97c5504baa8947da92c7e"
+  },
+  "review_time_UTC": "2026-12-02T23:03:52Z",
+  "scope": "Full current core/synthetic/runner/stdlib driver source read; bound synthetic and metadata/resource checks; authorizes the single frozen actual experiment, not performance or SOTA acceptance",
+  "review_findings": [
+    "weighted TRAIN-only moments and raw coefficients",
+    "6 unique inner training pairs, all12 inner validation contexts",
+    "person-then-seed macro physical r and exact ties",
+    "all choices sealed before four selected outer fits",
+    "same1153 segments and11 outputs including intercept/direct controls",
+    "actual10 decompositions232 vectors, no outer lambda grid",
+    "idempotent close and real EXIT on exceptional supervisor wait",
+    "fresh-only,16CPU16GiB4h256MiB,server-only models/predictions"
+  ],
+  "source_correction": "Exceptional supervisor path now writes actual waited child EXIT with identity when absent, retaining any existing EXIT; reviewed in input_v02",
+  "new_real_EEG_reads": 0,
+  "new_real_probe_fits": 0,
+  "new_expert_NN": 0,
+  "resource_observation": {
+    "available_memory": 1596926169088,
+    "SATA_free": 80723673088,
+    "CPUs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "scientific_goal_complete": false
+}
