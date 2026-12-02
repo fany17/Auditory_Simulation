@@ -1,5 +1,7 @@
 # D36 强T/W/C共有残差的时间尺度诊断
 
+完成补充（2026-12-03）：原全部谱计算已完成、原收尾double-close导致真实EXIT1，原件保留。独立只读finalizer真实EXIT0，有限独立audit_v02真实EXIT0，0重算原cache/FFT/NN；三种状态与范围见[REPORT](REPORT.md)和[REVIEW](REVIEW.md)。HELD C残差/target功率比0.960476562、IS0.883400442，高共有残差不等于可学EEG信息，无新性能/SOTA。下文为执行前预定规则历史，不覆盖实际失败与后置收尾事实。下一步仅[probe元数据可行性](NEXT_SCOPE.md)，未新fit。
+
 2026-12-03 · PUB-01-S03_SS07。唯一[协调决定](../../personal_hq_control/run01/COORDINATOR_NEXT_DECISION.md)已授权实现、纯合成/元数据和实际源一次审阅后的正式缓存诊断。本稿落盘时准备完成、真实CAL数组尚未读取。D35完整图文/归档已收束，goal仍ACTIVE，当前不授权新fit/专家NN。
 
 ## 固定输入和支持

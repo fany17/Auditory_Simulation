@@ -1,0 +1,148 @@
+{
+  "passed": true,
+  "step": "Read-only scalar CSV validation/seal after original duplicate close failure",
+  "original_exit_code": 1,
+  "original_exit_sha256": "61f0d54d6943c85fe1b4af4af9670c7e05ac4fac47a82d6b71d6eb4d73b5cb17",
+  "original_FAILURE_sha256": "8eee4812a199334a080df077e76d5f0496045b19d6590917d7d02ec12db4a86d",
+  "original_COMPUTATION_COMPLETED_sha256": "e52dc05a7c4b94eb8f23998c30c6d6d1f7d5a7a865941011d554a9be25d199ba",
+  "production_protocol_sha256": "c42e0a4c65da0664493e79707e7c46d5b7a3425b38cacbb936e6a7056d49478d",
+  "finalizer_source_sha256": "8ccc46bf04d034aa4abefdfbc70c54244c79c20170fa262a52243f1c6d3a3715",
+  "table_files": [
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/RECORD_GEOMETRY.csv",
+      "rows": 85,
+      "NA": 0,
+      "bytes": 4971,
+      "sha256": "c019f3862f38f66cb84d351e0ad3a74a9d8a0c6138c18601ae13e1e2451782f1"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/SEGMENT_BANDS.csv",
+      "rows": 48426,
+      "NA": 0,
+      "bytes": 13574986,
+      "sha256": "cb00d4fbe1335702b8bf64fb12296c528bb9792a7215dcce20a91058cbdd594e"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/SEGMENT_BIAS.csv",
+      "rows": 6918,
+      "NA": 0,
+      "bytes": 1479317,
+      "sha256": "23e880f05f739aba3a7ea375235e4c82deb68575a7d7bb810c1f10140dc85396"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/RECORD_BANDS.csv",
+      "rows": 3570,
+      "NA": 0,
+      "bytes": 1036101,
+      "sha256": "d2301aa99a73cb7e7240d2e8bad417de84b0ed381903ee3fe2810a3748206fde"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/RECORD_BANDS_BIAS.csv",
+      "rows": 510,
+      "NA": 0,
+      "bytes": 113936,
+      "sha256": "b8ad8b7c7ac9bc6a3aca1f56bf9e955752361c6bcc69f3ba316f65b638b70cd8"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/PERSON_BANDS.csv",
+      "rows": 2058,
+      "NA": 0,
+      "bytes": 566371,
+      "sha256": "ff23a82592f4d497db4df5e9ad71ea5a0b0f5fb904d587921d3a4b5fb771ad9f"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/PERSON_BANDS_BIAS.csv",
+      "rows": 294,
+      "NA": 0,
+      "bytes": 61227,
+      "sha256": "fc4d72cb44f4c1ee4906f905e4317f5fdadf3fe24d10f8fccae0c2bcdebea560"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/MACRO_BANDS.csv",
+      "rows": 42,
+      "NA": 0,
+      "bytes": 11655,
+      "sha256": "c536315e21637f135dd1d8586cf0929ac1c756976200db155a8ffab83cf51540"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/MACRO_BANDS_BIAS.csv",
+      "rows": 6,
+      "NA": 0,
+      "bytes": 1358,
+      "sha256": "aba29e0e05cd93a0843240dcabec2227e0f1f1df92e606284b386644005dc6cb"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/MACRO_METHODS.csv",
+      "rows": 126,
+      "NA": 0,
+      "bytes": 15066,
+      "sha256": "f8cbf82a277462db044add0728759f09e3f6f24e5158ff1f3de5e4f9f532ef1c"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/FAMILY_BANDS.csv",
+      "rows": 168,
+      "NA": 0,
+      "bytes": 47732,
+      "sha256": "1e98d01a00459dca85487bd67e01ea62ccee22de6361de3419f6cd26c9aebd83"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/FAMILY_BANDS_BIAS.csv",
+      "rows": 24,
+      "NA": 0,
+      "bytes": 5296,
+      "sha256": "03d502c0a05b73fd4683179f31617eafe764f42fb86fde62611b7c6500c7f4e5"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/FAMILY_FIXED49_CONTRIBUTION.csv",
+      "rows": 168,
+      "NA": 0,
+      "bytes": 48044,
+      "sha256": "36ea0d5b79e2002ec24ac364bb46b7045717263bfc9ff50345b57603cda2abd4"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/FAMILY_FIXED49_CONTRIBUTION_BIAS.csv",
+      "rows": 24,
+      "NA": 0,
+      "bytes": 5396,
+      "sha256": "a488df688d205d123abe4ce471f9e09ee9d97f13d778d67d32915b0417cd4203"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/LEAVE_ONE_FAMILY_OUT.csv",
+      "rows": 168,
+      "NA": 0,
+      "bytes": 47924,
+      "sha256": "664da4d67e9a08b03493bd4aabb3d449c78d4c468badd0edb6065bf9f7695f1e"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/LEAVE_ONE_FAMILY_OUT_BIAS.csv",
+      "rows": 24,
+      "NA": 0,
+      "bytes": 5295,
+      "sha256": "0bc52e9b8e781ff292931c9f4a6b5265dcf4b1c0778754e0df8229b010fb1f30"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/EQUAL_SEED_MEAN.csv",
+      "rows": 14,
+      "NA": 0,
+      "bytes": 3912,
+      "sha256": "bab828aad18195c274ecd758f970681d23b63f708aafb0872afa140c21d14db4"
+    },
+    {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_residual_spectrum_20261203/tables/EQUAL_SEED_MEAN_BIAS.csv",
+      "rows": 2,
+      "NA": 0,
+      "bytes": 534,
+      "sha256": "902c853536f4691015a546274e44decd87bcfff087cc7068c76b0a50fa028c7f"
+    }
+  ],
+  "segment_band_keys": 48426,
+  "segment_bias_keys": 6918,
+  "wall_seconds": 0.6728150269482285,
+  "CPU_seconds": 0.6718521099999999,
+  "real_cache_reads": 0,
+  "FFT_recomputations": 0,
+  "NN": 0,
+  "optimizer_updates": 0,
+  "scientific_original_process_failed_cleanup": true,
+  "original_failure_not_overwritten": true
+}
