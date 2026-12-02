@@ -1,8 +1,8 @@
-# 当前入口：SS07 D34 强方法矩阵已审定，进入实现与有界工程
+# 当前入口：SS07 D34 九项强方法实验已在2203正式运行
 
-2026-12-02：采用官方HQ规格、DECAF匹配EEG-only、完整固定代码DECAF三个角色×三seed，共9个从头fit；只用原426 TRAIN/49 VAL，旧test/外部关闭。HQ5秒/1000轮，改为每10轮部署VAL选最佳并同时保留末轮；DECAF lag0、224当前/224过去/末192历史，最多10轮/patience3。全部仍为内部开发，不称论文原条件或SOTA。[实际执行决定](../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_EXECUTION_DECISION.md)。
+2026-12-02，最终 input_v05 / PROTOCOL_V02 已独立核验并唯一启动。原监督 PID3433090 / UID1012 / startticks147227595；首两HQ worker分别为3433094/147227600、3433097/147227612，四核与各自GPU绑定正确。协调在08:28 UTC独立观察两者各300次真实更新，无失败；该快照不是完整结果。[源码与工程核验](../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_IMPLEMENTATION_REVIEW.md) · [实际启动凭据](../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_LAUNCH_OBSERVATION.json)。
 
-协调已审读实际源码接口和预算，并独立核窗口与全部752块支持。神经更新上限272100；另9次TRAIN-only全局正仿射尺度校准，三项固定历史诊断无额外EEG前向。授权执行者直接实现与最多12次真实TRAIN工程更新，核数值/缓存/梯度/状态/资源；实际运行源码与工程回执经一次核对后正式启动，无需用户再许可。目前尚无D34训练结果。D33已完整报告、归档、核验并推送，不重跑旧矩阵；goal ACTIVE。
+继续原九fit队列：HQ、匹配DECAF EEG-only、完整DECAF各三seed；HQ1000轮/100个预定部署选点，DECAF最多10轮/patience3，TRAIN-only尺度校准与固定当前缓存历史干预。协议SHA a765b234314ed542cfada690c5b162f3ce50ea9252d646e451bb73b64b6bafc6，正式源提交e2410e1。先核真实身份/进度，不重复launch或工程，不按中途VAL改动。原12工程更新单列，正式上限272100更新；旧test/外部和D1–D33冻结。参数/数组仅2203，fresh-start-only；无完整D34性能结果，仍未建立独立SOTA，goal ACTIVE。
 
 # 历史入口：SS07 D33 完整完成并独立核验
 

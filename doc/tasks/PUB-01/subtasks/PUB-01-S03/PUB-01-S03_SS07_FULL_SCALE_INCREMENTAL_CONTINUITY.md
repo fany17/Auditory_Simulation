@@ -1,5 +1,7 @@
 # PUB-01-S03_SS07 — 全量强基线上的连续性增量研究
 
+> 2026-12-02 当前运行：D34最终input_v05/PROTOCOL_V02已独立核38源/资产、521原路径stamp和全部预算，九fit唯一队列已在2203启动。监督3433090/UID1012/startticks147227595；首两HQ worker真实各300更新、四核/GPU身份匹配，无失败。按原矩阵执行，不重启、不追加工程、不看中途VAL改方案；全部fresh-start-only。尚无完整D34结果，goal ACTIVE、未证SOTA。[源码核验](../../../../../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_IMPLEMENTATION_REVIEW.md) · [实际启动](../../../../../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_LAUNCH_OBSERVATION.json)。下方实现前状态为历史。
+
 > 2026-12-02 最新D34：已审定三个完整强方法角色（HQ/匹配DECAF EEG-only/完整DECAF）×三seed九fit，最多272100更新、九次TRAIN-only尺度闭式校准。HQ5秒/1000轮，每10轮部署VAL选最佳并保留末轮；DECAF lag0、224+224/末192、10轮上限/patience3，固定当前EEG的prior关闭/过去反转诊断。只原TRAIN/VAL，旧test/外部冻结。已授权实际实现、统计与最多12次TRAIN工程更新，实际代码/回执核对后正式启动，不停在smoke。[执行决定](../../../../../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_EXECUTION_DECISION.md)。尚无D34结果，goal ACTIVE。
 
 > 2026-12-02 历史D33：D33完整297专家+18门控、16,948,959更新及90规则已真实退出0；独立缓存/保存状态复算通过，0新专家NN。FULL-HELD-K r=0.231595782，仅比C高0.000062121；去book5_2后优势转负，H未建立连续历史收益。完整报告/七图审阅通过有限制，结果与完整归档已提交推送且归档实物核验通过。下一准备官方HappyQuokka、DECAF匹配EEG-only与完整DECAF三个角色的源码接口与预算，实际矩阵待协调冻结，不自动训练或重开旧test/外部。持续goal ACTIVE，未达SOTA/投稿目标。[独立审阅](../../../../../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_FINAL_CACHE_REVIEW.md)。
@@ -26,7 +28,7 @@
 |---|---|
 | Subtask ID | PUB-01-S03_SS07 |
 | Parent Node / Task | PUB-01-S03 / PUB-01 |
-| Status | ACTIVE — D33全矩阵完成并独立核验；K开发增益极小且story敏感，H未过历史门。完整归档收束，准备官方HappyQuokka/DECAF同协议强对照接口与预算，未新增训练；goal/SOTA/独立泛化目标仍未达到 |
+| Status | ACTIVE — D34最终V02九fit正式运行：HQ、匹配DECAF EEG-only、完整DECAF各三seed。首两worker实际更新及身份已独立核验；原D33冻结，尚无完整D34结果，goal/SOTA/独立泛化目标未达到 |
 | Patient Data | FORBIDDEN |
 | Upstream | SS02 与 SS06 已冻结；不改写其结果 |
 | Inputs | 2203 上既有合法 SparrKULee 资产、原 Transformer/XLSR19 功能实现、原 fold4 清单及完整训练配置；2026-11-02真人授权的ds004408 v1.0.8公开EEG/对应音频/必要metadata（固定b2d91784，唯一新范围） |
@@ -34,7 +36,7 @@
 | Acceptance | 有效的同协议性能增益与机制证据；阴性实验照实交付，不以跑通或最高单 seed 作为研究目标完成 |
 | Validation | Technical / Acceptance / Parent consistency + 协调端独立复核 |
 | Files Allowed to Change | 本任务书、SS07 新代码/config/tests/reports、父任务 amendment/登记/入口；旧结果只读 |
-| Last Updated | 2026-11-30 |
+| Last Updated | 2026-12-02 |
 
 2026-11-02资源/编排接续（0真实NN）：传输v2保持1395718，原16输出逐SHA复用、8网络/2DSP/BLAS1/4h新stage且记总elapsed。19历史模型资产/54历史关联与统计预审通过；最终仅新Z/P缓存使用2203/sata5自有0700无symlink目录，home+cache合计3GiB/全SS07 NPY28GiB/各盘20GiB，19GiB备选未启用。旧waiting队列1426629核UID/start_ticks/argv/无children/无NN后终止留痕，新唯一evaluate_v3+queue_v2 PID1445704只等全380实际freeze及协调绑定protocol/新queue SHA才能一次三seed预测。五实际结果图/228逐seed逐人表与事先固定示例呈现规则已预定，旧model/数学检查不重复。
 
