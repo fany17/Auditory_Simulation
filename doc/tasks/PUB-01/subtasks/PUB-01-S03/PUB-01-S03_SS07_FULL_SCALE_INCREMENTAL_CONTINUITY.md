@@ -1,3 +1,9 @@
+# 当前入口：D36 图文终验完成，D37 有界 EEG 残差探针进入实现
+
+2026-12-03。D36 原计算收尾 EXIT1 保留，只读 finalizer EXIT0 与有限独立审计 EXIT0 已核，五图和完整中文正文通过 PASS_WITH_LIMITATIONS；没有新的模型性能或 SOTA 结果。[终验](../../../../../reports/pub_01/s03/incremental_continuity/residual_spectrum/run01/COORDINATOR_FINAL_REVIEW.md)。D36 精确提交/归档收束，不重跑 FFT 或上游专家。
+
+执行唯一 [D37 科学决定](../../../../../reports/pub_01/s03/incremental_continuity/residual_spectrum/run01/COORDINATOR_NEXT_DECISION.md)：D33 HELD CAL 的 85 记录/49 人/四 family、原1153段，D28类64通道×lead0…32共享ridge，三个seed残差和一个直接目标、截距控制，嵌套family选点及TRAIN-only人等权统计。六个唯一inner训练集合+四outer，最多232响应向量；9λ内层按宏r选点，outer只评分已选解。只在2203实现、有限合成、实际源核对后执行；尚无D37真实拟合，禁止旧VAL/test/外部、新数据、患者、服务器Git与PR自动合并。科研goal ACTIVE，不能将该诊断或普通ridge当创新/SOTA。
+
 # PUB-01-S03_SS07 — 全量强基线上的连续性增量研究
 
 > 2026-12-03 当前：D36完成85CAL/49人18组合谱诊断，原科学计算后的CSV双重关闭EXIT1完整保留，独立收尾EXIT0；协调24个固定raw-cache段点检及全6918段CSV汇总复核通过，最大1.11e−15，0新NN/拟合。[实际结果](../../../../../reports/pub_01/s03/incremental_continuity/residual_spectrum/run01/COORDINATOR_RESULT_REVIEW.md)。高共有残差亦可来自共同−target，不能直接推出可学频段。下一仅核算跨family EEG残差线性探针的分组/统计/预算，未开新fit；D36图文归档收束，强C/K最佳不变，goal ACTIVE、未达SOTA。

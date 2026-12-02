@@ -1,3 +1,9 @@
+# 当前入口：D36 图文终验完成，D37 有界 EEG 残差探针进入实现
+
+2026-12-03。D36 原计算收尾 EXIT1 保留，只读 finalizer EXIT0 与有限独立审计 EXIT0 已核，五图和完整中文正文通过 PASS_WITH_LIMITATIONS；没有新的模型性能或 SOTA 结果。[终验](../reports/pub_01/s03/incremental_continuity/residual_spectrum/run01/COORDINATOR_FINAL_REVIEW.md)。D36 精确提交/归档收束，不重跑 FFT 或上游专家。
+
+执行唯一 [D37 科学决定](../reports/pub_01/s03/incremental_continuity/residual_spectrum/run01/COORDINATOR_NEXT_DECISION.md)：D33 HELD CAL 的 85 记录/49 人/四 family、原1153段，D28类64通道×lead0…32共享ridge，三个seed残差和一个直接目标、截距控制，嵌套family选点及TRAIN-only人等权统计。六个唯一inner训练集合+四outer，最多232响应向量；9λ内层按宏r选点，outer只评分已选解。只在2203实现、有限合成、实际源核对后执行；尚无D37真实拟合，禁止旧VAL/test/外部、新数据、患者、服务器Git与PR自动合并。科研goal ACTIVE，不能将该诊断或普通ridge当创新/SOTA。
+
 # 当前入口：SS07 D36 诊断已完成并独立复核
 
 2026-12-03：D36已完成既有CAL的18组合、6918段实例与48,426段带行。原计算后重复关闭CSV导致真实EXIT1，原失败保留；独立只读收尾EXIT0，协调固定24个raw-cache段谱点检及全部CSV汇总复核通过，最大差1.11e−15，0新NN/拟合。[数值结果及范围](../reports/pub_01/s03/incremental_continuity/residual_spectrum/run01/COORDINATOR_RESULT_REVIEW.md)。
