@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "protocol_sha256": "c42e0a4c65da0664493e79707e7c46d5b7a3425b38cacbb936e6a7056d49478d",
+  "finalizer_source_sha256": "8ccc46bf04d034aa4abefdfbc70c54244c79c20170fa262a52243f1c6d3a3715",
+  "scope": "Read-only CSV sealing after the sole post-COMPLETED duplicate-close failure; original true EXIT1 retained",
+  "original_exit_code": 1,
+  "original_failure": "ValueError: I/O operation on closed file.",
+  "observed_scientific_counts": {
+    "cache_paths": 680,
+    "mask_arrays": 340,
+    "segment_instances": 6918,
+    "segment_band_rows": 48426,
+    "identity_checks": 117996
+  },
+  "actual_IO_synthetic_pass": true,
+  "IO_synthetic_type": "BytesIO plus TextIOWrapper; failed prior StringIO check retained",
+  "new_cache_reads": 0,
+  "new_FFT": 0,
+  "NN": 0,
+  "optimizer_updates": 0,
+  "acceptance": "Requires distinct true finalizer Popen.wait EXIT0 and full table seal before independent numeric audit; never relabel original process as exit0"
+}

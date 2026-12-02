@@ -1,4 +1,10 @@
-# 当前入口：SS07 D35 已终验，D36 残差诊断接续
+# 当前入口：SS07 D36 诊断已完成并独立复核
+
+2026-12-03：D36已完成既有CAL的18组合、6918段实例与48,426段带行。原计算后重复关闭CSV导致真实EXIT1，原失败保留；独立只读收尾EXIT0，协调固定24个raw-cache段谱点检及全部CSV汇总复核通过，最大差1.11e−15，0新NN/拟合。[数值结果及范围](../reports/pub_01/s03/incremental_continuity/residual_spectrum/run01/COORDINATOR_RESULT_REVIEW.md)。
+
+HELD强C的残差/target比在0.5–1Hz约0.908，2Hz以上接近1；共有残差相关很高但预测功率很小，不能据此宣称残差可由EEG学习或直接追加频域loss。当前C/K开发最佳不变，未达SOTA。正在收束D36有限图文/归档并核算一个跨source_family EEG残差线性探针的合法分组、时间权限和预算；具体新拟合矩阵尚未冻结或启动。D35已完整收束，旧test/外部及患者/新数据/服务器Git/PR边界不变，goal ACTIVE。
+
+# 历史入口：SS07 D35 已终验，D36 残差诊断接续
 
 2026-12-03：D35 全147项、独立保存状态/缓存核验及完整七图正文已通过有限制终验，个人HQ均r=0.188496636，仍低于强C/K约0.23153/0.23160，尚无SOTA证据。完整结果与归档收束，原训练队列已结束，不重启或追加HQ网格。[图文终验](../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/COORDINATOR_FINAL_REVIEW.md)。
 

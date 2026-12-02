@@ -1,5 +1,7 @@
 # PUB-01-S03_SS07 — 全量强基线上的连续性增量研究
 
+> 2026-12-03 当前：D36完成85CAL/49人18组合谱诊断，原科学计算后的CSV双重关闭EXIT1完整保留，独立收尾EXIT0；协调24个固定raw-cache段点检及全6918段CSV汇总复核通过，最大1.11e−15，0新NN/拟合。[实际结果](../../../../../reports/pub_01/s03/incremental_continuity/residual_spectrum/run01/COORDINATOR_RESULT_REVIEW.md)。高共有残差亦可来自共同−target，不能直接推出可学频段。下一仅核算跨family EEG残差线性探针的分组/统计/预算，未开新fit；D36图文归档收束，强C/K最佳不变，goal ACTIVE、未达SOTA。
+
 > 2026-12-03 当前接续：D35全147项数值核验及完整七图正文终验通过有限制，个人HQ r=0.188496636未超过强C/K，原队列结束。唯一下一步为[D36固定残差谱诊断](../../../../../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/COORDINATOR_NEXT_DECISION.md)：只读D33原85条CAL/49人三seed HELD/IS缓存，七预定频段/3840合法段，0新NN或拟合，不开旧VAL/test/外部。实际源/统计定义核对后执行，D35归档同时收束。共有残差不直接证明新模型可学，goal ACTIVE、未达SOTA。
 
 > 2026-12-03 当前状态：D35 全部147项训练/真实退出及独立数值核验已完成，5,864,581更新/809轮；原目标与选中缓存全2,256块最大差3.89e-16，0新NN/optimizer。共享→个人HQ均r为0.181099324→0.188496636，80项选中−1；仍低于个人T/W及固定C/K。完整图文/归档收束中，原队列不重启；旧test/外部冻结，goal ACTIVE，SOTA/投稿目标未达到。[独立结果审阅](../../../../../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/COORDINATOR_RESULT_REVIEW.md)。
@@ -34,7 +36,7 @@
 |---|---|
 | Subtask ID | PUB-01-S03_SS07 |
 | Parent Node / Task | PUB-01-S03 / PUB-01 |
-| Status | ACTIVE — D35完整数值/图文终验通过有限制，个人HQ未超过强C/K；接D36既有CAL缓存残差谱诊断的实现与一次源核对，0新NN/拟合，D35归档同时收束。SOTA/独立泛化目标未达到 |
+| Status | ACTIVE — D36谱诊断及有限独立数值核验完成，原收尾EXIT1与后置验证EXIT0分别保留；图文收束及跨family EEG残差可预测性探针可行性核算中，0新拟合。C/K最佳未变，SOTA/独立泛化目标未达到 |
 | Patient Data | FORBIDDEN |
 | Upstream | SS02 与 SS06 已冻结；不改写其结果 |
 | Inputs | 2203 上既有合法 SparrKULee 资产、原 Transformer/XLSR19 功能实现、原 fold4 清单及完整训练配置；2026-11-02真人授权的ds004408 v1.0.8公开EEG/对应音频/必要metadata（固定b2d91784，唯一新范围） |
