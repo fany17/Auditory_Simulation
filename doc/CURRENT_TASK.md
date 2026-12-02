@@ -1,4 +1,12 @@
-# 当前入口：SS07 D35个人HQ已正式训练
+# 当前入口：SS07 D35 完整训练及独立数值核验已完成
+
+2026-12-03：147 项个人 HQ 全部真实成功退出，5,864,581 更新、809 轮。协调独立核全部保存状态、严格选点、成本及原目标/选中缓存评分，147 项 / 2,256 块最大差 3.89e-16，0 新 NN / optimizer / 仿射重拟合。[独立结果审阅](../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/COORDINATOR_RESULT_REVIEW.md) · [真实审计回执](../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/coordinator_cache_audit_v01/COMPLETED.json)。
+
+共享 HQ → 个人 HQ 平均 r 为 0.181099324 → 0.188496636；80 / 147 项选中 −1。仍低于个人 Transformer 0.214140595、个人 Sea-Wave 0.216585948、固定 C 0.231533661 和 D33 K 0.231595782。含 −1 的内部 VAL 最大值选点不构成独立泛化证明；本轮未产生更强候选，未达到 SOTA / 投稿目标。
+
+原 D35 队列已结束，不重启或续训。现在收束完整七图/正文/轻量结果和归档，实际图文审阅后界定下一方法问题；不自动扩 HQ/DECAF 网格或重开旧 test / 外部。D1–D35 科学源与结果保留，权重/数组/a,b 只留 2203，既有患者/新数据/服务器 Git/自动 PR 合并边界不变，科研 goal ACTIVE。
+
+# 历史入口：SS07 D35个人HQ正式启动
 
 2026-12-02：D35原唯一147项队列已实际启动，监督PID3455361/UID1012/startticks148647314。四次丢弃TRAIN工程、实际源码/预算审阅通过，冻结协议SHA `55440da976644bd267d653e3b5a0e2efa66bbd66aaae66707705a79b735890e3`；代码提交2ebcd15。按原2→4→8资源门已达8活跃，协调首轮实读进度合计至少8,900更新、双卡100%，首八项−1预测及块分数与D34最大差0。[实际执行审阅](../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/COORDINATOR_EXECUTION_REVIEW.md) · [独立启动凭据](../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/COORDINATOR_LAUNCH_OBSERVATION.json) · [方案](../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/PLAN.md)。
 
