@@ -1,6 +1,6 @@
 # D35：官方 HQ 个人适配控制
 
-所属：`PUB-01-S03_SS07`。D34 已完整完成、独立复核并归档。D35 科学矩阵已由 [协调决定](../../hq_decaf_interfaces/run01/COORDINATOR_NEXT_DECISION.md) 审定；本稿落盘时工程已完成，正式 147 项尚未启动。正式源与资源核对完成后执行唯一队列，不增加实验角色。
+所属：`PUB-01-S03_SS07`。D34 已完整完成、独立复核并归档。D35 科学矩阵已由 [协调决定](../../hq_decaf_interfaces/run01/COORDINATOR_NEXT_DECISION.md) 审定，工程与正式执行审阅已通过。唯一原队列已于 2026-12-02 12:23 UTC 实际启动，监督器3455361/UID1012/startticks148647314；按冻结资源门从2→4→8项准入，未重启或改源。首批两项必需−1复核的物理输出与 r/MSE 最大差均0，随后已有真实正式更新；这不是完整性能结果。[启动原凭据](LAUNCH_OBSERVATION_V01.json) 保存各 worker 自身与父观察身份、绑定及实际更新，未读取中途性能选择新矩阵。
 
 ## 科学问题与不变条件
 
@@ -10,7 +10,7 @@
 
 每人按原记录顺序构造 512 点、hop6、B8 监督，包含尾批，不打乱。按有效目标 mask 去重同一 B8 内的全局 320 输入瓦片；完整 320 前缀不变。有效尾部仅接真实 `[N−320,N)` 输入所对应的后缀，不补零、不改 N、不覆盖此前完整瓦片。各 752 块 VAL 输出坐标及 B64 原生推理与 D34 相同，不增加 Hann 拼接。
 
-采用 D29 原目标：0.8 × 批次有效点总体 MSE − 0.2 × 逐窗 r 平均，Pearson 分母 sqrt(SSp×SSy) 下限 1e−5。AdamW lr=1e−5、WD=.01；原 CyclicLRWithRestarts（10、1.2、cosine、min_lr=1e−7），每 epoch 开始 scheduler.step，每次 optimizer.step 后 batch_step。最多 21 轮、patience5，严格 VAL r 改善，含 −1 起点回退，不选择种子或人员。
+采用 D29 原目标：0.8 × 批次有效点总体 MSE − 0.2 × 逐窗 r 平均，Pearson 分母 sqrt(SSp×SSy) 下限 1e−5。AdamW 基准 lr=1e−5、基准 WD=.01；原 CyclicLRWithRestarts（10、1.2、cosine、min_lr=1e−7）同时调整学习率与权重衰减，其中实际 WD 为基准 WD × eta × sqrt(B/(epoch_size×restart_period))，不是全程固定 .01。每 epoch 开始 scheduler.step，每次 optimizer.step 后 batch_step。最多 21 轮、patience5，严格 VAL r 改善，含 −1 起点回退，不选择种子或人员。
 
 147 项各自必需的 −1 VAL 评价同时与 D34 原 SELECTED_CACHE 和 original_BLOCKS.csv 比较：物理波形最大绝对差门 2e−5，块 r/MSE 门 1e−5，正式开始前冻结。每次选中只保存该次评价的 cache，最终直接对保存 cache 评分，不额外跑 NN。无额外完整共享 VAL pilot。
 
@@ -36,6 +36,8 @@ fresh-start-only，禁止 resume、自动重试和第二次 launch。CURRENT 保
 
 服务器唯一根：`/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_hq_control_20261202`。工程原 `input_v01/ENGINEERING_PROTOCOL_V01.json` 保留；正式 `input_v02/PROTOCOL_V01.json` SHA `55440da976644bd267d653e3b5a0e2efa66bbd66aaae66707705a79b735890e3`，FROZEN 绑定 26 源/小资产与 530 已有 stamp。含 D29 INPUTS、原 mask、实际读取的三 seed original_BLOCKS.csv、D34 规范化/正仿射身份、模型/调度源与已审权重/cache 身份。复用已核验权重 SHA 和现有 size/mtime，不重哈希原 EEG 大文件。
 
-工程结果见 [ENGINEERING.md](ENGINEERING.md)；正式结果尚未产生。完成后报告全部 147 项、−1 回退、逐 epoch、逐人、逐块、story、实际计算与继承 HQ 成本，不只呈现均值或最佳人。独立复核由协调负责，本执行稿不预写独立 PASS。原共享 HQ 的 18,000 更新及约1.30235 worker-h 是继承成本；DECAF 的训练不是本轮初始化成本。既有个人 C/K 的不同继承链及反复开发 VAL 暴露继续列出，不能当同预算盲法验证。
+工程结果见 [ENGINEERING.md](ENGINEERING.md)；完整正式结果尚未产生。完成后报告全部 147 项、−1 回退、逐 epoch、逐人、逐块、story、实际计算与继承 HQ 成本，不只呈现均值或最佳人。独立复核由协调负责，本执行稿不预写独立 PASS。原共享 HQ 的 18,000 更新及约1.30235 worker-h 是继承成本；DECAF 的训练不是本轮初始化成本。既有个人 C/K 的不同继承链及反复开发 VAL 暴露继续列出，不能当同预算盲法验证。
 
 数据/权重/信号计算仅 2203；旧 test、外部数据与患者数据均不读取。Windows 只保留代码、协议、轻量标量证据和图文。矩阵结束后的方法变化另由完整结果决定，不自动新增训练。
+
+最终标量后处理源为 `scripts/pub_01_s03_ss07_personal_hq_report.py`，服务器 `REPORT_SOURCE_V01.py`，SHA `31951e0d0bd52aeed49735987dc3428a8b799f720802a9942ec864d9bc340513`。要求原监督器实际退出、COMPLETED、147项真实Popen.wait EXIT0后才读取完整CSV/JSON；不打开模型/预测数组、norm或a/b，不重复协调缓存审计。预定6角色18规则、882人行、2256新块、全部训练轨迹/成本及7图；人员bootstrap先在各人内平均3seed，仅作探索性依赖敏感性，不作确认性证据。当前实际仅验证未完成拒绝门，见 [REPORT_GATE_CHECK](REPORT_GATE_CHECK_V01.json)，报告结果目录尚未创建，0新增NN/优化。
