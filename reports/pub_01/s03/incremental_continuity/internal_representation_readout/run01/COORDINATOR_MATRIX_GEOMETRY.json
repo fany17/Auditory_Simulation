@@ -1,0 +1,60 @@
+{
+  "roles": {
+    "P": 2,
+    "T": 64,
+    "W": 32,
+    "TW": 96
+  },
+  "seeds": [
+    1024,
+    2026,
+    31415
+  ],
+  "inner_training_sets": 6,
+  "outer_training_sets": 4,
+  "lambdas": [
+    1e-06,
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "decompositions": 120,
+  "inner_vectors": 648,
+  "outer_vectors": 48,
+  "total_vectors": 696,
+  "inner_candidate_rows": 432,
+  "inner_segment_rows": 373572,
+  "outer_rules": 18,
+  "outer_segment_rows": 20754,
+  "outer_people_rows": 882,
+  "outer_family_rows": 72,
+  "feature_RAM_FP64_bytes": 10201006080,
+  "outer_corrections_FP64_bytes": 425041920,
+  "raw_coefficient_bytes": 275616,
+  "expert_model_records": {
+    "T": 255,
+    "W": 255
+  },
+  "T_calls": 2478,
+  "T_input_windows": 158592,
+  "T_retained_windows": 143241,
+  "W_calls": 3480,
+  "W_input_sample_times": 14587656,
+  "engineering_full_T_calls_cap": 2,
+  "engineering_full_W_calls_cap": 2,
+  "engineering_optimizer_updates": 0,
+  "formal_optimizer_updates": 0,
+  "CPUs": 4,
+  "RSS_bytes": 34359738368,
+  "CUDA_reserved_bytes": 8589934592,
+  "wall_seconds": 7200,
+  "root_bytes": 1073741824,
+  "SATA_reserve_bytes": 68719476736,
+  "not_yet_executed": true,
+  "inner_people_rows": 19008
+}

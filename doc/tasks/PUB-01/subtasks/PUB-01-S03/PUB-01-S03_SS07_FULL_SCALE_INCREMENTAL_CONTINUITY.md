@@ -1,4 +1,10 @@
-# 当前入口：D37 完成且独立核验，未提高相关性
+# 当前入口：D38 内部表征读出进入实现与有界工程
+
+2026-12-03。D37完整结果、数值审计、四图/全文与归档已核验封存，相关增量阴性。协调已实际核T64/W32接口和源码/几何，批准[D38唯一矩阵](../../../../../reports/pub_01/s03/incremental_continuity/internal_representation_readout/run01/COORDINATOR_DECISION.md)：固定D33 HELD专家，P输出控制/T/W/TW四角色、三seed、四family嵌套，120分解/696向量、18规则；只用原85CAL/49人/1153段。不同个人轴语义和96/64/32容量限制保留，禁止向FULL直接移植系数。
+
+执行者在2203保存独立源和协议，最多4次丢弃无梯度T/W接口调用、0真实优化/性能pilot；实际源/有限工程一次审阅通过即运行完整冻结矩阵，不再等人的已有授权。单worker4CPU/RSS32GiB/GPU8GiB/2h/root1GiB；特征FP64在RAM复用一次提取，不复制全量cache。目前尚无D38工程或正式结果。旧D1–D37/test/外部、新数据/患者、服务器Git和自动PR边界不变，科研goal ACTIVE、未达SOTA。
+
+# 历史入口：D37 完成且独立核验，未提高相关性
 
 2026-12-03。原10分解/232向量、11输出规则和真实worker EXIT0已齐；协调独立105771检查/预定四条原EEG段点检通过，最大差1.17e−15，0重新拟合/专家NN。四图与完整中文正文已实际终验。[独立结果及图文终验](../../../../../reports/pub_01/s03/incremental_continuity/residual_probe/run01/COORDINATOR_FINAL_REVIEW.md)。
 
