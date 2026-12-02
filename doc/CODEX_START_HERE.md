@@ -1,8 +1,10 @@
-# 当前入口：SS07 D34 九项强方法实验已在2203正式运行
+# 当前入口：SS07 D34 全部完成，独立复算通过；本轮未超过强参考
 
-2026-12-02，最终 input_v05 / PROTOCOL_V02 已独立核验并唯一启动。原监督 PID3433090 / UID1012 / startticks147227595；首两HQ worker分别为3433094/147227600、3433097/147227612，四核与各自GPU绑定正确。协调在08:28 UTC独立观察两者各300次真实更新，无失败；该快照不是完整结果。[源码与工程核验](../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_IMPLEMENTATION_REVIEW.md) · [实际启动凭据](../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_LAUNCH_OBSERVATION.json)。
+2026-12-02：原九fit矩阵已完成，监督3433090及全部worker真实退出0，无失败。正式174,695更新、9个TRAIN闭式尺度解，原12工程更新另列。协调独立核15规则/11,280块/735人行/105,642原生窗口及保存状态/选点/完整账本，最大标量差3.89e-16，0新专家NN/optimizer。[实际数值审阅](../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_RESULT_REVIEW.md) · [独立回执](../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/coordinator_cache_audit_v01/COMPLETED.json)。
 
-继续原九fit队列：HQ、匹配DECAF EEG-only、完整DECAF各三seed；HQ1000轮/100个预定部署选点，DECAF最多10轮/patience3，TRAIN-only尺度校准与固定当前缓存历史干预。协议SHA a765b234314ed542cfada690c5b162f3ce50ea9252d646e451bb73b64b6bafc6，正式源提交e2410e1。先核真实身份/进度，不重复launch或工程，不按中途VAL改动。原12工程更新单列，正式上限272100更新；旧test/外部和D1–D33冻结。参数/数组仅2203，fresh-start-only；无完整D34性能结果，仍未建立独立SOTA，goal ACTIVE。
+三seed平均r：HQ 0.181099324，匹配DECAF EEG-only 0.148170659，完整DECAF 0.080788379；冻结C为0.231533661、D33 K为0.231595782。完整DECAF三seed均低于匹配EEG和同模型prior0；原历史高于反转不能单独证明有益历史增量。C/K含个人适配与双专家，不能把同评分支持写成同训练规模。内部开发证据仍未建立独立SOTA，科研goal ACTIVE。
+
+当前收束完整中文报告/七图/成本和归档，再核HQ同个人适配口径的元数据及预算可行性，不自动启动新fit。D1–D34既有结果、旧test/外部保持冻结；不重启已完成队列，不追加DECAF网格。全部权重/数组/尺度参数仍只留2203，无患者、新数据、服务器Git或自动PR合并。
 
 # 历史入口：SS07 D33 完整完成并独立核验
 

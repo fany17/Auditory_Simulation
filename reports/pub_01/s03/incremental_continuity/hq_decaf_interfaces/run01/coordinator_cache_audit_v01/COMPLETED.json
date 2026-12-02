@@ -1,0 +1,661 @@
+{
+  "passed": true,
+  "protocol_sha256": "a765b234314ed542cfada690c5b162f3ce50ea9252d646e451bb73b64b6bafc6",
+  "auditor_source_sha256": "aef38dd3c67783040c1c1067fbb8da98dc6cbfbfe063f8ec234432baf5a991df",
+  "absolute_tolerance": 2e-10,
+  "CPU_affinity": [
+    40,
+    41,
+    42,
+    43
+  ],
+  "expert_NN": 0,
+  "optimizer_updates": 0,
+  "jobs": [
+    {
+      "role": "HQ",
+      "seed": 1024,
+      "epochs": 1000,
+      "updates": 6000,
+      "selected_epoch": 1000,
+      "saved_state": {
+        "SELECTED": {
+          "epoch": 1000,
+          "updates": 6000,
+          "optimizer_tensors": 134,
+          "active_parameters": 11094273,
+          "floating_model_state_values": 11094273,
+          "sha256": "16f26f19a7e1665b64a1ed01f21481a23c0fb9b28a0874a4563d3b0aee7759df"
+        },
+        "CURRENT": {
+          "epoch": 1000,
+          "updates": 6000,
+          "optimizer_tensors": 134,
+          "active_parameters": 11094273,
+          "floating_model_state_values": 11094273,
+          "sha256": "01b43fb1ad8c06ac048e4e8a6662d9347fa0a139a20fca65d3acc53986923f20"
+        }
+      },
+      "prediction_counts": {
+        "EEG_calls": 17643,
+        "EEG_windows": 989933,
+        "EEG_time_points": 316778560,
+        "forecaster_calls": 0,
+        "forecaster_windows": 0,
+        "dynamic_gate_calls": 0,
+        "dynamic_gate_windows": 0
+      },
+      "training_counts": {
+        "EEG_calls": 6000,
+        "EEG_windows": 384000,
+        "EEG_time_points": 122880000,
+        "supervised_current_target_points": 122880000,
+        "teacher_raw_minmax_target_points": 0,
+        "teacher_context_target_points": 0,
+        "forecaster_calls": 0,
+        "forecaster_windows": 0,
+        "dynamic_gate_calls": 0,
+        "dynamic_gate_windows": 0
+      }
+    },
+    {
+      "role": "HQ",
+      "seed": 2026,
+      "epochs": 1000,
+      "updates": 6000,
+      "selected_epoch": 960,
+      "saved_state": {
+        "SELECTED": {
+          "epoch": 960,
+          "updates": 5760,
+          "optimizer_tensors": 134,
+          "active_parameters": 11094273,
+          "floating_model_state_values": 11094273,
+          "sha256": "110a1536ff2b9b5530ff94efdecbbe6d5122f03cf6e331af4a1669cc818be364"
+        },
+        "CURRENT": {
+          "epoch": 1000,
+          "updates": 6000,
+          "optimizer_tensors": 134,
+          "active_parameters": 11094273,
+          "floating_model_state_values": 11094273,
+          "sha256": "18295da5c7f8b7469129afc52bfbdfaeb4a23286099dbc87cf393abf2406cc8a"
+        }
+      },
+      "prediction_counts": {
+        "EEG_calls": 17643,
+        "EEG_windows": 989933,
+        "EEG_time_points": 316778560,
+        "forecaster_calls": 0,
+        "forecaster_windows": 0,
+        "dynamic_gate_calls": 0,
+        "dynamic_gate_windows": 0
+      },
+      "training_counts": {
+        "EEG_calls": 6000,
+        "EEG_windows": 384000,
+        "EEG_time_points": 122880000,
+        "supervised_current_target_points": 122880000,
+        "teacher_raw_minmax_target_points": 0,
+        "teacher_context_target_points": 0,
+        "forecaster_calls": 0,
+        "forecaster_windows": 0,
+        "dynamic_gate_calls": 0,
+        "dynamic_gate_windows": 0
+      }
+    },
+    {
+      "role": "HQ",
+      "seed": 31415,
+      "epochs": 1000,
+      "updates": 6000,
+      "selected_epoch": 960,
+      "saved_state": {
+        "SELECTED": {
+          "epoch": 960,
+          "updates": 5760,
+          "optimizer_tensors": 134,
+          "active_parameters": 11094273,
+          "floating_model_state_values": 11094273,
+          "sha256": "916cab5f9ca7c6424001eba12388fb96dc0ed69d58411a8e545104a7b7d88ead"
+        },
+        "CURRENT": {
+          "epoch": 1000,
+          "updates": 6000,
+          "optimizer_tensors": 134,
+          "active_parameters": 11094273,
+          "floating_model_state_values": 11094273,
+          "sha256": "7af23dee6a789c2459b7760fce5b4f2b71b283706c5553c44f5ecd76359929fa"
+        }
+      },
+      "prediction_counts": {
+        "EEG_calls": 17643,
+        "EEG_windows": 989933,
+        "EEG_time_points": 316778560,
+        "forecaster_calls": 0,
+        "forecaster_windows": 0,
+        "dynamic_gate_calls": 0,
+        "dynamic_gate_windows": 0
+      },
+      "training_counts": {
+        "EEG_calls": 6000,
+        "EEG_windows": 384000,
+        "EEG_time_points": 122880000,
+        "supervised_current_target_points": 122880000,
+        "teacher_raw_minmax_target_points": 0,
+        "teacher_context_target_points": 0,
+        "forecaster_calls": 0,
+        "forecaster_windows": 0,
+        "dynamic_gate_calls": 0,
+        "dynamic_gate_windows": 0
+      }
+    },
+    {
+      "role": "DECAF_EEG",
+      "seed": 1024,
+      "epochs": 8,
+      "updates": 33880,
+      "selected_epoch": 5,
+      "saved_state": {
+        "SELECTED": {
+          "epoch": 5,
+          "updates": 21175,
+          "optimizer_tensors": 132,
+          "active_parameters": 11085057,
+          "floating_model_state_values": 11094273,
+          "sha256": "71db701d76a79e3a2965b18bebf8b2a24a50a5923ad3d152571bf5382f4689e3"
+        },
+        "CURRENT": {
+          "epoch": 8,
+          "updates": 33880,
+          "optimizer_tensors": 132,
+          "active_parameters": 11085057,
+          "floating_model_state_values": 11094273,
+          "sha256": "0dab710551e8cfc8865e4cd6198c6cfd5e3dd8f05ed05d72b52c107a4108b46d"
+        }
+      },
+      "prediction_counts": {
+        "EEG_calls": 3849,
+        "EEG_windows": 212841,
+        "EEG_time_points": 47676384,
+        "forecaster_calls": 0,
+        "forecaster_windows": 0,
+        "dynamic_gate_calls": 0,
+        "dynamic_gate_windows": 0
+      },
+      "training_counts": {
+        "EEG_calls": 33880,
+        "EEG_windows": 2168320,
+        "EEG_time_points": 485703680,
+        "supervised_current_target_points": 485703680,
+        "teacher_raw_minmax_target_points": 0,
+        "teacher_context_target_points": 0,
+        "forecaster_calls": 0,
+        "forecaster_windows": 0,
+        "dynamic_gate_calls": 0,
+        "dynamic_gate_windows": 0
+      }
+    },
+    {
+      "role": "DECAF_EEG",
+      "seed": 2026,
+      "epochs": 8,
+      "updates": 33880,
+      "selected_epoch": 5,
+      "saved_state": {
+        "SELECTED": {
+          "epoch": 5,
+          "updates": 21175,
+          "optimizer_tensors": 132,
+          "active_parameters": 11085057,
+          "floating_model_state_values": 11094273,
+          "sha256": "228a62d57117811a12c0392fa1d95d3c4c494431a700a83a61451a2c744f6dd2"
+        },
+        "CURRENT": {
+          "epoch": 8,
+          "updates": 33880,
+          "optimizer_tensors": 132,
+          "active_parameters": 11085057,
+          "floating_model_state_values": 11094273,
+          "sha256": "7bcccd5c146189f9da15d8169166ecf9f573d73d7f7c3435da7e3a9a5c051bc3"
+        }
+      },
+      "prediction_counts": {
+        "EEG_calls": 3849,
+        "EEG_windows": 212841,
+        "EEG_time_points": 47676384,
+        "forecaster_calls": 0,
+        "forecaster_windows": 0,
+        "dynamic_gate_calls": 0,
+        "dynamic_gate_windows": 0
+      },
+      "training_counts": {
+        "EEG_calls": 33880,
+        "EEG_windows": 2168320,
+        "EEG_time_points": 485703680,
+        "supervised_current_target_points": 485703680,
+        "teacher_raw_minmax_target_points": 0,
+        "teacher_context_target_points": 0,
+        "forecaster_calls": 0,
+        "forecaster_windows": 0,
+        "dynamic_gate_calls": 0,
+        "dynamic_gate_windows": 0
+      }
+    },
+    {
+      "role": "DECAF_EEG",
+      "seed": 31415,
+      "epochs": 8,
+      "updates": 33880,
+      "selected_epoch": 5,
+      "saved_state": {
+        "SELECTED": {
+          "epoch": 5,
+          "updates": 21175,
+          "optimizer_tensors": 132,
+          "active_parameters": 11085057,
+          "floating_model_state_values": 11094273,
+          "sha256": "6f58959764944829a81c7bba2d1f4f4f2bcedb114568b16ec788836b36be652d"
+        },
+        "CURRENT": {
+          "epoch": 8,
+          "updates": 33880,
+          "optimizer_tensors": 132,
+          "active_parameters": 11085057,
+          "floating_model_state_values": 11094273,
+          "sha256": "c401e509b379eb0f06879d5fcbfa558c011306aa5f21e8291b6b9a2b5ab35621"
+        }
+      },
+      "prediction_counts": {
+        "EEG_calls": 3849,
+        "EEG_windows": 212841,
+        "EEG_time_points": 47676384,
+        "forecaster_calls": 0,
+        "forecaster_windows": 0,
+        "dynamic_gate_calls": 0,
+        "dynamic_gate_windows": 0
+      },
+      "training_counts": {
+        "EEG_calls": 33880,
+        "EEG_windows": 2168320,
+        "EEG_time_points": 485703680,
+        "supervised_current_target_points": 485703680,
+        "teacher_raw_minmax_target_points": 0,
+        "teacher_context_target_points": 0,
+        "forecaster_calls": 0,
+        "forecaster_windows": 0,
+        "dynamic_gate_calls": 0,
+        "dynamic_gate_windows": 0
+      }
+    },
+    {
+      "role": "DECAF_FULL",
+      "seed": 1024,
+      "epochs": 5,
+      "updates": 21175,
+      "selected_epoch": 2,
+      "saved_state": {
+        "SELECTED": {
+          "epoch": 2,
+          "updates": 8470,
+          "optimizer_tensors": 154,
+          "active_parameters": 11330466,
+          "floating_model_state_values": 11405986,
+          "sha256": "b7b3057718ff40d54e0200e90861f051d112f0176008fd064a46e3dfb5ee9c3b"
+        },
+        "CURRENT": {
+          "epoch": 5,
+          "updates": 21175,
+          "optimizer_tensors": 154,
+          "active_parameters": 11330466,
+          "floating_model_state_values": 11405986,
+          "sha256": "4c9cc80153cd73f78ecc14d09849e2b2806badf09c5dec6022ac79cd9d739bfd"
+        }
+      },
+      "prediction_counts": {
+        "EEG_calls": 3132,
+        "EEG_windows": 173613,
+        "EEG_time_points": 38889312,
+        "forecaster_calls": 3356,
+        "forecaster_windows": 185969,
+        "dynamic_gate_calls": 3356,
+        "dynamic_gate_windows": 185969
+      },
+      "training_counts": {
+        "EEG_calls": 21175,
+        "EEG_windows": 1355200,
+        "EEG_time_points": 303564800,
+        "supervised_current_target_points": 303564800,
+        "teacher_raw_minmax_target_points": 303564800,
+        "teacher_context_target_points": 260198400,
+        "forecaster_calls": 21175,
+        "forecaster_windows": 1355200,
+        "dynamic_gate_calls": 21175,
+        "dynamic_gate_windows": 1355200
+      }
+    },
+    {
+      "role": "DECAF_FULL",
+      "seed": 2026,
+      "epochs": 4,
+      "updates": 16940,
+      "selected_epoch": 1,
+      "saved_state": {
+        "SELECTED": {
+          "epoch": 1,
+          "updates": 4235,
+          "optimizer_tensors": 154,
+          "active_parameters": 11330466,
+          "floating_model_state_values": 11405986,
+          "sha256": "a99c403f4d6b65609da8abcf46f6b2f98fa9188395c258830d1010f5b31ea663"
+        },
+        "CURRENT": {
+          "epoch": 4,
+          "updates": 16940,
+          "optimizer_tensors": 154,
+          "active_parameters": 11330466,
+          "floating_model_state_values": 11405986,
+          "sha256": "67bc8ab005a24a20a9a066850f940ab5de595abae0029b2c93ea8431ba9d35ee"
+        }
+      },
+      "prediction_counts": {
+        "EEG_calls": 2893,
+        "EEG_windows": 160537,
+        "EEG_time_points": 35960288,
+        "forecaster_calls": 3117,
+        "forecaster_windows": 172942,
+        "dynamic_gate_calls": 3117,
+        "dynamic_gate_windows": 172942
+      },
+      "training_counts": {
+        "EEG_calls": 16940,
+        "EEG_windows": 1084160,
+        "EEG_time_points": 242851840,
+        "supervised_current_target_points": 242851840,
+        "teacher_raw_minmax_target_points": 242851840,
+        "teacher_context_target_points": 208158720,
+        "forecaster_calls": 16940,
+        "forecaster_windows": 1084160,
+        "dynamic_gate_calls": 16940,
+        "dynamic_gate_windows": 1084160
+      }
+    },
+    {
+      "role": "DECAF_FULL",
+      "seed": 31415,
+      "epochs": 4,
+      "updates": 16940,
+      "selected_epoch": 1,
+      "saved_state": {
+        "SELECTED": {
+          "epoch": 1,
+          "updates": 4235,
+          "optimizer_tensors": 154,
+          "active_parameters": 11330466,
+          "floating_model_state_values": 11405986,
+          "sha256": "ad068b0582d7feec9adcadcf4a8372c253a7034279de37d8a5cf4c3d304b188b"
+        },
+        "CURRENT": {
+          "epoch": 4,
+          "updates": 16940,
+          "optimizer_tensors": 154,
+          "active_parameters": 11330466,
+          "floating_model_state_values": 11405986,
+          "sha256": "020c19800dbd2046bb56c1f6420b79dbcb0d56b4ec128d74f18d3ac64c9a86e1"
+        }
+      },
+      "prediction_counts": {
+        "EEG_calls": 2893,
+        "EEG_windows": 160537,
+        "EEG_time_points": 35960288,
+        "forecaster_calls": 3117,
+        "forecaster_windows": 172942,
+        "dynamic_gate_calls": 3117,
+        "dynamic_gate_windows": 172942
+      },
+      "training_counts": {
+        "EEG_calls": 16940,
+        "EEG_windows": 1084160,
+        "EEG_time_points": 242851840,
+        "supervised_current_target_points": 242851840,
+        "teacher_raw_minmax_target_points": 242851840,
+        "teacher_context_target_points": 208158720,
+        "forecaster_calls": 16940,
+        "forecaster_windows": 1084160,
+        "dynamic_gate_calls": 16940,
+        "dynamic_gate_windows": 1084160
+      }
+    }
+  ],
+  "rules": [
+    {
+      "role": "HQ",
+      "seed": 1024,
+      "mode": "original",
+      "r": 0.18280089990299955,
+      "MSE": 0.2415335019106469,
+      "uncalibrated_numeric_MSE": 0.2638845694929564,
+      "no_warmup_r": 0.1831905483649859,
+      "no_warmup_MSE": 0.24126564445678994,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.18033429347104907
+    },
+    {
+      "role": "HQ",
+      "seed": 2026,
+      "mode": "original",
+      "r": 0.1797506168752695,
+      "MSE": 0.2426252353006827,
+      "uncalibrated_numeric_MSE": 0.26792274649822356,
+      "no_warmup_r": 0.18013669704012314,
+      "no_warmup_MSE": 0.24234507392436924,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.17672244290907693
+    },
+    {
+      "role": "HQ",
+      "seed": 31415,
+      "mode": "original",
+      "r": 0.180746454778892,
+      "MSE": 0.24271365835738737,
+      "uncalibrated_numeric_MSE": 0.260335402434015,
+      "no_warmup_r": 0.18114741266156886,
+      "no_warmup_MSE": 0.24243975837457019,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.17867172106795653
+    },
+    {
+      "role": "DECAF_EEG",
+      "seed": 1024,
+      "mode": "original",
+      "r": 0.14800595860926216,
+      "MSE": 0.24661975152817942,
+      "uncalibrated_numeric_MSE": 0.332649551171671,
+      "no_warmup_r": 0.1483443525413873,
+      "no_warmup_MSE": 0.24639330593522143,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.14593599449856834
+    },
+    {
+      "role": "DECAF_EEG",
+      "seed": 2026,
+      "mode": "original",
+      "r": 0.14974518127349326,
+      "MSE": 0.24636911902587857,
+      "uncalibrated_numeric_MSE": 0.33032555488953813,
+      "no_warmup_r": 0.15024316345772748,
+      "no_warmup_MSE": 0.24612822657031247,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.1465212151439904
+    },
+    {
+      "role": "DECAF_EEG",
+      "seed": 31415,
+      "mode": "original",
+      "r": 0.1467608377265018,
+      "MSE": 0.24658022531835247,
+      "uncalibrated_numeric_MSE": 0.32475439714396975,
+      "no_warmup_r": 0.14733312974302568,
+      "no_warmup_MSE": 0.24632952544468753,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.14561380061073353
+    },
+    {
+      "role": "DECAF_FULL",
+      "seed": 1024,
+      "mode": "original",
+      "r": 0.08332594002440923,
+      "MSE": 0.24889409493639197,
+      "uncalibrated_numeric_MSE": 0.34199700562613494,
+      "no_warmup_r": 0.08453354288057728,
+      "no_warmup_MSE": 0.24858582668140297,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.08387381535222777
+    },
+    {
+      "role": "DECAF_FULL",
+      "seed": 1024,
+      "mode": "prior0",
+      "r": 0.11737008559458935,
+      "MSE": 0.26141406498858827,
+      "uncalibrated_numeric_MSE": 0.43289937484716245,
+      "no_warmup_r": 0.11771823965301724,
+      "no_warmup_MSE": 0.26116831663197004,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.117901345025527
+    },
+    {
+      "role": "DECAF_FULL",
+      "seed": 1024,
+      "mode": "reverse",
+      "r": 0.07526095501220459,
+      "MSE": 0.24983309769669332,
+      "uncalibrated_numeric_MSE": 0.34737336231105576,
+      "no_warmup_r": 0.07616890067288855,
+      "no_warmup_MSE": 0.24952904259592576,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.08001257380391297
+    },
+    {
+      "role": "DECAF_FULL",
+      "seed": 2026,
+      "mode": "original",
+      "r": 0.07369686433622659,
+      "MSE": 0.24917961661220037,
+      "uncalibrated_numeric_MSE": 0.30714074087567217,
+      "no_warmup_r": 0.07438134470232542,
+      "no_warmup_MSE": 0.24891260245207744,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.07563908456695305
+    },
+    {
+      "role": "DECAF_FULL",
+      "seed": 2026,
+      "mode": "prior0",
+      "r": 0.10463911924228317,
+      "MSE": 0.2580664013269189,
+      "uncalibrated_numeric_MSE": 0.39250279368636143,
+      "no_warmup_r": 0.10473268014591582,
+      "no_warmup_MSE": 0.2578405335810159,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.10475833014135211
+    },
+    {
+      "role": "DECAF_FULL",
+      "seed": 2026,
+      "mode": "reverse",
+      "r": 0.07011369155749696,
+      "MSE": 0.2500543087832953,
+      "uncalibrated_numeric_MSE": 0.31247067090344266,
+      "no_warmup_r": 0.07048964640312953,
+      "no_warmup_MSE": 0.24979211916113522,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.07042736439360836
+    },
+    {
+      "role": "DECAF_FULL",
+      "seed": 31415,
+      "mode": "original",
+      "r": 0.08534233193387647,
+      "MSE": 0.2489760470274612,
+      "uncalibrated_numeric_MSE": 0.3231340517186384,
+      "no_warmup_r": 0.08675163431300004,
+      "no_warmup_MSE": 0.24859494497911763,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.09066316490256976
+    },
+    {
+      "role": "DECAF_FULL",
+      "seed": 31415,
+      "mode": "prior0",
+      "r": 0.09886278721541769,
+      "MSE": 0.27429907942892995,
+      "uncalibrated_numeric_MSE": 0.4578154045501832,
+      "no_warmup_r": 0.09905221697783934,
+      "no_warmup_MSE": 0.2740347753067909,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.10095857730844411
+    },
+    {
+      "role": "DECAF_FULL",
+      "seed": 31415,
+      "mode": "reverse",
+      "r": 0.0765094498042252,
+      "MSE": 0.2497834986842485,
+      "uncalibrated_numeric_MSE": 0.3268348056644233,
+      "no_warmup_r": 0.07756507624649231,
+      "no_warmup_MSE": 0.24940705362088086,
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "native_person_macro_r": 0.07648580029653425
+    }
+  ],
+  "checked_support": {
+    "blocks": 11280,
+    "people": 735,
+    "stories": 75,
+    "native_windows": 105642
+  },
+  "scalar_checks": 99036,
+  "max_scalar_abs_difference": 3.885780586188048e-16,
+  "max_prior0_abs_difference": 0.0,
+  "wall_seconds": 16.404862717958167,
+  "CPU_seconds": 18.62902922,
+  "peak_RSS": 815955968,
+  "limitations": [
+    "No EEG-to-expert NN replay.",
+    "No new forecaster NN replay for reverse/original.",
+    "TRAIN affine parameters are byte-bound and their support checked, not refitted.",
+    "Validation selection verified against all stored checkpoints metrics; only selected predictions numerically rescored.",
+    "Internal development evidence does not establish independent SOTA."
+  ]
+}
