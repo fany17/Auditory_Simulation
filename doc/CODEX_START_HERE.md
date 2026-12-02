@@ -2,9 +2,9 @@
 
 2026-12-02：原 V03 唯一矩阵已完成297项专家训练、18项门控、16,948,959次正式更新和全部90条评分。真实EVALUATE_EXIT/SUPERVISOR_EXIT/EXIT均为0，原监督及评价进程均已退出，不重启旧队列。协调从保存状态与缓存独立核297专家、90门控epoch、134物理记录、67,680块/4,410人表/90规则，最大block r差6.328e-15；该核验不重放EEG→专家NN。[独立核验及科学结论](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_FINAL_CACHE_REVIEW.md)。
 
-FULL-HELD-K开发r=0.231595782，对原固定C=0.231533661仅+0.000062121；三seed均正，但去掉audiobook_5_2后为负，H未稳定超过常数/归零控制。当前仍非SOTA或历史机制证据。完整报告与七图已实际审阅，执行者继续轻量归档/提交。[完整报告](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/REPORT.md)。新专家实测277.141 worker小时，不沿用原93小时估算。
+FULL-HELD-K开发r=0.231595782，对原固定C=0.231533661仅+0.000062121；三seed均正，但去掉audiobook_5_2后为负，H未稳定超过常数/归零控制。当前仍非SOTA或历史机制证据。完整报告与七图已实际审阅，结果和完整归档已提交推送；协调已核验HTML/ZIP字节、全部本地链接和包内报告。[完整报告](../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/REPORT.md)。新专家实测277.141 worker小时，不沿用原93小时估算。
 
-下一工作仍在SS07：先准备官方HappyQuokka EEG-only与完整DECAF同协议强方法对照，核实源码、teacher/部署差异、时间权限、归一化和真实预算，再冻结唯一矩阵；当前无新增训练。D1–D33结果、旧test/外部冻结，只有原TRAIN/VAL可用于后续开发；无新数据、患者、服务器Git、下游或自动PR合并。整体goal ACTIVE，未以本轮完成缩减研究目标。
+下一工作仍在SS07：准备官方HappyQuokka、DECAF匹配EEG-only控制与完整DECAF三个强方法角色（源码已证实不能合并），核实源码、teacher/部署差异、时间权限、归一化和真实预算，再冻结唯一矩阵；当前无新增训练。D1–D33结果、旧test/外部冻结，只有原TRAIN/VAL可用于后续开发；无新数据、患者、服务器Git、下游或自动PR合并。整体goal ACTIVE，未以本轮完成缩减研究目标。
 
 # 历史入口（D33决定前）：D32诊断完成；核算真实OOF校准可行性
 

@@ -1,0 +1,50 @@
+{
+  "status": "METADATA_CONDITIONAL_CHECK_NOT_EXPERIMENT_FREEZE",
+  "source_path": "reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/INPUTS.json",
+  "source_sha256": "f433f21f7652dc4953c2de1950db05b09ae88baa4519f7a4f1238287e801f70c",
+  "source_HQ_commit": "cad9ddc55953a6e5d33609fa63136e65e9f9b853",
+  "source_DECAF_commit": "f4c5dbeafa93e97abb32bf189d6d1b5cb6df3332",
+  "TRAIN_records": 426,
+  "TRAIN_people": 70,
+  "TRAIN_samples": 24297126,
+  "VAL_records": 49,
+  "VAL_people": 49,
+  "VAL_samples": 2935045,
+  "subject_ids_max": 71,
+  "VAL_subjects_not_in_TRAIN": [],
+  "HQ_record_shorter_640": 0,
+  "HQ_B64_drop_last_1000epochs": {
+    "steps": 6000,
+    "crops": 384000,
+    "points_5s": 122880000,
+    "points_10s": 245760000
+  },
+  "DECAF_conditionals": [
+    {
+      "EEG_shift_samples_not_selected": 0,
+      "TRAIN_span448_hop89_windows": 271064,
+      "B64_drop_last_steps_per_epoch": 4235,
+      "discarded_tail_windows_per_epoch": 24,
+      "10epoch_max_updates": 42350,
+      "10epoch_current224_target_presentations": 607129600,
+      "VAL_native_span448hop448_scored224_windows": 6518,
+      "Noam_warmup_steps": 12705,
+      "Noam_peak_lr": 0.0007841654083435844
+    },
+    {
+      "EEG_shift_samples_not_selected": 32,
+      "TRAIN_span448_hop89_windows": 270946,
+      "B64_drop_last_steps_per_epoch": 4233,
+      "discarded_tail_windows_per_epoch": 34,
+      "10epoch_max_updates": 42330,
+      "10epoch_current224_target_presentations": 606842880,
+      "VAL_native_span448hop448_scored224_windows": 6509,
+      "Noam_warmup_steps": 12699,
+      "Noam_peak_lr": 0.0007843506369769329
+    }
+  ],
+  "TRAIN_or_VAL_array_reads": 0,
+  "model_imports": 0,
+  "NN": 0,
+  "optimizer_updates": 0
+}

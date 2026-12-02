@@ -1,6 +1,6 @@
 # PUB-01-S03_SS07 — 全量强基线上的连续性增量研究
 
-> 2026-12-02 最新：D33完整297专家+18门控、16,948,959更新及90规则已真实退出0；独立缓存/保存状态复算通过，0新专家NN。FULL-HELD-K r=0.231595782，仅比C高0.000062121；去book5_2后优势转负，H未建立连续历史收益。完整报告/七图审阅通过有限制，归档提交收束中。下一仅准备官方HappyQuokka EEG-only/完整DECAF的同协议源码接口与预算，实际矩阵待协调冻结，不自动训练或重开旧test/外部。持续goal ACTIVE，未达SOTA/投稿目标。[独立审阅](../../../../../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_FINAL_CACHE_REVIEW.md)。
+> 2026-12-02 最新：D33完整297专家+18门控、16,948,959更新及90规则已真实退出0；独立缓存/保存状态复算通过，0新专家NN。FULL-HELD-K r=0.231595782，仅比C高0.000062121；去book5_2后优势转负，H未建立连续历史收益。完整报告/七图审阅通过有限制，结果与完整归档已提交推送且归档实物核验通过。下一准备官方HappyQuokka、DECAF匹配EEG-only与完整DECAF三个角色的源码接口与预算，实际矩阵待协调冻结，不自动训练或重开旧test/外部。持续goal ACTIVE，未达SOTA/投稿目标。[独立审阅](../../../../../reports/pub_01/s03/incremental_continuity/source_held_reliability/run01/COORDINATOR_FINAL_CACHE_REVIEW.md)。
 
 > 2026-11-30 D32完成：18固定状态/90目标行真实退出，K初始15关键项独立协方差复算最大差2.22e−16；45组TRAIN目标和r均改善，D31九项VAL却下降。没有MSE静态梯度范数主导或重汇总后方向翻转的证据，不据此改loss/人员权重训练。[D32终验](../../../../../reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/COORDINATOR_FINAL_REVIEW.md)。当前仅做[真正OOF分组与成本可行性](../../../../../reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/COORDINATOR_NEXT_DECISION.md)，核所有上游排除、每人覆盖、完整训练成本后再冻唯一矩阵；尚无新增fit/NN，固定C与旧结果保留。
 
