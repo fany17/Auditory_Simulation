@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "seeds": [
+    {
+      "seed": 1024,
+      "selected_epoch_counts": {
+        "-1": 28,
+        "0": 19,
+        "1": 2
+      },
+      "executed_epoch_counts": {
+        "5": 28,
+        "6": 19,
+        "7": 2
+      },
+      "selected_prefix_updates": 164494,
+      "last_r": 0.13125240990940615,
+      "last_MSE": 0.31731682429743724,
+      "last_r_below_initial": 49,
+      "online_TRAIN_loss_decreased": 49,
+      "worker_hours": 24.247049399644602,
+      "CPU_hours": 22.355732316490002,
+      "Popen_wait_hours": 24.314516141655233
+    },
+    {
+      "seed": 2026,
+      "selected_epoch_counts": {
+        "-1": 25,
+        "0": 23,
+        "1": 1
+      },
+      "executed_epoch_counts": {
+        "5": 25,
+        "6": 23,
+        "7": 1
+      },
+      "selected_prefix_updates": 176095,
+      "last_r": 0.1273216113551692,
+      "last_MSE": 0.32008475633527805,
+      "last_r_below_initial": 48,
+      "online_TRAIN_loss_decreased": 49,
+      "worker_hours": 24.47915130779393,
+      "CPU_hours": 22.459233386735,
+      "Popen_wait_hours": 24.540313207464642
+    },
+    {
+      "seed": 31415,
+      "selected_epoch_counts": {
+        "-1": 27,
+        "0": 18,
+        "1": 4
+      },
+      "executed_epoch_counts": {
+        "5": 27,
+        "6": 18,
+        "7": 4
+      },
+      "selected_prefix_updates": 186992,
+      "last_r": 0.1265045174134244,
+      "last_MSE": 0.309262770463135,
+      "last_r_below_initial": 49,
+      "online_TRAIN_loss_decreased": 49,
+      "worker_hours": 24.1886254258124,
+      "CPU_hours": 22.197489933630557,
+      "Popen_wait_hours": 24.254983856530615
+    }
+  ],
+  "mean_last_r": 0.1283595128926666,
+  "mean_last_MSE": 0.3155547836986168,
+  "last_r_below_initial": 146,
+  "online_TRAIN_loss_decreased": 147,
+  "selected_strict_improvement": 67,
+  "fallback_minus1": 80,
+  "mean_online_TRAIN_loss_change": -0.1223677960590076,
+  "worker_hours": 72.91482613325093,
+  "CPU_hours": 67.01245563685555,
+  "queue_hours": 9.297202533804683,
+  "Popen_wait_worker_hours": 73.1098132056505,
+  "Popen_minus_fit_body_seconds": 701.9534606384113,
+  "training_update_fraction_of_cap": 0.2616317799370076,
+  "selected_prefix_updates": 527581,
+  "inherited_shared_HQ_updates": 18000,
+  "inherited_shared_HQ_worker_hours": 1.302351896735555,
+  "total_HQ_lineage_updates": 5882581,
+  "total_HQ_lineage_worker_hours": 74.21717802998648,
+  "max_GPU_allocated": 551150592,
+  "max_GPU_reserved": 807403520,
+  "max_RSS": 2188570624,
+  "total_CURRENT_bytes": 19605585643,
+  "total_SELECTED_bytes": 6529780425,
+  "total_selected_cache_bytes": 70250838,
+  "initial_reproduction_prediction_maxabs": 0.0,
+  "initial_reproduction_r_maxabs": 0.0,
+  "initial_reproduction_MSE_maxabs": 0.0,
+  "source_sha256": "3a39f2670c265a3c11fcaf79efcf6b43cc7578ce1ad0abf3d28ab933b2e39bad",
+  "elapsed_seconds": 0.030912478920072317,
+  "expert_NN": 0,
+  "optimizer_updates": 0,
+  "real_array_reads": 0,
+  "interpretation": "Online TRAIN loss is window-count-weighted batch objective along changing weights, not a fixed-parameter epoch rescore. Last/selected use already saved VAL scalars. Selection includes minus1 and reuses development VAL; no confirmatory inference."
+}

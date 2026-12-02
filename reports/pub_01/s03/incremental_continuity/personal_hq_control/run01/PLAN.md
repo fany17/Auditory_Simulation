@@ -1,5 +1,7 @@
 # D35：官方 HQ 个人适配控制
 
+2026-12-03完成补充：原147项全部成功退出，原监督已退出，5,864,581更新/809轮/80项选−1。个人HQ均r0.188496636，仍低C；完整保存状态/缓存独立审计实际PASS_WITH_LIMITATIONS，范围见[协调审阅](COORDINATOR_RESULT_REVIEW.md)。完整[REPORT](REPORT.md)、[REVIEW](REVIEW.md)和[单一下一方向提案](NEXT_SCOPE.md)已落盘；原source/protocol保持冻结，后续未新fit。下文启动快照与预定上限保留为历史，不当作仍在训练。
+
 所属：`PUB-01-S03_SS07`。D34 已完整完成、独立复核并归档。D35 科学矩阵已由 [协调决定](../../hq_decaf_interfaces/run01/COORDINATOR_NEXT_DECISION.md) 审定，工程与正式执行审阅已通过。唯一原队列已于 2026-12-02 12:23 UTC 实际启动，监督器3455361/UID1012/startticks148647314；按冻结资源门从2→4→8项准入，未重启或改源。首批两项必需−1复核的物理输出与 r/MSE 最大差均0，随后已有真实正式更新；这不是完整性能结果。[启动原凭据](LAUNCH_OBSERVATION_V01.json) 保存各 worker 自身与父观察身份、绑定及实际更新，未读取中途性能选择新矩阵。
 
 ## 科学问题与不变条件
