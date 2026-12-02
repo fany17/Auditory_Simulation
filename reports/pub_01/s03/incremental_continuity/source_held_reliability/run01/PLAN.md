@@ -1,6 +1,8 @@
 # D33实现与预算
 
-当前状态（2026-11-30）：**V03正式训练已启动，D33 ACTIVE**。冻结代码/协议已提交推送 `8c2c327`；唯一launcher PID1742060、supervisor PID1742077（UID1012/startticks131229983）。已实际确认8名worker四核绑定并持续更新；原始启动与独立复核见[启动观察](COORDINATOR_LAUNCH_OBSERVATION.json)。尚无完整科学评分，不能把启动或工程通过当作性能改善。T仅允许新建训练，恢复继续禁止。
+当前状态（2026-12-02）：**D33完整矩阵已完成并真实退出0；SS07及持续goal仍ACTIVE**。297专家/16,936,359更新、18门控/12,600更新及全部90规则已产出，完整结果与成本见[REPORT](REPORT.md)，[真实总退出](results/SUPERVISOR_EXIT.json)。原supervisor1742077及evaluator3418796均已退出，不重启本轮。K仅有极小开发增益，H未建立历史贡献，不能称SOTA。
+
+历史启动（2026-11-30）：冻结代码/协议提交推送 `8c2c327`；唯一launcher PID1742060、supervisor PID1742077（UID1012/startticks131229983）。当时已确认8名worker四核绑定并更新；原始独立复核见[启动观察](COORDINATOR_LAUNCH_OBSERVATION.json)。T仅允许新建训练，恢复继续禁止；三项W_INITIAL随后明确修订至24h，其余fit原12h，详见资源回执和最终成本。
 
 以下为启动前制定的方案与工程历史。科学矩阵以[协调决定](COORDINATOR_DECISION.md)为准：唯一既有D24 fold0，297专家固定末轮（W initial77、W个人14、T个人3），18个HELD/IS来源K/I/H门控固定5轮，FULL/HELPER部署和干预共90条seed级评分。不运行其它分折。
 
