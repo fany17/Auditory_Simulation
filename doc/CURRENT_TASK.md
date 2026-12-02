@@ -1,4 +1,10 @@
-# 当前入口：D37 原唯一真实 EEG 残差探针已启动
+# 当前入口：D37 完成且独立核验，未提高相关性
+
+2026-12-03。原10分解/232向量、11输出规则和真实worker EXIT0已齐；协调独立105771检查/预定四条原EEG段点检通过，最大差1.17e−15，0重新拟合/专家NN。四图与完整中文正文已实际终验。[独立结果及图文终验](../reports/pub_01/s03/incremental_continuity/residual_probe/run01/COORDINATOR_FINAL_REVIEW.md)。
+
+同49人/1153段CAL上，固定C均r=0.228002553，EEG残差后0.227842089，三seed及四family均下降；MSE改善约99.797%来自截距。该有界残差类不保留为性能候选，不扩λ/lag或重新运行D37，不将CAL与旧VAL绝对分数直接排名。goal ACTIVE、未达SOTA。当前完成绑定提交的全文归档并确定下一有证据的方法方向，尚无下一新训练矩阵启动；旧test/外部、患者、新数据、服务器Git与自动PR边界不变。以下为历史快照。
+
+# 历史入口：D37 原唯一真实 EEG 残差探针已启动
 
 2026-12-03。原 input_v02 / 协议 b9db6092608fb4970646e26f122a630b79ace6d94859be533470494716482ecc 已通过实际源码/合成/预算审阅，执行代码提交5e9d635。监督3535827/UID1012/ticks152524728、worker3535828/UID1012/ticks152524732实际存活，CPU0–15、CUDA空；协调首轮观察已处理24条record的1,282,560个目标点充分统计，无失败。[执行审阅](../reports/pub_01/s03/incremental_continuity/residual_probe/run01/COORDINATOR_EXECUTION_REVIEW.md) · [真实启动观察](../reports/pub_01/s03/incremental_continuity/residual_probe/run01/COORDINATOR_LAUNCH_OBSERVATION.json)。
 
