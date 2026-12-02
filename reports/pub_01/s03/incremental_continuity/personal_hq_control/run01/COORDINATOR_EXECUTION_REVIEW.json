@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "scope": "D35 actual implementation/engineering/resource review; permits the single frozen formal queue, not scientific gain or SOTA acceptance",
+  "protocol_sha256": "55440da976644bd267d653e3b5a0e2efa66bbd66aaae66707705a79b735890e3",
+  "engineering_sha256": "b8056f768876eae2f7b892187e49025ac329b0d97f02b177c06bbcb50a46681b",
+  "engineering_protocol_sha256": "a6db35b19630219dc125c5c35f340ffd92fe86453a8f3777c60d316ec48db360",
+  "reviewed_runtime_sources": {
+    "pub_01_s03_ss07_personal_hq.py": "668082f0bf46554852561c16a1952a6e406683b1c4a2baedb6250c47d4066305",
+    "pub_01_s03_ss07_personal_hq_core.py": "acb69aa9792385b96f53b1023275f5834132b71a2b47e75b8ded66814cfbd9a4",
+    "pub_01_s03_ss07_personal_hq_engineering.py": "56a35f69f629c263a99f1ffba7f8f751a8443062feaae6c49589065db40d0064",
+    "pub_01_s03_ss07_personal_hq_train.py": "eee3f9ae73f14e39c5316ade19532eee34300943663e651bfa626e194a053e8d"
+  },
+  "actual_source_bindings_verified": 26,
+  "actual_existing_stamps_verified": 530,
+  "independent_local_AST_and_server_bytes_equal": true,
+  "engineering_core_and_helpers_unchanged_from_executed_source": true,
+  "engineering_true_exit": {
+    "PID": 3452472,
+    "UID": 1012,
+    "startticks": 148497009,
+    "exit_code": 0,
+    "true_Popen_wait": true,
+    "wall_seconds": 6.0505596089642495
+  },
+  "engineering_updates": 4,
+  "formal_matrix": {
+    "people": 49,
+    "seeds": [
+      1024,
+      2026,
+      31415
+    ],
+    "fits": 147,
+    "max_epochs": 21,
+    "patience": 5,
+    "initial_minus1_eligible": true,
+    "optimizer_updates_cap": 22415400
+  },
+  "independent_geometry": {
+    "native320_per_seed_all49_pass": 968520,
+    "engineering_steps": [
+      0,
+      1197,
+      1196,
+      9288
+    ],
+    "engineering_native_shapes": [
+      2,
+      5,
+      3,
+      2
+    ],
+    "max_fit_updates": 195069
+  },
+  "independent_validation_upper": {
+    "native320_windows": 603372,
+    "native_forward_calls": 10758,
+    "native320_input_sample_times": 193079040,
+    "individual_evaluations": 3234
+  },
+  "resolved_findings": [
+    "actual max5/cross-record/tail/batch1 coverage within original four updates",
+    "atomic save and measured full/model-only sizes",
+    "early-stop CURRENT records last executed epoch rather than advanced unexecuted epoch",
+    "all three original_BLOCKS.csv bound in formal protocol"
+  ],
+  "measured_checkpoint_plus_atomic_bytes": 27206618940,
+  "formal_forecast_bytes": 27693690208,
+  "root_limit_bytes": 34359738368,
+  "fixed_resources": {
+    "worker_GPU_GiB": 3,
+    "worker_RSS_GiB": 4,
+    "max_workers": 8,
+    "max_per_GPU": 4,
+    "CPU_per_worker": 4,
+    "fit_wall_h": 24,
+    "queue_wall_h": 336
+  },
+  "resource_caps_are_not_ETA": true,
+  "additional_engineering_NN_requested": 0,
+  "additional_baseline_pilot_requested": false,
+  "preserve_limits": [
+    "fresh-start only; no automatic retry/resume",
+    "required minus1 validates inherited D34 cache at pre-frozen tolerances",
+    "no personal/VAL calibration, no new data/test or architecture",
+    "report all147 with selection and complete costs; selected cache audit after completion",
+    "ordinary personal adaptation and reused internal VAL do not establish novelty or independent SOTA"
+  ],
+  "reviewed_utc": "2026-12-02T12:22:44.189239+00:00"
+}

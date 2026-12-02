@@ -1,4 +1,10 @@
-# 当前入口：SS07 D34已核验，D35个人HQ进入实现
+# 当前入口：SS07 D35个人HQ已正式训练
+
+2026-12-02：D35原唯一147项队列已实际启动，监督PID3455361/UID1012/startticks148647314。四次丢弃TRAIN工程、实际源码/预算审阅通过，冻结协议SHA `55440da976644bd267d653e3b5a0e2efa66bbd66aaae66707705a79b735890e3`；代码提交2ebcd15。按原2→4→8资源门已达8活跃，协调首轮实读进度合计至少8,900更新、双卡100%，首八项−1预测及块分数与D34最大差0。[实际执行审阅](../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/COORDINATOR_EXECUTION_REVIEW.md) · [独立启动凭据](../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/COORDINATOR_LAUNCH_OBSERVATION.json) · [方案](../reports/pub_01/s03/incremental_continuity/personal_hq_control/run01/PLAN.md)。
+
+只跟进原server2203根 `/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_hq_control_20261202` 的49人×3seed：固定共享HQ、norm/a,b，原305 TRAIN、512/hop6/B8、21轮/pat5含−1。先核真实进程再判断状态，不重复启动或自动恢复，不追加工程/网格。24h单项/336h队列仅保护上限，非ETA；完成后核全147退出、选点、完整成本及独立缓存评分，当前尚无D35完整性能结果。D34完整图文归档已独立核验收束；旧test/外部、患者/新数据/服务器Git和自动PR合并边界不变，goal ACTIVE、未达到SOTA。
+
+# 历史入口：SS07 D34已核验，D35个人HQ进入实现
 
 2026-12-02：原九fit矩阵已完成，监督3433090及全部worker真实退出0，无失败。正式174,695更新、9个TRAIN闭式尺度解，原12工程更新另列。协调独立核15规则/11,280块/735人行/105,642原生窗口及保存状态/选点/完整账本，最大标量差3.89e-16，0新专家NN/optimizer。[实际数值审阅](../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_RESULT_REVIEW.md) · [独立回执](../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/coordinator_cache_audit_v01/COMPLETED.json)。
 
