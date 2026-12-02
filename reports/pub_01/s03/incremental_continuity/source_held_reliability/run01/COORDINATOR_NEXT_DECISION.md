@@ -31,3 +31,13 @@ DECAF 的 EEG 解码、包络预测和动态融合提供一个可执行的完整
 已有 C、K、T、W、TT、WW 保持冻结。方法开发只用原 TRAIN/VAL，全部结果标为内部探索；旧 test、DTU、ds004408 不重开。新模型按同一预设评分支持给出全 seed、逐人和逐 story 结果，保持相同当前输入的历史对照，区分普通集成收益与历史贡献。所有计算、权重、缓存继续只在 2203；本地只留轻量代码与报告，不修改原 CNN/TRF/stash，不合并 PR。
 
 新一轮强方法比较仍不能自动提供独立 SOTA 结论。SHINE、SDN-Net 等相关工作和测试独立性缺口继续记账；HFFN-ID 的 Mel 重建结果不与本轮一维包络 r 排名。此处不启动这些额外模型、外部数据或新网格。下一正式实验的准入是具体源码/预算和可解释的科学比较，而非对阳性结果的保证。
+
+## 固定源码核对补充
+
+协调随后直接读取官方 HappyQuokka commit `cad9ddc55953a6e5d33609fa63136e65e9f9b853`，并独立核对 Git blob：`util/dataset.py` 为 `1bfecef4bfd518a2835d8fd6c2544f86535a44b4`，`models/FFT_block.py` 为 `5516c9006fffffa1e74d406b665a8aab5089a632`，`models/SubLayers.py` 为 `dfcacc0e4fc3ac8518ef4fe98b24756fee3a5c90`，`util/cal_pearson.py` 为 `b04e2e5f8d992d570a4e9ae1365b5a65cca2dedc`，`train.py` 为 `29c1ab7b49a5e25cc000ff0392b46d97a2fb43e0`。只读公开文本，无作者模块导入、科学数组或 NN。
+
+官方 loader 每轮每条分组记录只随机抽一个窗口；其长度为记录组数量，不是可滑窗数量。若实际输入对应 426 组，B64/drop_last=True 的 1000 轮为 6000 更新、384000 个 crop；这是条件计算，待执行端实际映射核实，不能称全数据完整覆盖 1000 遍。官方 VAL 是连续无重叠切窗并丢弃不足整窗的尾部，原入口平均窗 r；统一 60 秒指标须另明确支持与汇总。
+
+官方 Decoder 是 64→128 核7预卷积、8层前归一化 Transformer、线性输出，**没有 sigmoid**。已见人员 one-hot71 经 Linear128 后加在预卷积输出上。外层 dropout=0.3，但 ScaledDotProductAttention 构造没有传入该值，实际注意力 dropout 默认为 0.1。官方损失为逐窗 `−r + 0.2 L1`，Pearson 分母在开方后加 1e−6。固定 DECAF 的递归模型构造则明确 `g_con=False`，其 HappyQuoka 输出带 sigmoid，外层 dropout=0.6，并有自己的当前预测 min–max 路径。由此三科学角色确实不能以数学等价理由合并；未来结果不得把跨角色差异全归给历史模块。
+
+[官方固定 loader](https://github.com/jkyunnng/HappyQuokka_system_for_EEG_Challenge/blob/cad9ddc55953a6e5d33609fa63136e65e9f9b853/util/dataset.py) · [官方固定模型](https://github.com/jkyunnng/HappyQuokka_system_for_EEG_Challenge/blob/cad9ddc55953a6e5d33609fa63136e65e9f9b853/models/FFT_block.py) · [官方固定注意力/前馈](https://github.com/jkyunnng/HappyQuokka_system_for_EEG_Challenge/blob/cad9ddc55953a6e5d33609fa63136e65e9f9b853/models/SubLayers.py) · [DECAF 固定调用](https://github.com/carankt/DECAF/blob/f4c5dbeafa93e97abb32bf189d6d1b5cb6df3332/src/models/two_branch_model_recursive.py)。
