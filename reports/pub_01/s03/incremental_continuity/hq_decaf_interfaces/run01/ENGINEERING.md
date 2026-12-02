@@ -21,3 +21,5 @@
 V01把预测或目标中心方差为0时的r用where替换为常数0。对于DECAF原本两平方和各加1e−8的光滑公式，预测常量/目标非恒定时r值虽为0，仍有有效Pearson梯度；V01会错误清掉该梯度。原成功回执只证明既定有限工程通过，**不能据此宣称全部退化训练语义与作者等价**。
 
 正式版将保留DECAF原平滑公式及其梯度，把评分退化规则与TRAIN loss分开。另用纯合成常量预测/非恒定目标及固定作者loss核输出/梯度，0新真实TRAIN optimizer更新。HQ开方0的必要防护独立说明。原V01源/回执保留，此局部修正不扩大或重跑12更新工程。
+
+后续修正已实际完成：[loss_correction_v02/COMPLETED.json](loss_correction_v02/COMPLETED.json)四种case loss差全0，最大梯度差5.82e−11；常量预测/非恒定目标梯度与作者差0，保留有用梯度。真实Popen.wait退出0，0实际数组/optimizer更新。HQ零范数有限极限另列，原V01未被改写成全退化语义通过。实际正式配置见[FORMAL_PLAN.md](FORMAL_PLAN.md)。

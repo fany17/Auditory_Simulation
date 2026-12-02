@@ -2,6 +2,8 @@
 
 2026-12-02 · PUB-01-S03_SS07 · **源码/JSON 元数据准备完成，尚未冻结或启动新模型**。
 
+本页保留最初准备阶段的候选和0NN口径；随后协调已确定D34矩阵，完成12次真实TRAIN工程更新及定向合成修正。当前正式源码/预算/阶段状态以[FORMAL_PLAN.md](FORMAL_PLAN.md)为准；下面的“HQ只选末轮”等初始建议已被协调的100检查点选优取代，不作为当前执行协议。
+
 建议保留三个科学角色，在同一批选定权重上同时给出原生窗口诊断和原 752 块开发比较，不另训练第二套矩阵。官方 HappyQuokka（HQ）与完整 DECAF 的 EEG 分支在条件器、输出、dropout 和训练采样上均不同，不能合并；DECAF 仓库独立 `happyquoka` 配置也不是完整模型的匹配控制。当前建议采用论文 HQ 的 5 秒、1000 轮，以及固定 DECAF 代码的 224 点当前/224 点过去 EEG、192 点包络上下文和 lag0。这是本数据/本划分下的 **adaptation**，并未复现两篇论文的原始 benchmark。
 
 本轮只在2203读取公开源文本和既有 JSON，作者模块导入、信号数组读取、NN、optimizer 和新 fit 全为0。两份实际元数据执行成功回执为 [metadata_v01/COMPLETED.json](metadata_v01/COMPLETED.json) 和 [deployment_geometry_v01/COMPLETED.json](deployment_geometry_v01/COMPLETED.json)。D33 已报告、归档和独立核验，本准备不重跑 D33、不改 C/K/T/W/TT/WW，不读取旧 test 或外部数据。

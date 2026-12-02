@@ -138,14 +138,16 @@ def raw_eeg(model,role,x,subject=None):
 def loss(pred,target,role):
     p=pred.reshape(len(pred),-1);y=target.reshape(len(target),-1)
     pc=p-p.mean(1,keepdim=True);yc=y-y.mean(1,keepdim=True)
-    degenerate=(pc.square().sum(1)==0)|(yc.square().sum(1)==0)
     if role=='HQ':
         product=pc.square().sum(1)*yc.square().sum(1)
-        den=torch.where(degenerate,torch.ones_like(product),product).sqrt()+1e-6
+        zero=product==0
+        root=torch.where(zero,torch.zeros_like(product),torch.where(zero,torch.ones_like(product),product).sqrt())
+        den=root+1e-6
     else:den=(pc.square().sum(1)+1e-8).sqrt()*(yc.square().sum(1)+1e-8).sqrt()
     r=(pc*yc).sum(1)/den
-    # Fixed degenerate rule, not a target/window exclusion.
-    r=torch.where(degenerate,torch.zeros_like(r),r)
+    # TRAIN keeps the original smooth DECAF gradient at constant predictions.
+    # HQ zero norm uses the finite limiting numerator derivative, without sqrt(0) NaN.
+    # Scoring's zero-variance r=0 rule is separate from this differentiable loss.
     return ((-r if role=='HQ' else 1-r)+.2*(p-y).abs().mean(1)).mean()
 
 
