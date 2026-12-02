@@ -1,6 +1,6 @@
 # PUB-01-S03_SS07 — 全量强基线上的连续性增量研究
 
-> 2026-12-02 当前状态：D34原九fit矩阵及全部真实退出完成，174,695正式更新/9闭式尺度解。独立保存状态与缓存复算15规则、11,280块、735人行、105,642原生窗口通过，最大差3.89e-16，0专家NN/optimizer。HQ/匹配EEG/完整DECAF均r为0.181099324/0.148170659/0.080788379，本轮未超过个人双专家C=0.231533661；完整DECAF未建立有益历史增量。当前完整图文/成本归档收束，之后只核HQ同个人适配的实际元数据/预算，不自动新fit。D1–D34及旧test/外部冻结，goal ACTIVE、未证SOTA。[独立结果审阅](../../../../../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_RESULT_REVIEW.md)。下方启动/准备记录仅为历史。
+> 2026-12-02 当前状态：D34原九fit矩阵及全部真实退出完成，174,695正式更新/9闭式尺度解。独立保存状态与缓存复算15规则、11,280块、735人行、105,642原生窗口通过，最大差3.89e-16，0专家NN/optimizer。HQ/匹配EEG/完整DECAF均r为0.181099324/0.148170659/0.080788379，本轮未超过个人双专家C=0.231533661；完整DECAF未建立有益历史增量。当前D34完整图文/成本归档收束；D35已审定147个个人HQ fit、原305 TRAIN/512-hop6-B8/21轮pat5含−1，固定原norm/a,b及320瓦片真实尾处理，授权实现和最多4次丢弃工程更新。实际源/资源核对后正式启动，尚无D35结果。[D35具体决定](../../../../../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_NEXT_DECISION.md)。D1–D34及旧test/外部冻结，goal ACTIVE、未证SOTA。[独立结果审阅](../../../../../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_RESULT_REVIEW.md)。下方启动/准备记录仅为历史。
 
 > 2026-12-02 历史D34准备：已审定三个完整强方法角色（HQ/匹配DECAF EEG-only/完整DECAF）×三seed九fit，最多272100更新、九次TRAIN-only尺度闭式校准。HQ5秒/1000轮，每10轮部署VAL选最佳并保留末轮；DECAF lag0、224+224/末192、10轮上限/patience3，固定当前EEG的prior关闭/过去反转诊断。只原TRAIN/VAL，旧test/外部冻结。已授权实际实现、统计与最多12次TRAIN工程更新，实际代码/回执核对后正式启动，不停在smoke。[执行决定](../../../../../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_EXECUTION_DECISION.md)。尚无D34结果，goal ACTIVE。
 

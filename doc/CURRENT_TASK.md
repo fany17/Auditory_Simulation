@@ -1,10 +1,10 @@
-# 当前入口：SS07 D34 全部完成，独立复算通过；本轮未超过强参考
+# 当前入口：SS07 D34已核验，D35个人HQ进入实现
 
 2026-12-02：原九fit矩阵已完成，监督3433090及全部worker真实退出0，无失败。正式174,695更新、9个TRAIN闭式尺度解，原12工程更新另列。协调独立核15规则/11,280块/735人行/105,642原生窗口及保存状态/选点/完整账本，最大标量差3.89e-16，0新专家NN/optimizer。[实际数值审阅](../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_RESULT_REVIEW.md) · [独立回执](../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/coordinator_cache_audit_v01/COMPLETED.json)。
 
 三seed平均r：HQ 0.181099324，匹配DECAF EEG-only 0.148170659，完整DECAF 0.080788379；冻结C为0.231533661、D33 K为0.231595782。完整DECAF三seed均低于匹配EEG和同模型prior0；原历史高于反转不能单独证明有益历史增量。C/K含个人适配与双专家，不能把同评分支持写成同训练规模。内部开发证据仍未建立独立SOTA，科研goal ACTIVE。
 
-当前收束完整中文报告/七图/成本和归档，再核HQ同个人适配口径的元数据及预算可行性，不自动启动新fit。D1–D34既有结果、旧test/外部保持冻结；不重启已完成队列，不追加DECAF网格。全部权重/数组/尺度参数仍只留2203，无患者、新数据、服务器Git或自动PR合并。
+D35唯一矩阵已科学审定：从D34选定共享HQ接49人×3seed个人适配，固定原norm/a,b和320瓦片，原305 TRAIN、512/hop6/B8、21轮/pat5含−1。[具体执行决定](../reports/pub_01/s03/incremental_continuity/hq_decaf_interfaces/run01/COORDINATOR_NEXT_DECISION.md)已授权实际实现及最多4次丢弃TRAIN工程更新，源码/资源核对后正式运行；当前尚无D35训练结果。D34全文归档同时收束，原队列不重启。D1–D34、旧test/外部保持冻结，不追加DECAF网格；权重/数组/尺度参数只留2203，无患者、新数据、服务器Git或自动PR合并。
 
 # 历史入口：SS07 D33 完整完成并独立核验
 
