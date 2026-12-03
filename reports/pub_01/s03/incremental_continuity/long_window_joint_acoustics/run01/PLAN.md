@@ -20,10 +20,19 @@
 
 ENGINEERING worker3646747真EXIT0（24.478秒），仅L_E/L_EM各B8和B6两更新，总4，VALreads0，状态明确丢弃不作正式起点；实际参数628131/632001、共同初始化SHA一致，最大CUDAreserved8692695040B/RSS1913106432B。必要pure含独立PCC梯度max5.68e−14、随机流不消耗、同channel gate sentinel、真尾拼接与sampler全部通过。代码和原数值门不改，不再增加真实工程。
 
-FORMAL_BINDING已写，完整bank/六TRAIN fused/规范/原子临时预测上界4029284592B<8GiB；首B8冷耗时0.43955s×185160仅粗上限投影81387秒，非ETA，其他三步0.020–0.038s，24h/96h保护保留。当前正式尚未启动，待实际一次bound review后直接launch；所有载荷/权重/参数仅2203。
+FORMAL_BINDING已写，完整bank/六TRAIN fused/规范/原子临时预测上界4029284592B<8GiB；首B8冷耗时0.43955s×185160仅粗上限投影81387秒，非ETA，其他三步0.020–0.038s，24h/96h保护保留。历史准备时正式尚未启动，后已按bound review实际launch；所有载荷/权重/参数仅2203。
 
-## 当前实际运行：D44 ACTIVE
+## 历史实际运行：D44 ACTIVE
 
 已按唯一input_v01正式launch，父3648589/UID1012/ticks158422109。两初始worker为L_E1024=3648596/t158422123（CPU0–3/GPUbe77）及L_EM1024=3648597/t158422131（CPU4–7/GPUcd05），自身PREIMPORT/STARTED与实际/proc一致。各完整475record cache，载荷E7,080,364,460B/EM8,169,651,300B，共同初始SHAcd80e7fb同原工程且重新构造、没有丢弃state热启动。2026-12-03 23:35（Asia/Shanghai）的启动阶段观测记录E8000/EM7500真实更新、epoch2进行中，maxGPUreserved8.623/9.590GB、RSS低2GB，root无FAILURE；未读中途r作任何准入/预算修改。详见PROCESS.json及LAUNCH_OBSERVATION_V01.json，原protocol d28106a1/formal_binding60420e21未改。
 
-两卡各一fit按固定六fit/60完整轮自动队列继续，训练未完成、没有最终性能结论。独立审计在结果前冻结，由协调在完整COMPLETED+真EXIT后执行，执行者不重复NN/拟合。以后只报告异常、实际阶段或完整结果，不重复启动或追加新研究范围；旧test/外部关闭，goal ACTIVE。
+此为启动阶段历史快照：当时两卡按固定队列继续、训练未完成；实际终态见下节。独立审计在结果前冻结，由协调在完整COMPLETED+真EXIT后执行，执行者不重复NN/拟合。以后只报告异常、实际阶段或完整结果，不重复启动或追加新研究范围；旧test/外部关闭，goal ACTIVE。
+
+
+
+
+
+
+## 当前终态：D44完整结束，目标仍ACTIVE
+
+2026-12-04。原唯一队列六fit全部60完整轮/每fit185160更新，1110960正式更新，6真Popen.EXIT0、FINALIZE_EXIT0、rootCOMPLETED/EXIT0及SUPERVISOR_EXIT passed齐全。预冻独立审计真实PASS，限定140255检查、规范/六OLS/全选中与末轮评分及12 B8 NN有限点检，详见COORDINATOR_NUMERIC_REVIEW。E/EM三seed平均r.191921216/.190322723；固定E3/EM3 r.210276517/.206270178，均低强C6。完整REPORT/REVIEW/六图/15张表已落，进入全文实际终验/精确提交/归档；无新增训练或额外性能矩阵，旧test/外部关闭，不冒称目标完成。

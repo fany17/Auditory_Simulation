@@ -1,0 +1,59 @@
+{
+  "updates": 1110960,
+  "epochs": 360,
+  "engineering_discarded_updates": 4,
+  "train_windows": 8886960,
+  "train_EEG_and_env_points_each": 17062963200,
+  "Mel_scalar_targets": 85314816000,
+  "worker_seconds": 20947.71727064904,
+  "CPU_seconds": 17656.743526378,
+  "true_wait_worker_seconds": 20982.65815324709,
+  "queue_seconds": 10736.365705256118,
+  "VAL": {
+    "records": 17640,
+    "calls": 76320,
+    "windows": 561600,
+    "input_points": 1078272000
+  },
+  "TRAIN_calibration": {
+    "records": 2556,
+    "calls": 10662,
+    "windows": 77370,
+    "input_points": 148550400
+  },
+  "TRAIN_calibration_points": 145782756,
+  "TRAIN_calibration_seconds": 65.64841542718932,
+  "cumulative_checkpoint_bytes": 28538726966,
+  "checkpoint_seconds": 717.5282454185653,
+  "root_bytes_before_report": 3152897238,
+  "maximum_RSS": 2045308928,
+  "maximum_CUDA_reserved": 9590276096,
+  "actual_record_read_events": 23340,
+  "allowed_unique_records_per_fit": 475,
+  "feature_exit": {
+    "PID": 3646339,
+    "UID": 1012,
+    "startticks": 158353256,
+    "exit_code": 0,
+    "true_Popen_wait": true,
+    "wall_seconds": 87.89827280514874
+  },
+  "engineering_exit": {
+    "PID": 3646747,
+    "UID": 1012,
+    "startticks": 158372969,
+    "exit_code": 0,
+    "true_Popen_wait": true,
+    "wall_seconds": 24.47774625220336
+  },
+  "inherited_EEG_norm_and_input_assets": "Existing D27 TRAIN statistics and original64Hz preprocessing; no pretrained expert initialization; extraction/preprocessing historical costs not attributed as zero.",
+  "pretrained_expert_updates": 0,
+  "model_initialization": "fresh paired backbone; engineering states discarded",
+  "wall_intervals_overlap": true,
+  "worker_seconds_not_GPU_active_seconds": true,
+  "old_test_reads": 0,
+  "external_reads": 0,
+  "new_report_NN": 0,
+  "new_report_optimizer": 0,
+  "new_report_arrays_decoded": 0
+}
