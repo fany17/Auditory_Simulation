@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "protocol_sha256": "022eb52c7fdd325d4eaf2c40e562b9352848d64e7679a2abe0c37901d7ee1d16",
+  "rules": [
+    {
+      "support": "CAL",
+      "rule": "C_1024",
+      "people": 49,
+      "r": 0.2259795469068837,
+      "MSE": 0.22633356941192911
+    },
+    {
+      "support": "CAL",
+      "rule": "C_2026",
+      "people": 49,
+      "r": 0.22828486696604,
+      "MSE": 0.22619110250200736
+    },
+    {
+      "support": "CAL",
+      "rule": "C_31415",
+      "people": 49,
+      "r": 0.22974324655312728,
+      "MSE": 0.22300408554001536
+    },
+    {
+      "support": "CAL",
+      "rule": "T3",
+      "people": 49,
+      "r": 0.22509441628333168,
+      "MSE": 0.2279388285636235
+    },
+    {
+      "support": "CAL",
+      "rule": "W3",
+      "people": 49,
+      "r": 0.22055262448457436,
+      "MSE": 0.22502339187557666
+    },
+    {
+      "support": "CAL",
+      "rule": "C6",
+      "people": 49,
+      "r": 0.23597004114642922,
+      "MSE": 0.22365256563821595
+    },
+    {
+      "support": "FULL",
+      "rule": "C_1024",
+      "people": 49,
+      "r": 0.23078592679292265,
+      "MSE": 0.24017389797030603
+    },
+    {
+      "support": "FULL",
+      "rule": "C_2026",
+      "people": 49,
+      "r": 0.23226203871078005,
+      "MSE": 0.23311603246366774
+    },
+    {
+      "support": "FULL",
+      "rule": "C_31415",
+      "people": 49,
+      "r": 0.23155301761003,
+      "MSE": 0.2340679260431364
+    },
+    {
+      "support": "FULL",
+      "rule": "T3",
+      "people": 49,
+      "r": 0.22877344816525919,
+      "MSE": 0.2392614284637845
+    },
+    {
+      "support": "FULL",
+      "rule": "W3",
+      "people": 49,
+      "r": 0.22607258373975608,
+      "MSE": 0.23528454120502007
+    },
+    {
+      "support": "FULL",
+      "rule": "C6",
+      "people": 49,
+      "r": 0.239610235007767,
+      "MSE": 0.23392153583648903
+    }
+  ],
+  "counts": {
+    "input_hash_bytes": 429301133,
+    "cached_wave_files": 134,
+    "cached_mask_files": 134,
+    "cached_target_columns": 134
+  },
+  "table_rows": {
+    "BLOCKS.csv": 11430,
+    "PEOPLE.csv": 588,
+    "RULES.csv": 12,
+    "GROUPS.csv": 54,
+    "PAIR_PEOPLE.csv": 1078,
+    "PAIR_SUMMARY.csv": 22,
+    "LOFO.csv": 54,
+    "LOFO_PAIRS.csv": 99,
+    "ORIGINAL_C_CHECKS.csv": 5715,
+    "ORIGINAL_SCORE_MEAN_REFERENCE.csv": 2
+  },
+  "old_C_max_r_difference": 1.3877787807814457e-15,
+  "old_C_max_MSE_difference": 1.942890293094024e-15,
+  "all_old_C_passed_before_new_scores": true,
+  "wall_seconds": 2.585987685015425,
+  "CPU_seconds": 2.417096755,
+  "RSS_peak": 487542784,
+  "root_bytes_before_receipt": 4056132,
+  "new_NN": 0,
+  "optimizer_updates": 0,
+  "linear_solutions": 0,
+  "EEG_reads": 0,
+  "original_target_array_reads": 0,
+  "scientific_arrays_saved": false,
+  "weight_search": false,
+  "independent_seed_repeats_for_C6": 0,
+  "published_K_reference": [
+    {
+      "seed": 1024,
+      "r": 0.2308817969274622,
+      "MSE": 0.24014443671070648,
+      "provenance": "D33 published FULL HELD K; no new score or parameters"
+    },
+    {
+      "seed": 2026,
+      "r": 0.23234269030009605,
+      "MSE": 0.23303223413863683,
+      "provenance": "D33 published FULL HELD K; no new score or parameters"
+    },
+    {
+      "seed": 31415,
+      "r": 0.23156285910734722,
+      "MSE": 0.23405904140542952,
+      "provenance": "D33 published FULL HELD K; no new score or parameters"
+    }
+  ]
+}
