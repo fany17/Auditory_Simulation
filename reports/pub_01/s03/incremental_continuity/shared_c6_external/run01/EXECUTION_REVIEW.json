@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "protocol_sha256": "8ee7700fc24ef4781f024017b8189af1a804c59dac897f62063fd3aeda1cb035",
+  "status": "PASS_WITH_LIMITATIONS",
+  "source_review": "Actual V01 full source plus V02 admission/receipt-only diff read. Independent cache/pointcheck frozen before new results.",
+  "input_bindings": {
+    "original_processed_EEG_and_targets_SHA_once": 400,
+    "previous_old_ZP_cache_bytes": 942016512,
+    "old_Ccap_reference_bridge_before_W": 2964
+  },
+  "matrix": {
+    "people": 19,
+    "records": 380,
+    "eligible_blocks": 988,
+    "rules": 12,
+    "pair_comparisons": 5,
+    "T_NN": 0,
+    "W_model_records": 1140,
+    "W_calls": 3534,
+    "W_input_times": 13830879,
+    "new_fits": 0,
+    "new_calibration": 0
+  },
+  "limitations": [
+    "Previously examined external dataset, exploratory transfer only.",
+    "Shared T/W C6, not personal C6 external confirmation.",
+    "One book/narrator and offline whole-record unlabeled gain; physical gain remains UNVERIFIED.",
+    "Six-expert inference budget, not a matched-cost new architecture or SOTA claim."
+  ],
+  "audit_frozen_sha256": "0625048510a0a347a743b61106685c65eda2cbdcfde3934e5c6cbae100f45fec"
+}
