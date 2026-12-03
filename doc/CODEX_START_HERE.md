@@ -1,3 +1,9 @@
+# 当前入口：D39已完整收束，执行固定个人C6跨记录评估D40
+
+2026-12-03。D39固定C6的内部r增益、独立数值审计、完整三图/正文/中文归档均已实际核验并推送。FULL旧VAL r=0.239610235、CAL r=0.235970041；普通六专家集成尚非独立SOTA，goal ACTIVE。
+
+[唯一D40决定](../reports/pub_01/s03/incremental_continuity/fixed_multiseed_waveform/run01/COORDINATOR_NEXT_DECISION.md)已授权48条同人旧test_seen的一次固定推理：原T/W三seed、12输出规则，0新训练/校准/权重搜索。协调独立核48人/596块、原69条phase_offset和36573总native窗；仅sub-001无对应记录。源码/实际预算一次核对后执行，不要求用户重复许可。此处只放行这些48条，其他test/外部/新数据不开放；历史已查看，标POST-HOC INTERNAL，不称独立确认。D39旧源/结果不再改，全部数值工作仅2203。以下均为历史快照。
+
 # 当前入口：D39固定C6有内部增益，已独立核验
 
 2026-12-03。两组原缓存的固定六专家波形平均已完整执行、独立全评分核验真实EXIT0。FULL旧开发r从原三C均值0.231533661提高到C6 0.239610235；HELD CAL从0.228002553提高到0.235970041。C6是一个六专家系统，非三独立重复；两支持不pool，MSE不全面优于每个C，普通集成尚不构成SOTA或新机制。[数值审阅](../reports/pub_01/s03/incremental_continuity/fixed_multiseed_waveform/run01/COORDINATOR_NUMERIC_REVIEW.md)。
