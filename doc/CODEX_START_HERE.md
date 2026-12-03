@@ -1,8 +1,8 @@
-# 当前入口：D42 同共享系统留出人员评价已真实启动
+# 当前入口：D42 留出人员评价已完成并独立核验
 
-2026-12-03。唯一V02协议1ce42d20已实际审阅，worker3564998（UID1012/startticks153593166）自身身份/4CPU/GPU一致；全部3516旧T桥已先通过，r/MSE最大差2.22e−16。原同共享W一次推理继续，无新fit/校准/权重搜索。[执行审阅与预冻独立核验](../reports/pub_01/s03/incremental_continuity/shared_c6_heldout/run01/COORDINATOR_EXECUTION_REVIEW.md)。V01分组字段错误在启动前修正并保留，未进行V01真实NN。
+2026-12-03。同共享六专家在原TRAIN/VAL之外的13人/75条记录上r=0.172902256，高于T3的0.160894433和W3的0.162971262及三个双专家C。MSE=0.280699009，略差于T3的0.280689219；保留逐人/目标组反例。生产与预冻独立167012检查均真实EXIT0，完整14064块/156人/八表和有限前向点检通过。[实际数值审阅](../reports/pub_01/s03/incremental_continuity/shared_c6_heldout/run01/COORDINATOR_NUMERIC_REVIEW.md)。旧test已暴露，9目标组不等九family，普通六专家不是SOTA；goal ACTIVE。
 
-完整75条/13人/9目标组、12固定规则全部保留；旧记录已暴露，未知人不等于未知故事，不称SOTA。最终独立全部评分和有限点检由协调执行，不重复整轮NN。下一[已核实的群体FT基线缺口](../reports/pub_01/s03/incremental_continuity/shared_c6_heldout/run01/COORDINATOR_BASELINE_GAP.md)只先做源码/成本核算，不在当前测试上搜参。goal ACTIVE。以下为历史入口。
+执行者收束完整中文图文/归档；不重复本轮NN/评分。下一按[群体FT缺口](../reports/pub_01/s03/incremental_continuity/shared_c6_heldout/run01/COORDINATOR_BASELINE_GAP.md)做既有三initial、原426TRAIN/49VAL的唯一接口/成本核算，尚无新fit；不再扩融合权重或test矩阵。只有2203数值计算，原数据/患者/新下载/服务器Git/自动合并边界不变。以下为历史入口。
 
 # 历史入口：D41 外部共享 C6 已完成并独立核验
 
