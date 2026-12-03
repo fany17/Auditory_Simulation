@@ -1,0 +1,63 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "date": "2026-12-04",
+  "goal_status": "ACTIVE",
+  "bound_files": {
+    "REPORT.md": "7697fb0f5f450cff2b51014aabbd52a49eeea70b43633b5b64a3e1160fd23812",
+    "REVIEW.md": "230b65220a9c110a3be83dd689caee7099a40b6606d328add6b59b645bcc8990",
+    "NEXT_SCOPE.md": "bdf432b7ca1302edd7ae31e4a740b10722625918fba1d403bbba508e4227509f",
+    "report_v01/01_TWO_SUPPORTS.png": "3809d15a58c208888043066c435ee608efd4ec9978a45286b55f30c73a198874",
+    "report_v01/02_ALL_PEOPLE.png": "68337222a7674b3ee168b4d7cabf0a67e5f40144c157b76a69115c5e677d1889",
+    "report_v01/03_ALL_TARGET_GROUPS.png": "0c249f89191a1b86bb68ea76042e760c0fe49140b09a6d3d062b1f12ce895669",
+    "report_v01/04_ACTUAL_AND_INHERITED_COST.png": "bf50d11303477a4e5ba0fb22e0a67017332563f5a2c49c2febed6582517e37f0"
+  },
+  "actual_review": {
+    "full_main_prose_reviewed": true,
+    "REVIEW_NEXT_read": true,
+    "four_figures_visually_inspected": true,
+    "tables_against_original_csv": {
+      "RULES": {
+        "rows": 14,
+        "fields": 84,
+        "comparison": "exact CSV strings; no rounding or leading-zero conversion"
+      },
+      "PAIR_SUMMARY": {
+        "rows": 28,
+        "fields": 336,
+        "comparison": "exact CSV strings; no rounding or leading-zero conversion"
+      },
+      "STORIES": {
+        "rows": 203,
+        "fields": 1218,
+        "comparison": "exact CSV strings; no rounding or leading-zero conversion"
+      },
+      "PAIR_STORIES": {
+        "rows": 406,
+        "fields": 2842,
+        "comparison": "exact CSV strings; no rounding or leading-zero conversion"
+      },
+      "PAIR_PEOPLE": {
+        "rows": 96,
+        "fields": 672,
+        "comparison": "exact CSV strings; no rounding or leading-zero conversion"
+      }
+    },
+    "total_table_rows": 747,
+    "total_fields": 5152,
+    "appendix_rows": 705,
+    "appendix_fields": 4732,
+    "local_references": 22,
+    "corrections_required": false
+  },
+  "independent_numeric_audit": {
+    "checks": 601306,
+    "score_max_abs": 3.3306690738754696e-16,
+    "limited_NN_calls": 6,
+    "limited_NN_windows": 39,
+    "E3_max_abs": 2.220446049250313e-16,
+    "completed_sha256": "51019aa1edc9ec68737643f12d105bb7c8b3a708d41b9105e076904087d37213",
+    "scope": "all fixed saved scores on both supports; only predeclared first-record 5/8 tiles per seed EEG replay; not full EEG replay or architecture-independent implementation"
+  },
+  "interpretation": "ETW9 improves both overall metrics relative to shared C6 on both old exposed supports; not uniform across persons, groups, or stronger individual references; ordinary 9-expert offline ensemble, not independent SOTA evidence",
+  "next": "close exact result and archive; no extra scientific run authorized by this review"
+}
