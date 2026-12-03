@@ -2,7 +2,7 @@
 
 当前准备状态（2026-12-03）：唯一三fit科学矩阵已审定，实现/必要纯合成获授权；正式fit尚未启动。执行根 `server2203:/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203`，本地仅轻量源、路径/标量和报告。父任务PUB-01-S03_SS07、patient FORBIDDEN；不另建科研问题或新节点。
 
-源入口 `input_v03/pub_01_s03_ss07_population_finetuning{,_train,_synthetic}.py`。复用原D27 input_v04 data/model/train原语、作者源、原norm、426TRAIN70人和49VAL752块。三共享initial SELECTED固定1024/2026/31415、epoch76/76/103，正式前逐块r/MSE绝对1e−6起点桥；保留原D27 precision（matmulTF32 off/cudnnTF32 on），不额外共享VALpilot。
+原纯合成执行源入口 `input_v03/pub_01_s03_ss07_population_finetuning{,_train,_synthetic}.py`。复用原D27 input_v04 data/model/train原语、作者源、原norm、426TRAIN70人和49VAL752块。三共享initial SELECTED固定1024/2026/31415、epoch76/76/103，正式前逐块r/MSE绝对1e−6起点桥；保留原D27 precision（matmulTF32 off/cudnnTF32 on），不额外共享VALpilot。
 
 完整512/hop6/B8原顺序监督，FT .8MSE+.2负Pearson/eps1e−5；AdamW lr1e−5/baseWD.01、原10/1.2/cosine调度同时缩放WD，dropout.65。每轮4,013,433窗/501,680更新，30轮/pat5/−1候选；49人先块后人宏r严格增加选点，相等保留旧点。上限45,151,200更新、93VALpass、69,936 calls。保留−1/best/last及逐轮、人、块成本，不称论文精确复现/公平同算力/SOTA。
 
@@ -13,3 +13,7 @@ CURRENT网络/Adam/scheduler/RNG/epoch和step/完整history/best/stale/访问集
 已保留两次准备失败：input_v01的恢复拒绝分支缩进错误在parse前退出，0数组/NN/更新；input_v02的纯合成测试先load Adam后构造scheduler误读动态WD为baseWD，原restore正确拒绝。input_v03只将测试构造次序改为正式路径的先建scheduler、再load Adam/restore scheduler，以及新准备/合成回执标签。正式训练算子与原门不改；原件及真EXIT1保留。必要纯合成仍0真实NN/optimizer，不冒称真实训练工程。
 
 完成标准：三个完整fit+真实退出、完整预算/选点和身份绑定、独立保存/缓存有限审计、中文图文报告与提交归档。阴性同样完整交付，goal保持ACTIVE。独立审阅/具体执行放行由协调端写绑定回执，收到即唯一原launch，不追加人类许可。
+
+## 最后driver恢复保护订正（正式未启动）
+
+协调已审定的两项纯运行保护在input_v04/PROTOCOL_V02实现：progress及STARTED必须匹配当前active的PID/UID/ticks，第三fit准入要求本attempt新完成至少100更新；恢复跳过COMPLETED必须有与其process一致的true_Popen_wait EXIT0。8个纯metadata正/反例实际通过，0数组/NN/optimizer。原input_v03/46c40fba协议保留；train与synthetic数学字节完全不变，复用SYNTHETIC_V02真EXIT0，不重跑整套pure或旧工程。当前正式冻结协议为7e82aff665e70ab5c83f7ee450652235e76079fea5b08f9fc1290132acbe0ccb，唯一正式入口input_v04。

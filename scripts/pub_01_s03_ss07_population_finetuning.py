@@ -18,7 +18,7 @@ ROOT=BASE/'s03_population_finetuning_20261203'
 OLD=BASE/'s03_seawave_seen_reference_20261106'
 D33=BASE/'s03_source_held_reliability_20261130'
 PYTHON=HOME/'s03_strong_baselines_20261013/env01/bin/python'
-PROTOCOL=ROOT/'PROTOCOL_V01.json'
+PROTOCOL=ROOT/'PROTOCOL_V02.json'
 GPUS=['GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9','GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba']
 SEEDS=[1024,2026,31415]
 NAMES=['pub_01_s03_ss07_population_finetuning'+x+'.py' for x in ['', '_train','_synthetic']]
@@ -112,7 +112,7 @@ def verify(p):
     return p
 
 def frozen():
-    p=read(PROTOCOL);need(sha(PROTOCOL)==read(ROOT/'FROZEN.json')['protocol_sha256'],'Actual protocol binding')
+    p=read(PROTOCOL);need(sha(PROTOCOL)==read(ROOT/'FROZEN_V02.json')['protocol_sha256'],'Actual protocol binding')
     return verify(p)
 
 def pure_launch():
@@ -131,7 +131,7 @@ def freeze():
     need(v['passed'] and read(ROOT/'SYNTHETIC_V02_EXIT.json')['exit_code']==0,'Actual synthetic exit0')
     for path in [ROOT/'PREPARED_V02.json',ROOT/'SYNTHETIC_V02_COMPLETED.json',ROOT/'SYNTHETIC_V02_EXIT.json']:
         p['sources'][str(path)]=sha(path)
-    write(PROTOCOL,p);write(ROOT/'FROZEN.json',dict(protocol_sha256=sha(PROTOCOL),formal_started=False))
+    write(PROTOCOL,p);write(ROOT/'FROZEN_V02.json',dict(protocol_sha256=sha(PROTOCOL),formal_started=False))
     print(json.dumps(dict(protocol_sha256=sha(PROTOCOL),sources=len(p['sources']),input_stamps=len(p['inputs']))))
 
 def resources(p,active,retired=()):
@@ -176,6 +176,47 @@ def launch(resume=False):
     if not resume:write(ROOT/'PROCESS.json',ident)
     print(json.dumps(ident))
 
+def progress_ready(progress,ident,started):
+    return (progress.get('process')==ident and started.get('process')==ident
+        and progress.get('complete_GPU_cache_records')==475
+        and progress.get('updates',-1)-started.get('current_updates',10**18)>=100)
+
+def completion_ready(completed,exits):
+    return completed.get('passed') is True and any(
+        e.get('true_Popen_wait') is True and e.get('exit_code')==0
+        and {k:e.get(k) for k in ['PID','UID','startticks']}==completed.get('process') for e in exits)
+
+def completed_folder_ready(folder):
+    return completion_ready(read(folder/'COMPLETED.json'),[read(q) for q in folder.glob('attempts/*/EXIT.json')])
+
+def amend_guards():
+    old=ROOT/'PROTOCOL_V01.json';p=verify(read(old))
+    need(sha(old)=='46c40fba8299c725976fb3bec4141501cc1feda518dcef0ec75bfb97630212d1','Preserved actual V01 protocol')
+    for name in NAMES:
+        path=Path(__file__).parent/name;p['sources'][str(path)]=sha(path)
+    ident=dict(PID=111,UID=1012,startticks=1234);wrong=dict(PID=110,UID=1012,startticks=1200)
+    good=dict(process=ident,complete_GPU_cache_records=475,updates=1100);start=dict(process=ident,current_updates=1000)
+    need(progress_ready(good,ident,start),'Current full cache plus100 actual new updates')
+    need(not progress_ready(dict(good,process=wrong),ident,start),'Old progress rejected')
+    need(not progress_ready(good,ident,dict(start,process=wrong)),'Old STARTED rejected')
+    need(not progress_ready(dict(good,updates=1099),ident,start),'Only99 new updates rejected')
+    complete=dict(passed=True,process=ident)
+    exit0=dict(**ident,exit_code=0,true_Popen_wait=True)
+    need(completion_ready(complete,[exit0]),'Matching actual successful exit permits completed skip')
+    need(not completion_ready(complete,[dict(exit0,exit_code=1)]),'Completed with EXIT1 rejected')
+    need(not completion_ready(complete,[dict(exit0,PID=110)]),'Wrong exit identity rejected')
+    need(not completion_ready(complete,[]),'No true exit rejected')
+    receipt=dict(passed=True,source_sha256=sha(__file__),prior_protocol_sha256=sha(old),metadata_cases=8,
+        real_arrays=0,NN=0,optimizer_updates=0,full_pure_repeated=False,
+        pure_reused_sha256=sha(ROOT/'SYNTHETIC_V02_COMPLETED.json'))
+    write(ROOT/'GUARD_AMENDMENT_CHECK.json',receipt)
+    p['sources'][str(old)]=sha(old);p['sources'][str(ROOT/'GUARD_AMENDMENT_CHECK.json')]=sha(ROOT/'GUARD_AMENDMENT_CHECK.json')
+    p['guard_amendment']=dict(prior_protocol_sha256=sha(old),changed='Driver only: own progress and >=100 new attempt updates; matching true EXIT0 for completed skip',
+        numerical_train_source_unchanged=True,synthetic_math_source_unchanged=True,actual_pure_V02_reused=True)
+    write(PROTOCOL,p);write(ROOT/'FROZEN_V02.json',dict(protocol_sha256=sha(PROTOCOL),formal_started=False))
+    print(json.dumps(dict(protocol_sha256=sha(PROTOCOL),sources=len(p['sources']),input_stamps=len(p['inputs']),metadata_cases=8)))
+
+
 def monitor(p,row):
     child=row['child']
     try:
@@ -194,7 +235,7 @@ def supervise(resume,attempt):
     for seed in SEEDS:
         folder=fits/f'seed{seed}'
         if (folder/'COMPLETED.json').exists():
-            need(read(folder/'COMPLETED.json')['passed'],'Existing completed fit');continue
+            need(completed_folder_ready(folder),'Completed skip requires same-process true EXIT0');continue
         pending.append(seed)
     def interrupted(sig,frame):raise RuntimeError('Supervisor signal '+str(sig))
     signal.signal(signal.SIGTERM,interrupted);signal.signal(signal.SIGINT,interrupted)
@@ -210,7 +251,8 @@ def supervise(resume,attempt):
             res=resources(p,active,list(exits.values()))
             if target==2 and len(active)==2:
                 progress=[read(r['folder']/'PROGRESS.json') if (r['folder']/'PROGRESS.json').exists() else {} for r in active.values()]
-                if all(x.get('complete_GPU_cache_records')==475 and x.get('updates',0)>=100 for x in progress):
+                started=[read(r['attempt']/'STARTED.json') if (r['attempt']/'STARTED.json').exists() else {} for r in active.values()]
+                if all(progress_ready(pr,r['identity'],st) for pr,r,st in zip(progress,active.values(),started)):
                     if res['GPU_free'][GPUS[0]]>=p['worker_GPU_cap']+p['GPU_reserve']:target=3
                     if target==3:write(ROOT/f'ADMISSION_THREE_{attempt:03}.json',dict(resources=res,updates=[x['updates'] for x in progress],performance_read=False))
             for slot in range(target):
@@ -228,7 +270,7 @@ def supervise(resume,attempt):
                 active=[dict(seed=r['seed'],slot=slot,**r['identity']) for slot,r in active.items()],resources=res,elapsed_seconds=time.monotonic()-start),live=True)
             if active:time.sleep(5)
         rows=[read(fits/f'seed{s}/COMPLETED.json') for s in SEEDS]
-        need(len(rows)==3 and all(r['passed'] for r in rows),'Complete unique matrix')
+        need(len(rows)==3 and all(completed_folder_ready(fits/f'seed{s}') for s in SEEDS),'Complete unique matrix with matching true exits')
         updates=sum(r['updates'] for r in rows);val=sum(r['VAL_calls'] for r in rows);vp=sum(r['VAL_input_points'] for r in rows)
         need(updates<=p['scientific_update_cap'] and val<=p['validation']['calls_cap'] and vp<=p['validation']['input_points_cap'],'Whole matrix budget')
         write(ROOT/'COMPLETED.json',dict(passed=True,seeds=SEEDS,updates=updates,epochs=sum(r['complete_epochs'] for r in rows),VAL_calls=val,
@@ -263,9 +305,10 @@ def fit_entry(seed,slot,attempt,resume):
         write(attempt/'FAILURE.json',dict(error=traceback.format_exc(),process=own,uncommitted_updates='Unknown; see last atomic CURRENT and current progress; never assumed zero',checkpoint_interval=2048));raise
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser();parser.add_argument('action',choices=['prepare','pure','freeze','launch','supervise','fit'])
+    parser=argparse.ArgumentParser();parser.add_argument('action',choices=['prepare','pure','freeze','launch','supervise','fit','amend-guards'])
     parser.add_argument('--resume',action='store_true');parser.add_argument('--attempt');parser.add_argument('--seed',type=int);parser.add_argument('--slot',type=int);a=parser.parse_args()
-    if a.action=='prepare':prepare()
+    if a.action=='amend-guards':amend_guards()
+    elif a.action=='prepare':prepare()
     elif a.action=='pure':pure_launch()
     elif a.action=='freeze':freeze()
     elif a.action=='launch':launch(a.resume)
