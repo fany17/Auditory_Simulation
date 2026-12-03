@@ -1,4 +1,10 @@
-# 当前入口：D42 留出人员评价已完成并独立核验
+# 当前入口：D43 完整群体微调已获执行授权
+
+2026-12-03。D42计算、独立全评分/有限点检、三图全文与完整中文归档均已真实核验并提交。原13人C6 r=0.172902256的探索性增益不等于SOTA，旧结果封存，goal ACTIVE。
+
+[唯一D43科学与运行决定](../reports/pub_01/s03/incremental_continuity/shared_c6_heldout/run01/COORDINATOR_NEXT_DECISION.md)已审定：复用原三initial，426TRAIN/49VAL，D27既有FT算子做群体版本，30轮/pat5/−1与best/last，完整上限45,151,200更新；2→3并发仅按资源准入。实际源码/必要纯合成检查一次核对后立即正式训练，不停在metadata，不重复问用户。旧test/外部保持关闭，无额外真实pilot、架构/loss/lag/权重搜索。仍仅2203计算、Windows轻量，原数据/患者/新下载/服务器Git/自动合并边界不变。以下为历史入口。
+
+# 历史入口：D42 留出人员评价已完成并独立核验
 
 2026-12-03。同共享六专家在原TRAIN/VAL之外的13人/75条记录上r=0.172902256，高于T3的0.160894433和W3的0.162971262及三个双专家C。MSE=0.280699009，略差于T3的0.280689219；保留逐人/目标组反例。生产与预冻独立167012检查均真实EXIT0，完整14064块/156人/八表和有限前向点检通过。[实际数值审阅](../reports/pub_01/s03/incremental_continuity/shared_c6_heldout/run01/COORDINATOR_NUMERIC_REVIEW.md)。旧test已暴露，9目标组不等九family，普通六专家不是SOTA；goal ACTIVE。
 
