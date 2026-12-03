@@ -1,4 +1,10 @@
-# 当前入口：D45完成终验，执行D46固定输出互补诊断
+# 当前入口：D46固定输出组合提升，独立完整核验已通过
+
+2026-12-04。原七规则/14配对完整计算和原真实EXIT0已齐，预冻独立256661检查覆盖全部5264块/343人/35story、752矩及3008旧桥通过，0NN/fit/标定。[独立数值审阅](../reports/pub_01/s03/incremental_continuity/long_window_complement/run01/COORDINATOR_NUMERIC_REVIEW.md)。同六专家ET6 r=0.243979601713、EW6=.241957107897，九专家ETW9=.247049686683，三者整体r/MSE均胜C6的.239610235008；仍有个人/故事MSE反例。普通均值、不同时间权限和旧VAL暴露，不称SOTA或创新，goal ACTIVE。
+
+执行者收束完整全表/图文/成本/归档；协调实际全文图审后另定唯一下一范围。D46公式/源/结果封存，不按这次成绩调权、加NN/fit、补标定或自动开放旧test/外部。D45已完整归档并独立核验，不再重做。所有数值2203、Windows轻量，原数据/患者/新下载/服务器Git/自动PR合并边界保持。以下是历史入口。
+
+# 历史入口：D45完成终验，执行D46固定输出互补诊断
 
 2026-12-04。D45全部147个人fit及371037独立检查、完整634行正文与五图已实际终验；PERSONAL_E3 r=0.229735393058 / MSE=0.243752913406仍低于强C6，未达SOTA，goal ACTIVE。[实际全文终验](../reports/pub_01/s03/incremental_continuity/personal_long_window/run01/COORDINATOR_FINAL_REVIEW.md)。执行者精确提交/完整归档，原D45矩阵与报告冻结。
 
