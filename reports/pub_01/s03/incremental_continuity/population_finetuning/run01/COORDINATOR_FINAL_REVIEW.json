@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "acceptance": "PASS_WITH_LIMITATIONS; performance NO_GO",
+  "REPORT_sha256": "d540032d61e049fc8ac9daa1bf932b858a9eef433c2a8b1e5b2db5255a415338",
+  "figures_actually_viewed": [
+    {
+      "path": "results/report_v01/01_INITIAL_SELECTED_FINAL.png",
+      "sha256": "f4d7812ecd8e68345d3b665ed1ed3c63c43421297220362081ec290bd7ad578b"
+    },
+    {
+      "path": "results/report_v01/02_TRAJECTORIES.png",
+      "sha256": "11a6b45f94a7d07c7968faffbc93da2e44ba449f17bb5f8b0119597f31473554"
+    },
+    {
+      "path": "results/report_v01/03_PAIRED_PEOPLE.png",
+      "sha256": "6abbea9febcadba558e1db39616eaf324a31770f2704d30799c3d8ecae1e3f5d"
+    },
+    {
+      "path": "results/report_v01/04_GROUPS_AND_COST.png",
+      "sha256": "6689045839d37d85c0c639bfb5cc126dd6408d650d1ea2a9c0e978fcde1ce8f6"
+    }
+  ],
+  "text_references_checked": 13,
+  "table_rows": {
+    "MACRO": 9,
+    "MEAN": 3,
+    "EPOCHS": 18,
+    "BLOCKS": 6768,
+    "PEOPLE": 441,
+    "GROUPS": 45,
+    "STRATA": 18,
+    "PAIR_PEOPLE": 147,
+    "PAIR_PEOPLE_MEAN": 49,
+    "PAIR_SUMMARY": 4,
+    "GROUP_PAIRS": 15
+  },
+  "numeric_audit_sha256": "1571eefa5a78fe656ef8dfde4ba62f2cb08f09d1597898abee422cdb9b51547c",
+  "scope": "Actual scientific text and four canonical images reviewed; existing independent numeric audit covers saved scores/states and six fixed NN spots, not all EEG or all intermediate checkpoints. No new computation/fit/NN for this final review.",
+  "training_convergence_not_established": true,
+  "new_test_claim": false,
+  "SOTA": false,
+  "goal": "ACTIVE"
+}
