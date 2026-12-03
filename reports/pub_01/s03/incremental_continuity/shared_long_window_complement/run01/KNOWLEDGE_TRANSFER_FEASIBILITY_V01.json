@@ -1,0 +1,3931 @@
+{
+  "scope": "JSON/source/stat only; no arrays/weights/norm/coefficients decoded, no NN/fit/new score",
+  "sources": {
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/PROTOCOL.json": "54d424d5c26f1ab4aee4712c2efb149739a9e70ec876d2698391e4e5b6d0c980",
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s03_full_ft_token_normalization_20261102/PROTOCOL.json": "56f4be8214ec7b5402b1c6ea3e4ff2154f082150b95c30538743bd1fa170b3a2",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_shared_long_window_complement_20261204/PROTOCOL_V01.json": "d147f67458e4cf6f1e3e8f07b1bc588919b8205c98dd3737cd5cccbf0ed981eb",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_shared_c6_external_20261203/PROTOCOL_V02.json": "8ee7700fc24ef4781f024017b8189af1a804c59dac897f62063fd3aeda1cb035",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/INVENTORY.json": "9f9ccde5d9645213ce88adba6833ccba8ea3a4c685871ab18c7d55dc612f8732",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/PROTOCOL_V01.json": "d28106a1181b946c48205818ce574597d41211134066b3fc928850d794a2e28b",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/FORMAL_BINDING.json": "60420e21630c59ed262c4caf212060d3ecbe953417030db818407288c24114de",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_shared_long_window_complement_20261204/COORDINATOR_D49_GEOMETRY.json": "6116e3e3b4438f4922dd17c2bde571a16a59d33b9114502db6d2876a32dbdaed"
+  },
+  "original_cohort": {
+    "TRAIN_records": 426,
+    "VAL_records": 49,
+    "VAL_blocks": 752,
+    "TRAIN_points": 24297126
+  },
+  "record_join": {
+    "T_phase_order_equals_student_order": false,
+    "record_sets_and_subject_N_EEG_target_paths_identical": true,
+    "join_by_record_required": true,
+    "T_phase_windows": 252454
+  },
+  "T_reusable": [
+    {
+      "seed": 1024,
+      "checkpoint": {
+        "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_incremental_continuity_20261101/finetune/native_P_seed1024/best_validation.pt",
+        "sha256": "9abba8fb2c7875df066b11171a1dc81a7ec956c0aa9698252d9ce55b0525fde2",
+        "bytes": 13552979,
+        "epoch": 4
+      },
+      "cache_receipt_sha256": "73e66eef0726411e663683cde7daae6d0c0d9b9cc48e52b78b2c89c6f127ff89",
+      "TRAIN_receipt_sha256": "991d8eecb2da0e6cefa89b3e4b35103e474c7717e8fcc73bbfea0ebee8b376e1",
+      "payloads": [
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed1024/train_latent.npy",
+          "bytes": 1551077504,
+          "mtime_ns": 1793519380466263092,
+          "shape_declared_by_original_source": [
+            252454,
+            8,
+            192
+          ],
+          "dtype": "float32",
+          "inherited_sha256": "6e9ccf582d317438245a664c3bc6e659f206be181a091b16209af281294ba5dc",
+          "current_bytes_hashed": false
+        },
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed1024/train_P.npy",
+          "bytes": 193884800,
+          "mtime_ns": 1793519380466263092,
+          "shape_declared_by_original_source": [
+            252454,
+            192
+          ],
+          "dtype": "float32",
+          "inherited_sha256": "333bfa8998c1d2bc0cec10af6664809d5109ec99c8c39061ef800975c43902bc",
+          "current_bytes_hashed": false
+        }
+      ],
+      "readout_assets": [
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed1024/TRAIN_TRANSFORMS.npz",
+          "inherited_sha256": "b61d80fa5af2ef81b241ab26c1e77d9221ca06a2a5f2acc51d1dbd6f9647507c",
+          "current_stat": {
+            "bytes": 57724,
+            "mtime_ns": 1793519390553263524
+          },
+          "coefficients_decoded": false
+        },
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed1024/Ccap_lambda0.01_COEFFICIENTS.npz",
+          "inherited_sha256": "d85075dc49ffb0e5c1cae56821428333f072afe5ef97ed69f96b243128db2b12",
+          "current_stat": {
+            "bytes": 5015542,
+            "mtime_ns": 1793519444833265846
+          },
+          "coefficients_decoded": false
+        },
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed1024/P_FT_BASELINE.json",
+          "inherited_sha256": "8b6231b512e947cda9880568f4d8e10ab4d044e0042b7e060d44c417961eb287",
+          "current_stat": {
+            "bytes": 731225,
+            "mtime_ns": 1793519386673263358
+          },
+          "coefficients_decoded": false
+        }
+      ]
+    },
+    {
+      "seed": 2026,
+      "checkpoint": {
+        "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_incremental_continuity_20261101/finetune/native_P_seed2026/best_validation.pt",
+        "sha256": "24814ea35ecbf17ef16f4ae09f0d391ed00c848950767f241f36ae697402cde4",
+        "bytes": 13552979,
+        "epoch": 4
+      },
+      "cache_receipt_sha256": "7056484d51abbadf9438c39799fa2257abc6d31dfe6e1dd7470c4bc662b12ccb",
+      "TRAIN_receipt_sha256": "8c65b5b40756d409ceed14829be49603f0415dae1a5258f134f9c7a9d959519e",
+      "payloads": [
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed2026/train_latent.npy",
+          "bytes": 1551077504,
+          "mtime_ns": 1793519515987268891,
+          "shape_declared_by_original_source": [
+            252454,
+            8,
+            192
+          ],
+          "dtype": "float32",
+          "inherited_sha256": "35798c547a9858af40e9b5754e794daea518058cfdcc1106684c1bbdc17846d1",
+          "current_bytes_hashed": false
+        },
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed2026/train_P.npy",
+          "bytes": 193884800,
+          "mtime_ns": 1793519515987268891,
+          "shape_declared_by_original_source": [
+            252454,
+            192
+          ],
+          "dtype": "float32",
+          "inherited_sha256": "3b06d89ad343918a347dda8cca200a07a95825150853dad348d441e30c067786",
+          "current_bytes_hashed": false
+        }
+      ],
+      "readout_assets": [
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed2026/TRAIN_TRANSFORMS.npz",
+          "inherited_sha256": "f5de93ec1c8225fa940525618c5dc457d2deb822f52da32475ee53aae05c4392",
+          "current_stat": {
+            "bytes": 57724,
+            "mtime_ns": 1793519524293269247
+          },
+          "coefficients_decoded": false
+        },
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed2026/Ccap_lambda0.01_COEFFICIENTS.npz",
+          "inherited_sha256": "871743334b85c7ed55ab2eac824508e82e53d82cd8df53e3b969b7e60684d609",
+          "current_stat": {
+            "bytes": 5015542,
+            "mtime_ns": 1793519570497271224
+          },
+          "coefficients_decoded": false
+        },
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed2026/P_FT_BASELINE.json",
+          "inherited_sha256": "0747207d9583d9b9644f4265bd3b50af6dd7bb12962a046bf0ecb9dbdeda0eb3",
+          "current_stat": {
+            "bytes": 731438,
+            "mtime_ns": 1793519521037269107
+          },
+          "coefficients_decoded": false
+        }
+      ]
+    },
+    {
+      "seed": 31415,
+      "checkpoint": {
+        "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_incremental_continuity_20261101/finetune/native_P_seed31415/best_validation.pt",
+        "sha256": "68273b469ca01fdec51b74632d638c37e61a1c49424532724e65b11454a763a9",
+        "bytes": 13552979,
+        "epoch": 4
+      },
+      "cache_receipt_sha256": "643d9fd4ec709e8adcf20ac98c843e55c20b0ceacccc8ca504de3234c32ed616",
+      "TRAIN_receipt_sha256": "5b4f835324786cc9759c69168253bafdcef1ab9431a8cd7ac2c3168379eb57c4",
+      "payloads": [
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed31415/train_latent.npy",
+          "bytes": 1551077504,
+          "mtime_ns": 1793519641003274240,
+          "shape_declared_by_original_source": [
+            252454,
+            8,
+            192
+          ],
+          "dtype": "float32",
+          "inherited_sha256": "592e60dd295ae70485babe1cb4bd3417da80cad435e322f0b932b476a39517ab",
+          "current_bytes_hashed": false
+        },
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed31415/train_P.npy",
+          "bytes": 193884800,
+          "mtime_ns": 1793519641003274240,
+          "shape_declared_by_original_source": [
+            252454,
+            192
+          ],
+          "dtype": "float32",
+          "inherited_sha256": "6b93862d91a19bf903790965025fb2806291505fcfaffc6a1ffab820dabc6744",
+          "current_bytes_hashed": false
+        }
+      ],
+      "readout_assets": [
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed31415/TRAIN_TRANSFORMS.npz",
+          "inherited_sha256": "5ac2ce2e9f469276f284bc77a313ca183cb8a81440ca8d96453a856848095ff3",
+          "current_stat": {
+            "bytes": 57724,
+            "mtime_ns": 1793519649069274586
+          },
+          "coefficients_decoded": false
+        },
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed31415/Ccap_lambda0.01_COEFFICIENTS.npz",
+          "inherited_sha256": "0660f10af60d68af1ff4f5cd7e4d853b934667dc6d0868380ef44559b673fcba",
+          "current_stat": {
+            "bytes": 5015542,
+            "mtime_ns": 1793519694154276515
+          },
+          "coefficients_decoded": false
+        },
+        {
+          "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_finetuned_readout_transfer_20261101/seed31415/P_FT_BASELINE.json",
+          "inherited_sha256": "fa7d7b24c65a9f0714da414ecaffea3ceac5f6a622a4fc9728b053d5e2f01c27",
+          "current_stat": {
+            "bytes": 731223,
+            "mtime_ns": 1793519645651274439
+          },
+          "coefficients_decoded": false
+        }
+      ]
+    }
+  ],
+  "E_reusable": [
+    {
+      "seed": 1024,
+      "weight": {
+        "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed1024/SELECTED.pt",
+        "sha256": "7132e4a86da6f4a30fd20193c0dacb041ef8e2f9429500a3cdbfd22d31d5fb8a",
+        "stamp": {
+          "bytes": 2545827,
+          "mtime_ns": 1796315336162884693
+        }
+      },
+      "affine": {
+        "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed1024/AFFINE.npz",
+        "sha256": "e3843519a25189d45d557f03d0648a8d5e027d02f212c967a0c69c6eddb77a4d",
+        "stamp": {
+          "bytes": 1286,
+          "mtime_ns": 1796315346893884333
+        }
+      },
+      "TRAIN_prediction": {
+        "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed1024/SELECTED_TRAIN_FUSED.npy",
+        "bytes": 194377136,
+        "mtime_ns": 1796315344805884403,
+        "inherited_sha256": "186b3110989afe4b8d60c6d0c146a2952f06b3e68dfb1d6f8f3436b5fb8f8d38",
+        "dtype": "float64",
+        "points": 24297126,
+        "segments": 426,
+        "unaffined_physical_fused": true
+      },
+      "initializer": "cd80e7fbbf35222271e8e5f57c939517d404482b37f0fab3136d34e08b1f5257",
+      "worker_seconds": 3402.7094653528184,
+      "updates": 185160,
+      "GPU_reserved": 8623489024,
+      "RSS": 1918480384
+    },
+    {
+      "seed": 2026,
+      "weight": {
+        "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed2026/SELECTED.pt",
+        "sha256": "3d9c7492772511091d2d3308399d51aa9e97ff981d51f5ceb189c2429dcbeb12",
+        "stamp": {
+          "bytes": 2545827,
+          "mtime_ns": 1796318777907769353
+        }
+      },
+      "affine": {
+        "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed2026/AFFINE.npz",
+        "sha256": "613049a51a015128d229b9e68451073c7872da49a1217d3fb33a1960135d18fa",
+        "stamp": {
+          "bytes": 1286,
+          "mtime_ns": 1796318788153769009
+        }
+      },
+      "TRAIN_prediction": {
+        "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed2026/SELECTED_TRAIN_FUSED.npy",
+        "bytes": 194377136,
+        "mtime_ns": 1796318786285769072,
+        "inherited_sha256": "b4c9386287d4bf4683bc734138803083468f897e276f5e3e88be258617135ce3",
+        "dtype": "float64",
+        "points": 24297126,
+        "segments": 426,
+        "unaffined_physical_fused": true
+      },
+      "initializer": "ea6684b7429d05c9737e5df72a1a00a4151e7a4a86d1b0d598f35403e0a73f76",
+      "worker_seconds": 3435.54449704499,
+      "updates": 185160,
+      "GPU_reserved": 8623489024,
+      "RSS": 1923272704
+    },
+    {
+      "seed": 31415,
+      "weight": {
+        "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed31415/SELECTED.pt",
+        "sha256": "9dd15bf94297ecd64057d408fecd81f1395fb593c3c50bd39927f9f26938c122",
+        "stamp": {
+          "bytes": 2545827,
+          "mtime_ns": 1796322178556655390
+        }
+      },
+      "affine": {
+        "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed31415/AFFINE.npz",
+        "sha256": "9945db514250b2448f56c7d9407802156ae20b32c69093d0f6048662c314f105",
+        "stamp": {
+          "bytes": 1286,
+          "mtime_ns": 1796322188600655053
+        }
+      },
+      "TRAIN_prediction": {
+        "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed31415/SELECTED_TRAIN_FUSED.npy",
+        "bytes": 194377136,
+        "mtime_ns": 1796322187060655105,
+        "inherited_sha256": "4ae0d93ac98e2d69a19b78fa43e02c6eb1cf9566ae9c0c64f951f5795b7aff7d",
+        "dtype": "float64",
+        "points": 24297126,
+        "segments": 426,
+        "unaffined_physical_fused": true
+      },
+      "initializer": "3aab3a6748a9dfda1e01dfe6c7a5324152a2ca04e0568272c7535c19073a8f98",
+      "worker_seconds": 3395.1415392728522,
+      "updates": 185160,
+      "GPU_reserved": 8623489024,
+      "RSS": 1922740224
+    }
+  ],
+  "W_TRAIN_cache_inspection": [
+    {
+      "seed": 1024,
+      "initial_directory": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed1024/initial",
+      "numeric_prediction_container_files": [],
+      "canonical_TRAIN_prediction_manifest_present": false
+    },
+    {
+      "seed": 2026,
+      "initial_directory": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed2026/initial",
+      "numeric_prediction_container_files": [],
+      "canonical_TRAIN_prediction_manifest_present": false
+    },
+    {
+      "seed": 31415,
+      "initial_directory": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed31415/initial",
+      "numeric_prediction_container_files": [],
+      "canonical_TRAIN_prediction_manifest_present": false
+    }
+  ],
+  "W_VAL_reusable": [
+    {
+      "seed": 1024,
+      "source": "D43 unchanged initial selected-minus1 VAL cache",
+      "weight_sha256": "171623f3833a1957d930114ad9387cf9ed75edc9ebc4bba92e0e1967a258b406",
+      "selected_epoch": -1,
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203/fits/seed1024/BEST_BANK_0.npz",
+      "bytes": 23492142,
+      "mtime_ns": 1796266371757525594,
+      "inherited_sha256": "1baa47e77849ba34e913a5f8405d7b72a84fb3d8cc3ce5f313c91099b868c614",
+      "records": 49,
+      "reference_only_no_supervision": true
+    },
+    {
+      "seed": 2026,
+      "source": "D43 unchanged initial selected-minus1 VAL cache",
+      "weight_sha256": "05665bb30afd3edb76b3c46f3b3d426bb330ddbb3b2c5bcf4f20569b2ae8dc84",
+      "selected_epoch": -1,
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203/fits/seed2026/BEST_BANK_0.npz",
+      "bytes": 23492142,
+      "mtime_ns": 1796266372746525560,
+      "inherited_sha256": "fafaac29b9f016245f6c30397f73edbab09275b1f19e9c877447481ffff4101f",
+      "records": 49,
+      "reference_only_no_supervision": true
+    },
+    {
+      "seed": 31415,
+      "source": "D43 unchanged initial selected-minus1 VAL cache",
+      "weight_sha256": "86b594815dd1dbcc9f832f0891179c45aa7e21cdfa7fc156779709ae95e119a1",
+      "selected_epoch": -1,
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203/fits/seed31415/BEST_BANK_0.npz",
+      "bytes": 23492142,
+      "mtime_ns": 1796266397649524726,
+      "inherited_sha256": "3cf5590c1b89df0acb78bf78a8b2a4ea7abce56b1bcab3e7f458270b31c98397",
+      "records": 49,
+      "reference_only_no_supervision": true
+    }
+  ],
+  "teacher": {
+    "formula": "(T3+W3+E3)/3, fixed original physical scales, not external-best EW6",
+    "stat_only": true,
+    "support": "Perrecord original positive192 Hann [1,(readout_windows-1)*96+191); include first4 calibrated-P fallback; no fabricated endpoints",
+    "all_record_valid_points": 24275628,
+    "student_auxiliary_valid_presentations_per_epoch": 47396664,
+    "student_original_PCC_presentations_per_epoch": 47397120,
+    "student_union_points": 24107520,
+    "auxiliary_union_valid_points": 24107064,
+    "all_records_payload": 194377008,
+    "mask_payload": 24297126,
+    "T_new_NN": 0,
+    "E_new_NN": 0,
+    "W_new_model_records": 1278,
+    "W_new_calls": 18528,
+    "W_new_input_sample_times": 77165193,
+    "W_cache_status": "No corresponding canonical initial TRAIN prediction container/manifest found; new once-only continuous pass required",
+    "intermediate_full_T_W_files_persisted": 0,
+    "stream_perrecord_running_sum": true,
+    "teacher_statistics_refit": false,
+    "source_geometry_json": {
+      "input": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/INVENTORY.json",
+      "sha256": "9f9ccde5d9645213ce88adba6833ccba8ea3a4c685871ab18c7d55dc612f8732",
+      "geometry": {
+        "records": 426,
+        "commonN": 24297126,
+        "windows": 24686,
+        "PCC_presentations_per_epoch": 47397120,
+        "aux_valid_presentations_per_epoch": 47396664,
+        "window_union": 24107520,
+        "aux_valid_union": 24107064,
+        "TRAIN_teacher_Hann_valid": 24275628,
+        "T_native_windows": 252454,
+        "W_core_calls": 6176,
+        "W_input_samples": 25721731,
+        "updates_per_epoch": 3086,
+        "tail_batch": 6,
+        "new6fit_updates": 1110960,
+        "aux_presentations_6fit": 17062799040
+      },
+      "records": [
+        {
+          "record": "sub-001_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-001_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-001_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-001_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-001_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-001_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-001_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-001_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-002_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-002_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-002_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-002_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-002_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-002_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-002_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-002_ses-shortstories01_task-listeningActive_run-11_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-003_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-003_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-003_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-003_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-003_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-003_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-003_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-003_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-004_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-004_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-004_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-005_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-005_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-005_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-005_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-005_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-005_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-005_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-006_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-006_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-006_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-006_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-006_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-006_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-006_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-006_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-007_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-007_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-007_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-007_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-007_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-007_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-007_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-007_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-008_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-008_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-008_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-008_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-008_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-008_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-008_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-008_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-009_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-009_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-009_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-009_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-009_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-009_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-009_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-009_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-010_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-010_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-010_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-010_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-010_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-010_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-010_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-010_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-011_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-011_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-011_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-011_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-011_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-011_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-011_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-011_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-012_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-012_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-012_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-012_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-012_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-012_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-012_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-012_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-013_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-013_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-013_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-013_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-013_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-013_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-013_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-013_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-014_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-014_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-014_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-014_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-014_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-014_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-014_ses-shortstories01_task-listeningActive_run-11_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-015_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-015_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-015_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-015_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-015_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-015_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-015_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-015_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-016_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-016_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-016_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-016_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-016_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-016_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-016_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-016_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-018_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-018_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-018_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-018_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-018_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-018_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-018_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-018_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-019_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-019_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-019_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-019_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-019_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-019_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-019_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-019_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-020_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-020_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-020_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-020_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-020_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-020_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-021_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-021_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-021_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-021_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-021_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-021_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-021_ses-shortstories01_task-listeningActive_run-11_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-022_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-022_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-022_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-022_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-022_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-022_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-022_ses-shortstories01_task-listeningActive_run-11_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-023_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-023_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-023_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-023_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-023_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-023_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-023_ses-shortstories01_task-listeningActive_run-11_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-024_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-024_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-024_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-024_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-024_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-024_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-024_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-024_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-025_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-025_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-025_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-025_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-025_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-025_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-025_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-026_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 52059,
+          "windows": 53,
+          "hann_stop": 52031,
+          "union_end": 51840,
+          "aux_valid": 101759
+        },
+        {
+          "record": "sub-026_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 57990,
+          "windows": 59,
+          "hann_stop": 57983,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-026_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 60988,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-026_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 61596,
+          "windows": 63,
+          "hann_stop": 61535,
+          "union_end": 61440,
+          "aux_valid": 120959
+        },
+        {
+          "record": "sub-026_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 50618,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-026_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 53349,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-026_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 53338,
+          "windows": 54,
+          "hann_stop": 53279,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-026_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-027_ses-varyingStories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-027_ses-varyingStories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 61050,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-027_ses-varyingStories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 72625,
+          "windows": 74,
+          "hann_stop": 72575,
+          "union_end": 72000,
+          "aux_valid": 142079
+        },
+        {
+          "record": "sub-027_ses-varyingStories01_task-listeningActive_run-11_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-027_ses-varyingStories01_task-listeningActive_run-13_eeg.bdf.gz",
+          "n": 46543,
+          "windows": 47,
+          "hann_stop": 46463,
+          "union_end": 46080,
+          "aux_valid": 90239
+        },
+        {
+          "record": "sub-028_ses-varyingStories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 61050,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-028_ses-varyingStories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-028_ses-varyingStories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 72625,
+          "windows": 74,
+          "hann_stop": 72575,
+          "union_end": 72000,
+          "aux_valid": 142079
+        },
+        {
+          "record": "sub-028_ses-varyingStories01_task-listeningActive_run-11_eeg.bdf.gz",
+          "n": 46543,
+          "windows": 47,
+          "hann_stop": 46463,
+          "union_end": 46080,
+          "aux_valid": 90239
+        },
+        {
+          "record": "sub-028_ses-varyingStories01_task-listeningActive_run-13_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-029_ses-varyingStories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 46543,
+          "windows": 47,
+          "hann_stop": 46463,
+          "union_end": 46080,
+          "aux_valid": 90239
+        },
+        {
+          "record": "sub-029_ses-varyingStories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-029_ses-varyingStories01_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 72625,
+          "windows": 74,
+          "hann_stop": 72575,
+          "union_end": 72000,
+          "aux_valid": 142079
+        },
+        {
+          "record": "sub-029_ses-varyingStories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 61050,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-029_ses-varyingStories01_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-030_ses-varyingStories01_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 61050,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-030_ses-varyingStories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 72625,
+          "windows": 74,
+          "hann_stop": 72575,
+          "union_end": 72000,
+          "aux_valid": 142079
+        },
+        {
+          "record": "sub-030_ses-varyingStories01_task-listeningActive_run-10_eeg.bdf.gz",
+          "n": 46543,
+          "windows": 47,
+          "hann_stop": 46463,
+          "union_end": 46080,
+          "aux_valid": 90239
+        },
+        {
+          "record": "sub-030_ses-varyingStories01_task-listeningActive_run-11_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-030_ses-varyingStories01_task-listeningActive_run-12_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-031_ses-varyingStories01_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-031_ses-varyingStories01_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 72625,
+          "windows": 74,
+          "hann_stop": 72575,
+          "union_end": 72000,
+          "aux_valid": 142079
+        },
+        {
+          "record": "sub-031_ses-varyingStories01_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 46543,
+          "windows": 47,
+          "hann_stop": 46463,
+          "union_end": 46080,
+          "aux_valid": 90239
+        },
+        {
+          "record": "sub-031_ses-varyingStories01_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-031_ses-varyingStories01_task-listeningActive_run-13_eeg.bdf.gz",
+          "n": 61050,
+          "windows": 62,
+          "hann_stop": 60959,
+          "union_end": 60480,
+          "aux_valid": 119039
+        },
+        {
+          "record": "sub-032_ses-varyingStories02_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-032_ses-varyingStories02_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 64837,
+          "windows": 66,
+          "hann_stop": 64799,
+          "union_end": 64320,
+          "aux_valid": 126719
+        },
+        {
+          "record": "sub-032_ses-varyingStories02_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 47817,
+          "windows": 48,
+          "hann_stop": 47807,
+          "union_end": 47040,
+          "aux_valid": 92159
+        },
+        {
+          "record": "sub-032_ses-varyingStories02_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-032_ses-varyingStories02_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 63699,
+          "windows": 65,
+          "hann_stop": 63647,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-032_ses-varyingStories02_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 54062,
+          "windows": 55,
+          "hann_stop": 54047,
+          "union_end": 53760,
+          "aux_valid": 105599
+        },
+        {
+          "record": "sub-032_ses-varyingStories02_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 63043,
+          "windows": 64,
+          "hann_stop": 62975,
+          "union_end": 62400,
+          "aux_valid": 122879
+        },
+        {
+          "record": "sub-033_ses-varyingStories02_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 63043,
+          "windows": 64,
+          "hann_stop": 62975,
+          "union_end": 62400,
+          "aux_valid": 122879
+        },
+        {
+          "record": "sub-033_ses-varyingStories02_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-033_ses-varyingStories02_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 63699,
+          "windows": 65,
+          "hann_stop": 63647,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-033_ses-varyingStories02_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 47817,
+          "windows": 48,
+          "hann_stop": 47807,
+          "union_end": 47040,
+          "aux_valid": 92159
+        },
+        {
+          "record": "sub-033_ses-varyingStories02_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 64837,
+          "windows": 66,
+          "hann_stop": 64799,
+          "union_end": 64320,
+          "aux_valid": 126719
+        },
+        {
+          "record": "sub-033_ses-varyingStories02_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-033_ses-varyingStories02_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 54062,
+          "windows": 55,
+          "hann_stop": 54047,
+          "union_end": 53760,
+          "aux_valid": 105599
+        },
+        {
+          "record": "sub-034_ses-varyingStories02_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 63043,
+          "windows": 64,
+          "hann_stop": 62975,
+          "union_end": 62400,
+          "aux_valid": 122879
+        },
+        {
+          "record": "sub-034_ses-varyingStories02_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-034_ses-varyingStories02_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 47817,
+          "windows": 48,
+          "hann_stop": 47807,
+          "union_end": 47040,
+          "aux_valid": 92159
+        },
+        {
+          "record": "sub-034_ses-varyingStories02_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 64837,
+          "windows": 66,
+          "hann_stop": 64799,
+          "union_end": 64320,
+          "aux_valid": 126719
+        },
+        {
+          "record": "sub-034_ses-varyingStories02_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 63699,
+          "windows": 65,
+          "hann_stop": 63647,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-034_ses-varyingStories02_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 54062,
+          "windows": 55,
+          "hann_stop": 54047,
+          "union_end": 53760,
+          "aux_valid": 105599
+        },
+        {
+          "record": "sub-034_ses-varyingStories02_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-035_ses-varyingStories02_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 64837,
+          "windows": 66,
+          "hann_stop": 64799,
+          "union_end": 64320,
+          "aux_valid": 126719
+        },
+        {
+          "record": "sub-035_ses-varyingStories02_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-035_ses-varyingStories02_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-035_ses-varyingStories02_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 47817,
+          "windows": 48,
+          "hann_stop": 47807,
+          "union_end": 47040,
+          "aux_valid": 92159
+        },
+        {
+          "record": "sub-035_ses-varyingStories02_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 54062,
+          "windows": 55,
+          "hann_stop": 54047,
+          "union_end": 53760,
+          "aux_valid": 105599
+        },
+        {
+          "record": "sub-035_ses-varyingStories02_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 63699,
+          "windows": 65,
+          "hann_stop": 63647,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-035_ses-varyingStories02_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 63043,
+          "windows": 64,
+          "hann_stop": 62975,
+          "union_end": 62400,
+          "aux_valid": 122879
+        },
+        {
+          "record": "sub-036_ses-varyingStories02_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-036_ses-varyingStories02_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 47817,
+          "windows": 48,
+          "hann_stop": 47807,
+          "union_end": 47040,
+          "aux_valid": 92159
+        },
+        {
+          "record": "sub-036_ses-varyingStories02_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-036_ses-varyingStories02_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 54062,
+          "windows": 55,
+          "hann_stop": 54047,
+          "union_end": 53760,
+          "aux_valid": 105599
+        },
+        {
+          "record": "sub-036_ses-varyingStories02_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 64837,
+          "windows": 66,
+          "hann_stop": 64799,
+          "union_end": 64320,
+          "aux_valid": 126719
+        },
+        {
+          "record": "sub-036_ses-varyingStories02_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 63699,
+          "windows": 65,
+          "hann_stop": 63647,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-036_ses-varyingStories02_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 63043,
+          "windows": 64,
+          "hann_stop": 62975,
+          "union_end": 62400,
+          "aux_valid": 122879
+        },
+        {
+          "record": "sub-037_ses-varyingStories03_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 41407,
+          "windows": 42,
+          "hann_stop": 41375,
+          "union_end": 41280,
+          "aux_valid": 80639
+        },
+        {
+          "record": "sub-037_ses-varyingStories03_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-037_ses-varyingStories03_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 76250,
+          "windows": 78,
+          "hann_stop": 76223,
+          "union_end": 75840,
+          "aux_valid": 149759
+        },
+        {
+          "record": "sub-037_ses-varyingStories03_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 67337,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-037_ses-varyingStories03_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-037_ses-varyingStories03_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 57600,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-038_ses-varyingStories03_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 41407,
+          "windows": 42,
+          "hann_stop": 41375,
+          "union_end": 41280,
+          "aux_valid": 80639
+        },
+        {
+          "record": "sub-038_ses-varyingStories03_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 57600,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-038_ses-varyingStories03_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-038_ses-varyingStories03_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 67337,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-038_ses-varyingStories03_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-038_ses-varyingStories03_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 76250,
+          "windows": 78,
+          "hann_stop": 76223,
+          "union_end": 75840,
+          "aux_valid": 149759
+        },
+        {
+          "record": "sub-039_ses-varyingStories03_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 41407,
+          "windows": 42,
+          "hann_stop": 41375,
+          "union_end": 41280,
+          "aux_valid": 80639
+        },
+        {
+          "record": "sub-039_ses-varyingStories03_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-039_ses-varyingStories03_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 76250,
+          "windows": 78,
+          "hann_stop": 76223,
+          "union_end": 75840,
+          "aux_valid": 149759
+        },
+        {
+          "record": "sub-039_ses-varyingStories03_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 57600,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-039_ses-varyingStories03_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 67337,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-039_ses-varyingStories03_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-040_ses-varyingStories03_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 41407,
+          "windows": 42,
+          "hann_stop": 41375,
+          "union_end": 41280,
+          "aux_valid": 80639
+        },
+        {
+          "record": "sub-040_ses-varyingStories03_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 57600,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-040_ses-varyingStories03_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 76250,
+          "windows": 78,
+          "hann_stop": 76223,
+          "union_end": 75840,
+          "aux_valid": 149759
+        },
+        {
+          "record": "sub-040_ses-varyingStories03_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-040_ses-varyingStories03_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-040_ses-varyingStories03_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 67337,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-041_ses-varyingStories03_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 67337,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-041_ses-varyingStories03_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 57600,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-041_ses-varyingStories03_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 76250,
+          "windows": 78,
+          "hann_stop": 76223,
+          "union_end": 75840,
+          "aux_valid": 149759
+        },
+        {
+          "record": "sub-041_ses-varyingStories03_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-041_ses-varyingStories03_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 41407,
+          "windows": 42,
+          "hann_stop": 41375,
+          "union_end": 41280,
+          "aux_valid": 80639
+        },
+        {
+          "record": "sub-041_ses-varyingStories03_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-042_ses-varyingStories03_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-042_ses-varyingStories03_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 41407,
+          "windows": 42,
+          "hann_stop": 41375,
+          "union_end": 41280,
+          "aux_valid": 80639
+        },
+        {
+          "record": "sub-042_ses-varyingStories03_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 76250,
+          "windows": 78,
+          "hann_stop": 76223,
+          "union_end": 75840,
+          "aux_valid": 149759
+        },
+        {
+          "record": "sub-042_ses-varyingStories03_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 67337,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-042_ses-varyingStories03_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-042_ses-varyingStories03_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 57600,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-043_ses-varyingStories04_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 45023,
+          "windows": 45,
+          "hann_stop": 44927,
+          "union_end": 44160,
+          "aux_valid": 86399
+        },
+        {
+          "record": "sub-043_ses-varyingStories04_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 64376,
+          "windows": 66,
+          "hann_stop": 64319,
+          "union_end": 64320,
+          "aux_valid": 126718
+        },
+        {
+          "record": "sub-043_ses-varyingStories04_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-043_ses-varyingStories04_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 39389,
+          "windows": 40,
+          "hann_stop": 39359,
+          "union_end": 39360,
+          "aux_valid": 76798
+        },
+        {
+          "record": "sub-043_ses-varyingStories04_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-044_ses-varyingStories04_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 45023,
+          "windows": 45,
+          "hann_stop": 44927,
+          "union_end": 44160,
+          "aux_valid": 86399
+        },
+        {
+          "record": "sub-044_ses-varyingStories04_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-044_ses-varyingStories04_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 39389,
+          "windows": 40,
+          "hann_stop": 39359,
+          "union_end": 39360,
+          "aux_valid": 76798
+        },
+        {
+          "record": "sub-044_ses-varyingStories04_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 64376,
+          "windows": 66,
+          "hann_stop": 64319,
+          "union_end": 64320,
+          "aux_valid": 126718
+        },
+        {
+          "record": "sub-044_ses-varyingStories04_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-045_ses-varyingStories04_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 39389,
+          "windows": 40,
+          "hann_stop": 39359,
+          "union_end": 39360,
+          "aux_valid": 76798
+        },
+        {
+          "record": "sub-045_ses-varyingStories04_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 45023,
+          "windows": 45,
+          "hann_stop": 44927,
+          "union_end": 44160,
+          "aux_valid": 86399
+        },
+        {
+          "record": "sub-045_ses-varyingStories04_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-045_ses-varyingStories04_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 64376,
+          "windows": 66,
+          "hann_stop": 64319,
+          "union_end": 64320,
+          "aux_valid": 126718
+        },
+        {
+          "record": "sub-045_ses-varyingStories04_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-046_ses-varyingStories04_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 45023,
+          "windows": 45,
+          "hann_stop": 44927,
+          "union_end": 44160,
+          "aux_valid": 86399
+        },
+        {
+          "record": "sub-046_ses-varyingStories04_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 53460,
+          "windows": 54,
+          "hann_stop": 53375,
+          "union_end": 52800,
+          "aux_valid": 103679
+        },
+        {
+          "record": "sub-046_ses-varyingStories04_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 64376,
+          "windows": 66,
+          "hann_stop": 64319,
+          "union_end": 64320,
+          "aux_valid": 126718
+        },
+        {
+          "record": "sub-046_ses-varyingStories04_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 39389,
+          "windows": 40,
+          "hann_stop": 39359,
+          "union_end": 39360,
+          "aux_valid": 76798
+        },
+        {
+          "record": "sub-046_ses-varyingStories04_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-047_ses-varyingStories05_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-047_ses-varyingStories05_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 73825,
+          "windows": 75,
+          "hann_stop": 73823,
+          "union_end": 72960,
+          "aux_valid": 143999
+        },
+        {
+          "record": "sub-047_ses-varyingStories05_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 50647,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-047_ses-varyingStories05_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 65459,
+          "windows": 67,
+          "hann_stop": 65375,
+          "union_end": 65280,
+          "aux_valid": 128639
+        },
+        {
+          "record": "sub-047_ses-varyingStories05_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 58399,
+          "windows": 59,
+          "hann_stop": 58367,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-047_ses-varyingStories05_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 49450,
+          "windows": 50,
+          "hann_stop": 49439,
+          "union_end": 48960,
+          "aux_valid": 95999
+        },
+        {
+          "record": "sub-048_ses-varyingStories05_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 58399,
+          "windows": 59,
+          "hann_stop": 58367,
+          "union_end": 57600,
+          "aux_valid": 113279
+        },
+        {
+          "record": "sub-048_ses-varyingStories05_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 49450,
+          "windows": 50,
+          "hann_stop": 49439,
+          "union_end": 48960,
+          "aux_valid": 95999
+        },
+        {
+          "record": "sub-048_ses-varyingStories05_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 50647,
+          "windows": 51,
+          "hann_stop": 50591,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-048_ses-varyingStories05_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 65459,
+          "windows": 67,
+          "hann_stop": 65375,
+          "union_end": 65280,
+          "aux_valid": 128639
+        },
+        {
+          "record": "sub-048_ses-varyingStories05_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-049_ses-varyingStories06_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 42237,
+          "windows": 42,
+          "hann_stop": 42143,
+          "union_end": 41280,
+          "aux_valid": 80639
+        },
+        {
+          "record": "sub-049_ses-varyingStories06_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 48637,
+          "windows": 49,
+          "hann_stop": 48575,
+          "union_end": 48000,
+          "aux_valid": 94079
+        },
+        {
+          "record": "sub-049_ses-varyingStories06_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-049_ses-varyingStories06_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 50957,
+          "windows": 52,
+          "hann_stop": 50879,
+          "union_end": 50880,
+          "aux_valid": 99838
+        },
+        {
+          "record": "sub-049_ses-varyingStories06_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 54170,
+          "windows": 55,
+          "hann_stop": 54143,
+          "union_end": 53760,
+          "aux_valid": 105599
+        },
+        {
+          "record": "sub-050_ses-varyingStories06_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 48637,
+          "windows": 49,
+          "hann_stop": 48575,
+          "union_end": 48000,
+          "aux_valid": 94079
+        },
+        {
+          "record": "sub-050_ses-varyingStories06_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 54170,
+          "windows": 55,
+          "hann_stop": 54143,
+          "union_end": 53760,
+          "aux_valid": 105599
+        },
+        {
+          "record": "sub-050_ses-varyingStories06_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-051_ses-varyingStories06_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 50957,
+          "windows": 52,
+          "hann_stop": 50879,
+          "union_end": 50880,
+          "aux_valid": 99838
+        },
+        {
+          "record": "sub-051_ses-varyingStories06_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 42237,
+          "windows": 42,
+          "hann_stop": 42143,
+          "union_end": 41280,
+          "aux_valid": 80639
+        },
+        {
+          "record": "sub-051_ses-varyingStories06_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 48637,
+          "windows": 49,
+          "hann_stop": 48575,
+          "union_end": 48000,
+          "aux_valid": 94079
+        },
+        {
+          "record": "sub-051_ses-varyingStories06_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 54170,
+          "windows": 55,
+          "hann_stop": 54143,
+          "union_end": 53760,
+          "aux_valid": 105599
+        },
+        {
+          "record": "sub-051_ses-varyingStories06_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-052_ses-varyingStories06_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 54170,
+          "windows": 55,
+          "hann_stop": 54143,
+          "union_end": 53760,
+          "aux_valid": 105599
+        },
+        {
+          "record": "sub-052_ses-varyingStories06_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 42237,
+          "windows": 42,
+          "hann_stop": 42143,
+          "union_end": 41280,
+          "aux_valid": 80639
+        },
+        {
+          "record": "sub-052_ses-varyingStories06_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 48637,
+          "windows": 49,
+          "hann_stop": 48575,
+          "union_end": 48000,
+          "aux_valid": 94079
+        },
+        {
+          "record": "sub-052_ses-varyingStories06_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 50957,
+          "windows": 52,
+          "hann_stop": 50879,
+          "union_end": 50880,
+          "aux_valid": 99838
+        },
+        {
+          "record": "sub-052_ses-varyingStories06_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-053_ses-varyingStories06_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 42237,
+          "windows": 42,
+          "hann_stop": 42143,
+          "union_end": 41280,
+          "aux_valid": 80639
+        },
+        {
+          "record": "sub-053_ses-varyingStories06_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 48637,
+          "windows": 49,
+          "hann_stop": 48575,
+          "union_end": 48000,
+          "aux_valid": 94079
+        },
+        {
+          "record": "sub-053_ses-varyingStories06_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 54170,
+          "windows": 55,
+          "hann_stop": 54143,
+          "union_end": 53760,
+          "aux_valid": 105599
+        },
+        {
+          "record": "sub-053_ses-varyingStories06_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-053_ses-varyingStories06_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 50957,
+          "windows": 52,
+          "hann_stop": 50879,
+          "union_end": 50880,
+          "aux_valid": 99838
+        },
+        {
+          "record": "sub-054_ses-varyingStories06_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 42237,
+          "windows": 42,
+          "hann_stop": 42143,
+          "union_end": 41280,
+          "aux_valid": 80639
+        },
+        {
+          "record": "sub-054_ses-varyingStories06_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 48637,
+          "windows": 49,
+          "hann_stop": 48575,
+          "union_end": 48000,
+          "aux_valid": 94079
+        },
+        {
+          "record": "sub-054_ses-varyingStories06_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 50957,
+          "windows": 52,
+          "hann_stop": 50879,
+          "union_end": 50880,
+          "aux_valid": 99838
+        },
+        {
+          "record": "sub-054_ses-varyingStories06_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 54170,
+          "windows": 55,
+          "hann_stop": 54143,
+          "union_end": 53760,
+          "aux_valid": 105599
+        },
+        {
+          "record": "sub-054_ses-varyingStories06_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-055_ses-varyingStories06_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-055_ses-varyingStories06_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 50957,
+          "windows": 52,
+          "hann_stop": 50879,
+          "union_end": 50880,
+          "aux_valid": 99838
+        },
+        {
+          "record": "sub-055_ses-varyingStories06_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 42237,
+          "windows": 42,
+          "hann_stop": 42143,
+          "union_end": 41280,
+          "aux_valid": 80639
+        },
+        {
+          "record": "sub-055_ses-varyingStories06_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 48637,
+          "windows": 49,
+          "hann_stop": 48575,
+          "union_end": 48000,
+          "aux_valid": 94079
+        },
+        {
+          "record": "sub-055_ses-varyingStories06_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 54170,
+          "windows": 55,
+          "hann_stop": 54143,
+          "union_end": 53760,
+          "aux_valid": 105599
+        },
+        {
+          "record": "sub-056_ses-varyingStories06_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 54170,
+          "windows": 55,
+          "hann_stop": 54143,
+          "union_end": 53760,
+          "aux_valid": 105599
+        },
+        {
+          "record": "sub-056_ses-varyingStories06_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-056_ses-varyingStories06_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 50957,
+          "windows": 52,
+          "hann_stop": 50879,
+          "union_end": 50880,
+          "aux_valid": 99838
+        },
+        {
+          "record": "sub-056_ses-varyingStories06_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 42237,
+          "windows": 42,
+          "hann_stop": 42143,
+          "union_end": 41280,
+          "aux_valid": 80639
+        },
+        {
+          "record": "sub-056_ses-varyingStories06_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 48637,
+          "windows": 49,
+          "hann_stop": 48575,
+          "union_end": 48000,
+          "aux_valid": 94079
+        },
+        {
+          "record": "sub-057_ses-varyingStories07_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 55928,
+          "windows": 57,
+          "hann_stop": 55871,
+          "union_end": 55680,
+          "aux_valid": 109439
+        },
+        {
+          "record": "sub-057_ses-varyingStories07_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-057_ses-varyingStories07_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 63542,
+          "windows": 65,
+          "hann_stop": 63455,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-057_ses-varyingStories07_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 50537,
+          "windows": 51,
+          "hann_stop": 50495,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-057_ses-varyingStories07_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 64092,
+          "windows": 65,
+          "hann_stop": 64031,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-058_ses-varyingStories07_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-058_ses-varyingStories07_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 64092,
+          "windows": 65,
+          "hann_stop": 64031,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-058_ses-varyingStories07_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 55928,
+          "windows": 57,
+          "hann_stop": 55871,
+          "union_end": 55680,
+          "aux_valid": 109439
+        },
+        {
+          "record": "sub-058_ses-varyingStories07_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 63542,
+          "windows": 65,
+          "hann_stop": 63455,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-058_ses-varyingStories07_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 50537,
+          "windows": 51,
+          "hann_stop": 50495,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-059_ses-varyingStories07_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 55928,
+          "windows": 57,
+          "hann_stop": 55871,
+          "union_end": 55680,
+          "aux_valid": 109439
+        },
+        {
+          "record": "sub-059_ses-varyingStories07_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 64092,
+          "windows": 65,
+          "hann_stop": 64031,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-059_ses-varyingStories07_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-059_ses-varyingStories07_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 63542,
+          "windows": 65,
+          "hann_stop": 63455,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-059_ses-varyingStories07_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 50537,
+          "windows": 51,
+          "hann_stop": 50495,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-060_ses-varyingStories07_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 50537,
+          "windows": 51,
+          "hann_stop": 50495,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-060_ses-varyingStories07_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 63542,
+          "windows": 65,
+          "hann_stop": 63455,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-060_ses-varyingStories07_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-060_ses-varyingStories07_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 64092,
+          "windows": 65,
+          "hann_stop": 64031,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-061_ses-varyingStories07_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 64092,
+          "windows": 65,
+          "hann_stop": 64031,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-061_ses-varyingStories07_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-061_ses-varyingStories07_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 63542,
+          "windows": 65,
+          "hann_stop": 63455,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-061_ses-varyingStories07_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 50537,
+          "windows": 51,
+          "hann_stop": 50495,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-061_ses-varyingStories07_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 55928,
+          "windows": 57,
+          "hann_stop": 55871,
+          "union_end": 55680,
+          "aux_valid": 109439
+        },
+        {
+          "record": "sub-062_ses-varyingStories07_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-062_ses-varyingStories07_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 63542,
+          "windows": 65,
+          "hann_stop": 63455,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-062_ses-varyingStories07_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 50537,
+          "windows": 51,
+          "hann_stop": 50495,
+          "union_end": 49920,
+          "aux_valid": 97919
+        },
+        {
+          "record": "sub-062_ses-varyingStories07_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 64092,
+          "windows": 65,
+          "hann_stop": 64031,
+          "union_end": 63360,
+          "aux_valid": 124799
+        },
+        {
+          "record": "sub-062_ses-varyingStories07_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 55928,
+          "windows": 57,
+          "hann_stop": 55871,
+          "union_end": 55680,
+          "aux_valid": 109439
+        },
+        {
+          "record": "sub-063_ses-varyingStories08_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 67342,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-063_ses-varyingStories08_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 73486,
+          "windows": 75,
+          "hann_stop": 73439,
+          "union_end": 72960,
+          "aux_valid": 143999
+        },
+        {
+          "record": "sub-063_ses-varyingStories08_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 51699,
+          "windows": 52,
+          "hann_stop": 51647,
+          "union_end": 50880,
+          "aux_valid": 99839
+        },
+        {
+          "record": "sub-063_ses-varyingStories08_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-063_ses-varyingStories08_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 57687,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-064_ses-varyingStories08_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-064_ses-varyingStories08_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 67342,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-064_ses-varyingStories08_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 73486,
+          "windows": 75,
+          "hann_stop": 73439,
+          "union_end": 72960,
+          "aux_valid": 143999
+        },
+        {
+          "record": "sub-064_ses-varyingStories08_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 51699,
+          "windows": 52,
+          "hann_stop": 51647,
+          "union_end": 50880,
+          "aux_valid": 99839
+        },
+        {
+          "record": "sub-064_ses-varyingStories08_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 57687,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-065_ses-varyingStories08_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-065_ses-varyingStories08_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 67342,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-065_ses-varyingStories08_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 73486,
+          "windows": 75,
+          "hann_stop": 73439,
+          "union_end": 72960,
+          "aux_valid": 143999
+        },
+        {
+          "record": "sub-065_ses-varyingStories08_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 57687,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-065_ses-varyingStories08_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 51699,
+          "windows": 52,
+          "hann_stop": 51647,
+          "union_end": 50880,
+          "aux_valid": 99839
+        },
+        {
+          "record": "sub-066_ses-varyingStories08_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 57687,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-066_ses-varyingStories08_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-066_ses-varyingStories08_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 67342,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-066_ses-varyingStories08_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 73486,
+          "windows": 75,
+          "hann_stop": 73439,
+          "union_end": 72960,
+          "aux_valid": 143999
+        },
+        {
+          "record": "sub-066_ses-varyingStories08_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 51699,
+          "windows": 52,
+          "hann_stop": 51647,
+          "union_end": 50880,
+          "aux_valid": 99839
+        },
+        {
+          "record": "sub-067_ses-varyingStories08_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-067_ses-varyingStories08_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 67342,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-067_ses-varyingStories08_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 73486,
+          "windows": 75,
+          "hann_stop": 73439,
+          "union_end": 72960,
+          "aux_valid": 143999
+        },
+        {
+          "record": "sub-067_ses-varyingStories08_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 57687,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-067_ses-varyingStories08_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 51699,
+          "windows": 52,
+          "hann_stop": 51647,
+          "union_end": 50880,
+          "aux_valid": 99839
+        },
+        {
+          "record": "sub-068_ses-varyingStories08_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-068_ses-varyingStories08_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 57687,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-068_ses-varyingStories08_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 67342,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-068_ses-varyingStories08_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 73486,
+          "windows": 75,
+          "hann_stop": 73439,
+          "union_end": 72960,
+          "aux_valid": 143999
+        },
+        {
+          "record": "sub-068_ses-varyingStories08_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 51699,
+          "windows": 52,
+          "hann_stop": 51647,
+          "union_end": 50880,
+          "aux_valid": 99839
+        },
+        {
+          "record": "sub-069_ses-varyingStories08_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 57687,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-069_ses-varyingStories08_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 67342,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-069_ses-varyingStories08_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 73486,
+          "windows": 75,
+          "hann_stop": 73439,
+          "union_end": 72960,
+          "aux_valid": 143999
+        },
+        {
+          "record": "sub-069_ses-varyingStories08_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 51699,
+          "windows": 52,
+          "hann_stop": 51647,
+          "union_end": 50880,
+          "aux_valid": 99839
+        },
+        {
+          "record": "sub-069_ses-varyingStories08_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-070_ses-varyingStories08_task-listeningActive_run-03_eeg.bdf.gz",
+          "n": 51699,
+          "windows": 52,
+          "hann_stop": 51647,
+          "union_end": 50880,
+          "aux_valid": 99839
+        },
+        {
+          "record": "sub-070_ses-varyingStories08_task-listeningActive_run-05_eeg.bdf.gz",
+          "n": 67342,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-070_ses-varyingStories08_task-listeningActive_run-06_eeg.bdf.gz",
+          "n": 73486,
+          "windows": 75,
+          "hann_stop": 73439,
+          "union_end": 72960,
+          "aux_valid": 143999
+        },
+        {
+          "record": "sub-070_ses-varyingStories08_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-070_ses-varyingStories08_task-listeningActive_run-09_eeg.bdf.gz",
+          "n": 57687,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-071_ses-varyingStories08_task-listeningActive_run-01_eeg.bdf.gz",
+          "n": 59956,
+          "windows": 61,
+          "hann_stop": 59903,
+          "union_end": 59520,
+          "aux_valid": 117119
+        },
+        {
+          "record": "sub-071_ses-varyingStories08_task-listeningActive_run-02_eeg.bdf.gz",
+          "n": 57687,
+          "windows": 59,
+          "hann_stop": 57599,
+          "union_end": 57600,
+          "aux_valid": 113278
+        },
+        {
+          "record": "sub-071_ses-varyingStories08_task-listeningActive_run-04_eeg.bdf.gz",
+          "n": 51699,
+          "windows": 52,
+          "hann_stop": 51647,
+          "union_end": 50880,
+          "aux_valid": 99839
+        },
+        {
+          "record": "sub-071_ses-varyingStories08_task-listeningActive_run-07_eeg.bdf.gz",
+          "n": 67342,
+          "windows": 69,
+          "hann_stop": 67295,
+          "union_end": 67200,
+          "aux_valid": 132479
+        },
+        {
+          "record": "sub-071_ses-varyingStories08_task-listeningActive_run-08_eeg.bdf.gz",
+          "n": 73486,
+          "windows": 75,
+          "hann_stop": 73439,
+          "union_end": 72960,
+          "aux_valid": 143999
+        }
+      ],
+      "scope": "Pure metadata enumeration; original W continuous helper CORE4096 halo124 clipping read and bound; no scientific array/header/NN/fit",
+      "source_bindings": {
+        "scripts/pub_01_s03_ss07_long_window_data.py": "6bc40806e2b3be36f62bc3b77c820d68214bb3d377f54a8735897b723f5a81df",
+        "scripts/pub_01_s03_ss07_seawave_seen_data.py": "641d87896e3daf0e5c9b8e9c8d34d200b26d5afd7214a764925f6566a6d0a3d0",
+        "scripts/pub_01_s03_ss07_seawave_seen_model.py": "0f93102c789c99d7cccb0a956053dff9fc2f7e692a503fbfd20ccd59682ec350"
+      }
+    }
+  },
+  "student": {
+    "roles": [
+      "G",
+      "D"
+    ],
+    "seeds": [
+      1024,
+      2026,
+      31415
+    ],
+    "parameters": 628131,
+    "random_initialization": "Original D44 model.make(L_E,seed), NOT teacher selected initialization",
+    "epochs_each": 60,
+    "windows_per_epoch": 24686,
+    "updates_per_epoch": 3086,
+    "updates_each": 185160,
+    "updates_six": 1110960,
+    "auxiliary_valid_presentations_six": 17062799040,
+    "VAL_passes": 360,
+    "VAL_calls": 76320,
+    "VAL_windows": 561600,
+    "VAL_input_sample_times": 1078272000,
+    "final_TRAIN_calibration_passes": 6,
+    "calibration_records": 2556,
+    "calibration_calls": 10662,
+    "calibration_windows": 77370,
+    "calibration_input_sample_times": 148550400,
+    "new_student_positive_OLS_fits": 6,
+    "G": "L_P+0.1 MSE(fused_normalized,y_normalized) on same teacher-valid mask",
+    "D": "L_P+0.1[.5 MSE(fused,y)+.5 MSE(fused,q)] same normalized coordinates/mask",
+    "original_PCC_control_reuse": "Yes only preserve original source/model/common initializer/order/permutation/RNG/precision/loss/scheduler/VAL/selection; different new objectives do not imply bitwise old trajectory",
+    "projected_worker_seconds_from_twice_original_shared_E": 20466.79100334132,
+    "projection_not_ETA": true,
+    "new_teacher_cost_additional": true
+  },
+  "resource": {
+    "forecast_bytes": {
+      "teacher_FP64_npy": 194377136,
+      "teacher_bool_mask_npy": 24297254,
+      "six_students_four_VAL_banks": 1690868688,
+      "six_final_TRAIN_predictions": 1166262816,
+      "six_CURRENT_16MiB_plus_selected_final_3MiB_each": 138412032,
+      "two_concurrent_VAL_bank_temporaries": 140905724,
+      "two_CURRENT_temporaries": 33554432,
+      "two_model_temporaries": 6291456,
+      "two_selected_three_student_fused_ensembles": 46993488,
+      "scalar_source_JSON_log_header_allowance": 134217728,
+      "total": 3576180754
+    },
+    "SATA_free_bytes": 72607457280,
+    "reserve_bytes": 68719476736,
+    "available_new_bytes": 3887980544,
+    "forecast_fits_current_reserve": true,
+    "existing_T_cache_bytes": 5234886912,
+    "existing_E_TRAIN_cache_bytes": 583131408,
+    "old_assets_not_copied": true,
+    "old_475_GPU_cache_bytes": 7080364460,
+    "max_new_D_teacher_FP32_and_mask_GPU_bytes": 121485630,
+    "G_teacher_mask_GPU_bytes": 24297126,
+    "old_E_peak_reserved": 8623489024,
+    "root_cap_candidate": 4294967296,
+    "worker_GPU_cap_candidate": 12884901888,
+    "worker_RSS_cap_candidate": 8589934592,
+    "max_workers_candidate": 2,
+    "CPUs_per_worker": 4,
+    "teacher_wall_guard_candidate_seconds": 7200,
+    "fit_guard_candidate_seconds": 86400,
+    "queue_guard_candidate_seconds": 345600,
+    "no_deletion_or_moving_old_assets": true,
+    "forecast_requires_same_fixed_bank_shapes_and_no_extra_intermediate_or_TRAIN_copy": true
+  },
+  "unresolved": [
+    "Current stat is not a new payload SHA/value audit",
+    "No exact new-objective GPU peak or runtime measured; candidates are conservative guards",
+    "Teacher is in-sample TRAIN, not OOF; no compression/generalization/novelty claim",
+    "No new scientific execution before concrete D49 decision and actual source review"
+  ],
+  "array_bytes_decoded": 0,
+  "weight_or_coefficient_decodes": 0,
+  "new_NN": 0,
+  "new_fits": 0,
+  "new_scores": 0,
+  "wall_seconds": 0.041328566148877144
+}
