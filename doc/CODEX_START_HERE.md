@@ -1,4 +1,10 @@
-# 当前入口：D43 完整群体微调已获执行授权
+# 当前入口：D43 完整群体微调已真实启动
+
+2026-12-03。唯一 `input_v04 / PROTOCOL_V02`（SHA `7e82aff665e70ab5c83f7ee450652235e76079fea5b08f9fc1290132acbe0ccb`）已通过实际源、必要纯合成和最终运行保护核对，执行者已启动原三fit队列。监督3571817/UID1012/ticks153863149，三worker3571822/3571823/3572028自身身份与实际进程一致；每项475记录/7,080,364,460 B缓存齐全、原752块起点r/MSE差均0。协调首轮观察真实更新3600/3600/2100，原资源门自然扩到三并发，无失败；当前没有完整D43结果。
+
+[实际执行审阅](../reports/pub_01/s03/incremental_continuity/population_finetuning/run01/COORDINATOR_EXECUTION_REVIEW.md) · [真实启动凭据](../reports/pub_01/s03/incremental_continuity/population_finetuning/run01/COORDINATOR_LAUNCH_OBSERVATION.json) · [预冻结独立验收](../reports/pub_01/s03/incremental_continuity/population_finetuning/run01/coordinator_audit_v01/FROZEN.json)。只跟进同一2203根 `s03_population_finetuning_20261203`，保持426TRAIN/49VAL、30轮/pat5/−1与45151200更新上限，不重启或根据中途分数调整矩阵。原test/外部继续关闭；恢复仅同CURRENT/协议、原进程真退且显式协调。完整三fit/真退出后核全部selected+last保存评分及预定有限EEG前向，再完成中文图文/提交归档。旧结果不动，goal ACTIVE，尚非SOTA。
+
+# 历史入口：D43 完整群体微调已获执行授权
 
 2026-12-03。D42计算、独立全评分/有限点检、三图全文与完整中文归档均已真实核验并提交。原13人C6 r=0.172902256的探索性增益不等于SOTA，旧结果封存，goal ACTIVE。
 
