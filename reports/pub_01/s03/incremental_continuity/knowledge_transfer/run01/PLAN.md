@@ -29,3 +29,9 @@
 持久化加原子临时峰预测3576180754B。metadata实测SATA72607457280B，保留64GiB后3887980544B，仅余311799790B；4GiB根cap不是已预留的4GiB空间。launch必须重新满足64GiB+全forecast，运行持续64GiB free、根4GiB及各writer上限。旧资产不复制、不删移；两worker各4核、单卡12GiB CUDA reserved/8GiB RSS、卡至少4GiB空闲，teacher4GiB/2h、fit24h/queue96h均保护界而非ETA。
 
 教师是同TRAIN拟合、经旧VAL选点的in-sample监督，不是OOF。T/W的halo及E全局1920瓦片与学生hop960锚点可带入当前学生crop外信息，故不保证逐点可压缩或相同时间权限。原W教师cuDNN TF32=true，与学生全TF32关闭分开保留。本轮是自写、已有模型上的普通固定知识转移；只能据D对G和旧PCC控制的完整双指标结果判断，不预称新机制、创新或SOTA。已反复开发VAL，全部POST-HOC INTERNAL EXPLORATORY。目标ACTIVE。
+
+## 实际运行态：原唯一队列 ACTIVE
+
+原supervisor PID3696989、UID1012、startticks160744087已启动。7520旧块桥先于任何新NN完成，r/MSE差均0。一次teacher真实退出0，完整426条、18528 W调用与77165193输入时点符合冻结预算，科学wall 122.55788112408482秒、父wait 126.35353982402012秒；0新T/E NN、0训练更新或新标定。
+
+G_seed1024：PID3697666、3050更新；D_seed1024：PID3697667、3050更新；首两项自身身份/四核/各GPU、475记录完整cache和原共同初始化均核一致。此快照未读取中途VAL性能，不等于六项完成或性能提升。后续只依原60轮矩阵自然运行；无恢复、重试或新范围。见[一次启动观察](LAUNCH_OBSERVATION_V01.json)、[教师完成](TEACHER_COMPLETED.json)与[教师真实退出](TEACHER_EXIT.json)。独立终态审计仍待全部真退出，由协调按结果前冻结源码执行。
