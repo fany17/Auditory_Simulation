@@ -1,8 +1,10 @@
-# 当前入口：D48固定共享组合两支持提升，独立核验通过
+# 当前入口：D48完整结果与归档封存，推进单模型知识转移接口
 
-2026-12-04。原两支持完整推理/真EXIT及预冻601306独立检查、全部保存评分与限定6调用39窗均实际PASS，[数值审阅](../reports/pub_01/s03/incremental_continuity/shared_long_window_complement/run01/COORDINATOR_NUMERIC_REVIEW.md)。固定九专家ETW9在原ds00440819人 r=.212736656（C6 .197086999），原Sparr13人 r=.184388628（C6 .172902256），整体MSE也均低于C6；个人反例、共享系统/旧暴露和不同成本保持，尚非独立SOTA，goal ACTIVE。
+2026-12-04。D48 两支持完整真实退出，601306 独立数值检查、限定6调用39窗、747行全文主附表/四图及完整归档均实际通过。[最终审阅](../reports/pub_01/s03/incremental_continuity/shared_long_window_complement/run01/COORDINATOR_FINAL_REVIEW.md)、[归档独立回执](../reports/pub_01/s03/incremental_continuity/shared_long_window_complement/run01/COORDINATOR_ARCHIVE_CHECK.json)。固定 ETW9 在原 ds00440819人 r=.212736656（C6 .197086999）、原 Sparr13人 r=.184388628（C6 .172902256），总体 MSE 也均低于 C6；各人/组及更强参考的反例完整保留。旧数据暴露与普通多专家组合不构成独立 SOTA，goal ACTIVE。
 
-执行者收束全部两支持7/14矩阵、图文与归档，协调实际全文图审。原E/T/W、规范、尺度、七公式冻结；不按两支持成绩选权、调幅或新拟合，下一科研需唯一具体决定，当前未启动。D47及其三图全文/完整中文归档已独立核验封存，不重做。全部数值2203/Windows轻量，新下载/患者/原CNN/TRF/stash/服务器Git/自动PR边界不变。以下历史入口。
+[下一唯一范围](../reports/pub_01/s03/incremental_continuity/shared_long_window_complement/run01/COORDINATOR_NEXT_SCOPE.md)：仅既有 JSON/源/stat 核固定 ETW9 的 TRAIN teacher 与单个 L_E 学生接口、共同合法支持和完整成本。核真目标MSE控制与固定teacher混合候选六fit预算；原E/T/W权重/统计和旧D48公式不再改变。当前0新数组/NN/fit，旧测试与外部关闭；接口核清后一次冻结正式D49范围，不重复用户许可。
+
+D48报告/四图/8f4ccfa8归档快照不重建，后续scope另行提交未混入旧包。所有科学数值2203/Windows轻量，新下载/患者/原CNN/TRF/stash/服务器Git/自动PR合并边界保持。以下历史入口。
 
 # 历史入口：D47完整终验通过，执行D48固定共享系统两支持迁移
 
