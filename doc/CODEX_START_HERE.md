@@ -1,4 +1,12 @@
-# 当前入口：D43 已完成并独立核验，群体微调未提升
+# 当前入口：D43封存，执行D44长窗口联合声学候选
+
+2026-12-03。D43三群体fit按原pat5完成、selected均为原initial，未提升；独立数值核验、四图全文和完整中文归档已实际通过有限制，原结果封存。选回原权重不需要重开旧test/外部。goal ACTIVE，仍未达SOTA。
+
+唯一[D44执行决定](../reports/pub_01/s03/incremental_continuity/population_finetuning/run01/COORDINATOR_NEXT_DECISION.md)已依据原音频/坐标事实及独立整数几何形成：既有64Hz预处理EEG，30秒长窗直接训练，包络单目标/包络+十Mel两角色×三seed、固定60轮/1,110,960更新。原426TRAIN/49VAL/752块不变；仅46个合法既有音频派生固定Mel，无新数据。公开SHINE结构启发的自写适配，不冒称作者复现或我方创新。
+
+现已授权固定提取/统计、完整实现、必要合成及最多4个TRAIN丢弃工程更新；实际源/特征回执/预算一次核对后直接正式六fit，不停在准备或重复问人。当前尚无D44正式性能结果。独立核验范围在结果前冻结；旧test/外部、患者、原CNN/TRF/stash、服务器Git与自动PR合并继续关闭。所有数值只2203，Windows代码与轻量证据。D43的[SPEC](../reports/pub_01/s03/incremental_continuity/population_finetuning/run01/COORDINATOR_LONG_WINDOW_SPEC.md)为结构原稿，最新执行决定补全并优先于其历史阶段限制。以下是旧入口快照。
+
+# 历史入口：D43 已完成并独立核验，群体微调未提升
 
 2026-12-03。原三项完整训练各 5 轮、2,508,400 更新后按 pat5 自然结束，所有 selected_epoch=−1，选中权重逐字节等于原 shared initial。r 均值仍 0.162819585，末轮降至 0.152364509；末轮 MSE 均值略降但有一 seed 变差。预冻结独立 51,338 项检查、保存结果全 4,512 块 / 294 人行及限定 6 个 EEG 前向点检均真实 EXIT 0。[实际数值审阅与证据边界](../reports/pub_01/s03/incremental_continuity/population_finetuning/run01/COORDINATOR_NUMERIC_REVIEW.md)。这是本轮性能阴性，非训练未执行；goal ACTIVE，未达 SOTA。
 
