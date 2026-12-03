@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "protocol_sha256": "4075d62120bfc1bf244da81c9af1187709006dcd1102d46a40c631f280205e2f",
+  "identity": {
+    "PID": 3542086,
+    "UID": 1012,
+    "startticks": 152757275
+  },
+  "counts": {
+    "T_full_attempts": 2,
+    "T_full_completed": 2,
+    "W_full_attempts": 2,
+    "W_full_completed": 2,
+    "T_small_projection_calls": 1,
+    "W_small_scalar_calls": 1,
+    "EEG_record_reads": 1,
+    "target_reads": 0,
+    "optimizer_updates": 0
+  },
+  "T_input_shape": [
+    64,
+    192,
+    64
+  ],
+  "T_preprojection_shape": [
+    64,
+    192,
+    64
+  ],
+  "T_retained_windows": 64,
+  "T_first_last_starts": [
+    0,
+    6048
+  ],
+  "T_global_group_base": 0,
+  "W_input_shape": [
+    1,
+    64,
+    4344
+  ],
+  "W_preprojection_shape": [
+    1,
+    32,
+    4344
+  ],
+  "W_original_input_slice": [
+    3972,
+    8316
+  ],
+  "plain_hook_bitwise_equal": {
+    "T": true,
+    "W": true
+  },
+  "original_small_layers_bitwise_equal": {
+    "T64_to8": true,
+    "W32_to1": true
+  },
+  "state_and_RNG_unchanged": true,
+  "hooks_removed": true,
+  "state_sha256": {
+    "T": "008327f66faceaee1e1d46581e63c1dff10b419a3d7e54fef86696e85273b5b9",
+    "W": "1d2d6f38181b5cb662d745cfa6969b53ec2b255ab8113a77fb64a5c89a66d03a"
+  },
+  "synthetic": {
+    "passed": true,
+    "Hann_reference_max_abs": 0.0,
+    "role_moment_max_abs": 8.881784197001252e-16,
+    "real_EEG_reads": 0,
+    "expert_NN": 0,
+    "optimizer_updates": 0
+  },
+  "wall_seconds": 1.0643822359852493,
+  "CPU_seconds": 1.1864802909999999,
+  "RSS_peak": 1388331008,
+  "CUDA_peak_reserved": 236978176,
+  "new_parameters_or_training_origin_saved": false,
+  "target_reads": 0,
+  "performance_evaluations": 0,
+  "optimizer_updates": 0,
+  "formal_expert_calls": 0
+}
