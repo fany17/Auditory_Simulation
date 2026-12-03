@@ -164,7 +164,7 @@ E 的 raw selected MSE 三 seed 均值为2.256425944151，标定后0.24714589507
 
 ## Technical validation
 
-六fresh fit各60轮/185160更新，总1110960，真实自身身份与Popen.EXIT0一致；root及finalize真退出齐。426TRAIN/49VAL/752块/2887631支持不变，475record allowlist；3seed公共backbone初始化SHA配对。全部18个selected/final三头指标+六selected标定和两固定ensemble，44宏/33088块/2156人行/220story行，Mel180band/8820人带/135360块带、360轮、147人配对/49均人、20组配对完整。元数据与统计文件按明确白名单镜像，PT/NPY/NPZ/norm/a,b全部serveronly。
+六fresh fit各60轮/185160更新，总1110960，真实自身身份与Popen.EXIT0一致；root及finalize真退出齐。426TRAIN/49VAL/752块/2887631支持不变，475record allowlist；3seed公共backbone初始化SHA配对。全部6fit×2状态×3头=36个selected/final分支指标，再加六selected标定和两固定ensemble，共44宏/33088块/2156人行/220story行，Mel180band/8820人带/135360块带、360轮、147人配对/49均人、20组配对完整。元数据与统计文件按明确白名单镜像，PT/NPY/NPZ/norm/a,b全部serveronly。
 
 协调预冻独立审计已真实PASS/EXIT0：140255检查，评分max1.77636e−15，有限12 B8 NN max1.42109e−14，累计moment绝对1.49e−7按原abs+rel门通过；不是全EEG或全部中间权重重放。规范全TRAIN、六已存TRAIN预测OLS及全选点/调度/保存状态均实际覆盖，0VAL系数拟合。首次FROZEN镜像字节差异中止和server_mirror原件保留，不冒称科研失败/复算。
 
