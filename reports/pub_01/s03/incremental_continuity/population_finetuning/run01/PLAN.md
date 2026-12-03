@@ -18,8 +18,12 @@ CURRENT网络/Adam/scheduler/RNG/epoch和step/完整history/best/stale/访问集
 
 协调已审定的两项纯运行保护在input_v04/PROTOCOL_V02实现：progress及STARTED必须匹配当前active的PID/UID/ticks，第三fit准入要求本attempt新完成至少100更新；恢复跳过COMPLETED必须有与其process一致的true_Popen_wait EXIT0。8个纯metadata正/反例实际通过，0数组/NN/optimizer。原input_v03/46c40fba协议保留；train与synthetic数学字节完全不变，复用SYNTHETIC_V02真EXIT0，不重跑整套pure或旧工程。当前正式冻结协议为7e82aff665e70ab5c83f7ee450652235e76079fea5b08f9fc1290132acbe0ccb，唯一正式入口input_v04。
 
-## 当前实际运行：D43 ACTIVE
+## 历史启动事实：D43 ACTIVE（当前已完成，见末段）
 
 2026-12-03 10:54（Asia/Shanghai）已按input_v04唯一launch进入正式三fit；监督3571817/UID1012/ticks153863149。三worker分别3571822/3571823/3572028，实际自身身份/CPU/GPU与原登记一致，完整475record缓存均7,080,364,460B，原752块−1桥每seed r/MSE最大差均0。第三在前两项本attempt400/300新更新和资源满足后自动准入，未用成绩。一次真实快照3900/3800/2400更新；CUDA reserved各7,721,713,664B、RSS约1.64GB，CURRENT实物约7.244MB，root/fit无正式FAILURE。详见LAUNCH_OBSERVATION_V01.json及ADMISSION_THREE_000.json。
 
 训练未完成、无最终科学结论，goal仍ACTIVE。保持冻结协议/源/预算，按异常、阶段或完整结果报告，不因中途VAL改动、不重复启动或额外pilot。完成后独立保存/缓存核验由协调按结果前冻结范围执行；本地只回传白名单轻量材料。
+
+## 当前终态：三fit完整完成
+
+三个原attempt000均真实Popen.wait EXIT0，root COMPL/EXIT与supervisor终态0已核；每seed5完整轮/2,508,400更新，合计7,525,200更新/15轮，全部selected−1、SHA同initial。末轮均r .152364508955低于起点.162819584952，未产生新候选。无正式失败、恢复或额外pilot；原协议/源不改。预冻独立审计实际PASS（51,338检查/全部selected与末轮评分/限定六段NN，非全EEG重放），完整REPORT/REVIEW/四图及81项轻量结果已落，图文终验和归档继续，研究goal仍ACTIVE。
