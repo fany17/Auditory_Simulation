@@ -1,6 +1,6 @@
 # D43 Sea-Wave完整群体FT
 
-当前准备状态（2026-12-03）：唯一三fit科学矩阵已审定，实现/必要纯合成获授权；正式fit尚未启动。执行根 `server2203:/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203`，本地仅轻量源、路径/标量和报告。父任务PUB-01-S03_SS07、patient FORBIDDEN；不另建科研问题或新节点。
+历史准备状态（2026-12-03，后附实际运行态）：唯一三fit科学矩阵已审定，实现/必要纯合成获授权；正式fit尚未启动。执行根 `server2203:/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203`，本地仅轻量源、路径/标量和报告。父任务PUB-01-S03_SS07、patient FORBIDDEN；不另建科研问题或新节点。
 
 原纯合成执行源入口 `input_v03/pub_01_s03_ss07_population_finetuning{,_train,_synthetic}.py`。复用原D27 input_v04 data/model/train原语、作者源、原norm、426TRAIN70人和49VAL752块。三共享initial SELECTED固定1024/2026/31415、epoch76/76/103，正式前逐块r/MSE绝对1e−6起点桥；保留原D27 precision（matmulTF32 off/cudnnTF32 on），不额外共享VALpilot。
 
@@ -17,3 +17,9 @@ CURRENT网络/Adam/scheduler/RNG/epoch和step/完整history/best/stale/访问集
 ## 最后driver恢复保护订正（正式未启动）
 
 协调已审定的两项纯运行保护在input_v04/PROTOCOL_V02实现：progress及STARTED必须匹配当前active的PID/UID/ticks，第三fit准入要求本attempt新完成至少100更新；恢复跳过COMPLETED必须有与其process一致的true_Popen_wait EXIT0。8个纯metadata正/反例实际通过，0数组/NN/optimizer。原input_v03/46c40fba协议保留；train与synthetic数学字节完全不变，复用SYNTHETIC_V02真EXIT0，不重跑整套pure或旧工程。当前正式冻结协议为7e82aff665e70ab5c83f7ee450652235e76079fea5b08f9fc1290132acbe0ccb，唯一正式入口input_v04。
+
+## 当前实际运行：D43 ACTIVE
+
+2026-12-03 10:54（Asia/Shanghai）已按input_v04唯一launch进入正式三fit；监督3571817/UID1012/ticks153863149。三worker分别3571822/3571823/3572028，实际自身身份/CPU/GPU与原登记一致，完整475record缓存均7,080,364,460B，原752块−1桥每seed r/MSE最大差均0。第三在前两项本attempt400/300新更新和资源满足后自动准入，未用成绩。一次真实快照3900/3800/2400更新；CUDA reserved各7,721,713,664B、RSS约1.64GB，CURRENT实物约7.244MB，root/fit无正式FAILURE。详见LAUNCH_OBSERVATION_V01.json及ADMISSION_THREE_000.json。
+
+训练未完成、无最终科学结论，goal仍ACTIVE。保持冻结协议/源/预算，按异常、阶段或完整结果报告，不因中途VAL改动、不重复启动或额外pilot。完成后独立保存/缓存核验由协调按结果前冻结范围执行；本地只回传白名单轻量材料。
