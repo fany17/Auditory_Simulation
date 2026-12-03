@@ -8,4 +8,10 @@
 
 原input_v01纯mock真实EXIT0：3684348/UID1012/t160205490，1.339906s；原D46数学复用、两个方向裁剪/FP32规范顺序、1920完整与B8/真尾坐标、尺度一次及七拒绝反例通过，0真实数组/NN/optimizer。首次prepare在旧CACHE_MANIFEST的input_stamps键误作完整路径而KeyError/EXIT1，尚未生成协议/打开数组/NN；原input_v01和失败回执保留。input_v02仅driver改为eeg_path字段和一致PROTOCOL_V02标签，run/synthetic数学字节不变，不重做pure/真实工程。
 
-V02实际prepare3685019/UID1012/t160215709真EXIT0，.840706s；312源/小资产、245资产SHA各一次（96旧容器/144selected/2norm/3affine）、48原EEG可信stamp精确核对，协议2b61c991…已生成。正式唯一launch待实际源/协议一次协调审阅及结果前独立审计冻结，不重复人类许可。结果尚未产生，不预先声称新性能或独立PASS；D46完整归档不再修改。
+历史准备状态：V02实际prepare3685019/UID1012/t160215709真EXIT0，.840706s；312源/小资产、245资产SHA各一次（96旧容器/144selected/2norm/3affine）、48原EEG可信stamp精确核对，协议2b61c991…已生成。当时正式唯一launch待实际源/协议一次协调审阅及结果前独立审计冻结，不重复人类许可；未产生结果、不提前声称独立PASS。D46完整归档不再修改。
+
+## 实际完成记录
+
+唯一正式parent3686081/UID1012/t160231197、worker3686082/t160231202，PREIMPORT/STARTED协议/四核/GPU一致；全1788旧桥先行，144E/561调用/3825窗/7344000点精确完成。科学12.307194秒、真实Popen.wait12.982748秒/EXIT0，SUPERVISOR_EXIT passed，二者已退出，无正式重试/恢复或新增fit/尺度。
+
+完整七系统/十四配对全表已保存。C6 .217269384528/.266400897174，ETW9 .224191628218/.270785689017，r较高而MSE更差；三个新公式整体MSE均未超过C6，保留全部个人/story负例，不据seen改尺度/权重。协调预冻161073检查全缓存/表、144来源和预算、限定sub002三个B8有限NN真实PASS/EXIT0；不是全EEG重放或独立架构复现。三canonical由执行者逐张实际查看，REPORT/REVIEW/NEXT已落盘，全文终验和归档按实际后续回执记账。下一目前仅共享E接口0数组metadata，旧heldout/外部数字载荷不开放，goal ACTIVE。
