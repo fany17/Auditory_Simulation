@@ -1,4 +1,10 @@
-# 当前入口：D41 外部共享 C6 已完成并独立核验
+# 当前入口：D42 同共享系统留出人员评价已真实启动
+
+2026-12-03。唯一V02协议1ce42d20已实际审阅，worker3564998（UID1012/startticks153593166）自身身份/4CPU/GPU一致；全部3516旧T桥已先通过，r/MSE最大差2.22e−16。原同共享W一次推理继续，无新fit/校准/权重搜索。[执行审阅与预冻独立核验](../reports/pub_01/s03/incremental_continuity/shared_c6_heldout/run01/COORDINATOR_EXECUTION_REVIEW.md)。V01分组字段错误在启动前修正并保留，未进行V01真实NN。
+
+完整75条/13人/9目标组、12固定规则全部保留；旧记录已暴露，未知人不等于未知故事，不称SOTA。最终独立全部评分和有限点检由协调执行，不重复整轮NN。下一[已核实的群体FT基线缺口](../reports/pub_01/s03/incremental_continuity/shared_c6_heldout/run01/COORDINATOR_BASELINE_GAP.md)只先做源码/成本核算，不在当前测试上搜参。goal ACTIVE。以下为历史入口。
+
+# 历史入口：D41 外部共享 C6 已完成并独立核验
 
 2026-12-03。固定共享六专家在既有 ds004408 19 人/380 记录上 r=0.197086999，W3=0.194691557；MSE 却为0.170116693，高于W3的0.169263063。相对W3仅9人r提高、10人下降。全12规则、2964旧T桥、预冻独立11856块/228人/8表核验及首记录有限点检均真实EXIT0。[数值审阅](../reports/pub_01/s03/incremental_continuity/shared_c6_external/run01/COORDINATOR_NUMERIC_REVIEW.md)。这只是旧外部暴露支持上的共享系统相关性均值增益，不是个人C6独立确认、双指标最优或SOTA；goal ACTIVE。
 
