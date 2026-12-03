@@ -1,6 +1,6 @@
 # D42：同一共享六专家的既有留出人员评价
 
-2026-12-03，PUB-01-S03_SS07，patient data FORBIDDEN。沿[D42具体协调决定](../../shared_c6_external/run01/COORDINATOR_NEXT_DECISION.md)，D41原图文/结果/归档封存，不据其外部成绩改变模型、权重、norm或lag。当前已完成具体源码、原metadata准入和必要纯合成；**正式T重建/新W推理尚未启动**。一次实际源审阅绑定后直接唯一launch，不新增真实pilot或人类批准门。
+2026-12-03，PUB-01-S03_SS07，patient data FORBIDDEN。沿[D42具体协调决定](../../shared_c6_external/run01/COORDINATOR_NEXT_DECISION.md)，D41原图文/结果/归档封存，不据其外部成绩改变模型、权重、norm或lag。当前已完成具体源码、原metadata准入和必要纯合成；**历史准备状态：以下为正式前冻结方案；当前完整结束，见末节和REPORT**。一次实际源审阅绑定后直接唯一launch，不新增真实pilot或人类批准门。
 
 服务器新根 `/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_shared_c6_heldout_20261203`，正式入口 `input_v02/pub_01_s03_ss07_shared_c6_heldout.py launch`。[PROTOCOL_V02](PROTOCOL_V02.json) SHA256 `1ce42d209ec375b54df652b4a8a3827a0d6d4ccdb646fd4fbde94f158971189f`，48源/依赖与84原输入stamp已绑定。
 
@@ -47,3 +47,7 @@ T为原三seed共享完整FT epoch4+正仿射/Ccap，D10与D41三checkpoint SHA�
 协调实际源码审阅发现V01块表写clip字段，而分组筛选读取group，若运行会在收尾KeyError。V01从未正式启动，原源/协议/已通过pure全部保留，不将静态发现写成实际训练失败。V02仅引入实际运行调用的group_summary按b[clip]筛选并统一两处/driver协议V02；六个数学函数AST与V01完全一致。GROUPS.csv继续保留旧clip列名表示目标条件组，不改变输入或分组。
 
 [订正回执](GROUP_SCHEMA_CORRECTION_V02.json)及[group-only模拟](SYNTHETIC_V02.json)/[真实EXIT](SYNTHETIC_EXIT_V02.json)记录补充测试实际通过，worker3563387/UID1012/ticks153567037；同人多record不等块数r=.3/MSE=.4，排除其他规则/目标，组人数2/1。旧schema/归一化/读出合成未重跑，0真实NN/optimizer。V02对旧六cache复用V01当前SHA及未变stamp，不再次hash。科学矩阵、3516桥的原1e-12门、预算和权重保持。正式仍待一次实际V02源审绑定后唯一launch。
+
+## 实际终态
+
+2026-12-03，原V02 supervisor3564995/worker3564998真实EXIT0，3516旧T桥maxr/MSE2.22e-16先过，W225model-record/3498calls全部完成；0新T NN/fit/校准。完整12规则/14064块/156人/108目标组/65配对齐，科学43.876753秒/父45.487488秒。C6 r.172902256463/MSE.280699008812，对五参考r均提高，但MSE略不胜T3；[REPORT](REPORT.md)完整保留所有人/组反例。167012项预冻独立核验及有限3W点检真实PASS/EXIT0，不称全EEG重放；原V1未run/静态schema订正保留，原V02源和协议不变。整体goal ACTIVE，后续只原TRAIN/VAL人口FT成本/接口准备。
