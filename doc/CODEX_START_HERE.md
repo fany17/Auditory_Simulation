@@ -1,4 +1,10 @@
-# 当前入口：D46完整终验通过，执行D47固定七系统跨记录评价
+# 当前入口：D47跨记录相关性提升，MSE变差，独立核验完成
+
+2026-12-04。固定七系统/14配对完成，预冻独立161073检查、全4172保存块/336人/35story及限定3次B8 E点检均真实PASS。[实际数值审阅](../reports/pub_01/s03/incremental_continuity/long_window_seen_complement/run01/COORDINATOR_NUMERIC_REVIEW.md)。原48人旧seen上ET6 r=.222680255、ETW9=.224191628，均高于C6 .217269385；三新公式MSE却全部更差，ETW9仍30/48人MSE升。普通固定组合与旧数据暴露不构成独立SOTA，goal ACTIVE。
+
+执行者收束全七规则/十四配对/人和story反例、图文与归档；协调实际全文图审。原模型/尺度/七公式封存，不按seen追比例/标定或增加训练。D46全文四图和完整归档已独立通过，不重做。后续科学必须唯一具体决定，当前新科研未启动。仅2203数值、Windows轻量，所有原数据/患者/下载/服务器Git/自动PR边界保持。以下历史入口。
+
+# 历史入口：D46完整终验通过，执行D47固定七系统跨记录评价
 
 2026-12-04。D46七规则/十四配对及256661独立检查、全文/四图/完整附表已实际通过，[终验](../reports/pub_01/s03/incremental_continuity/long_window_complement/run01/COORDINATOR_FINAL_REVIEW.md)。ET6 r=.243979601713，ETW9=.247049686683，整体双指标高于C6；旧开发支持、普通集成、个体/故事反例与不同成本保留，goal ACTIVE，未达SOTA。
 
