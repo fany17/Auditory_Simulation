@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "checks": 51322,
+  "max_abs": 2.220446049250313e-16,
+  "states": [
+    {
+      "seed": 1024,
+      "epochs": 5,
+      "updates": 2508400,
+      "selected_epoch": -1,
+      "stale": 5,
+      "attempts": 1
+    },
+    {
+      "seed": 2026,
+      "epochs": 5,
+      "updates": 2508400,
+      "selected_epoch": -1,
+      "stale": 5,
+      "attempts": 1
+    },
+    {
+      "seed": 31415,
+      "epochs": 5,
+      "updates": 2508400,
+      "selected_epoch": -1,
+      "stale": 5,
+      "attempts": 1
+    }
+  ],
+  "results": [
+    {
+      "seed": 1024,
+      "role": "SELECTED",
+      "selected_epoch": -1,
+      "r": 0.16375973858951365,
+      "MSE": 0.24497698598658094
+    },
+    {
+      "seed": 1024,
+      "role": "FINAL",
+      "selected_epoch": 4,
+      "r": 0.15086595349175297,
+      "MSE": 0.2421530793406513
+    },
+    {
+      "seed": 2026,
+      "role": "SELECTED",
+      "selected_epoch": -1,
+      "r": 0.1629631604028974,
+      "MSE": 0.24546322453060204
+    },
+    {
+      "seed": 2026,
+      "role": "FINAL",
+      "selected_epoch": 4,
+      "r": 0.15236109092562097,
+      "MSE": 0.24463327016767128
+    },
+    {
+      "seed": 31415,
+      "role": "SELECTED",
+      "selected_epoch": -1,
+      "r": 0.16173585586271366,
+      "MSE": 0.24641616420266663
+    },
+    {
+      "seed": 31415,
+      "role": "FINAL",
+      "selected_epoch": 4,
+      "r": 0.15386648244902923,
+      "MSE": 0.24702682287945818
+    }
+  ],
+  "blocks": 4512,
+  "people_rows": 294,
+  "minus1_saved_blocks": 2256
+}
