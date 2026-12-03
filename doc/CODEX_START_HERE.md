@@ -1,4 +1,10 @@
-# 当前入口：D46固定输出组合提升，独立完整核验已通过
+# 当前入口：D46完整终验通过，执行D47固定七系统跨记录评价
+
+2026-12-04。D46七规则/十四配对及256661独立检查、全文/四图/完整附表已实际通过，[终验](../reports/pub_01/s03/incremental_continuity/long_window_complement/run01/COORDINATOR_FINAL_REVIEW.md)。ET6 r=.243979601713，ETW9=.247049686683，整体双指标高于C6；旧开发支持、普通集成、个体/故事反例与不同成本保留，goal ACTIVE，未达SOTA。
+
+[唯一D47决定](../reports/pub_01/s03/incremental_continuity/long_window_complement/run01/COORDINATOR_NEXT_DECISION.md)：D46提交归档后直接用原D40的48人seen缓存与D45同人144个固定E selected，先1788旧控制块桥，再唯一561次B8 E推理，保持七公式/十四配对。0新T/W前向、fit、校准或比例搜索；旧seen已暴露，仅跨记录探索。必要薄接口pure/实际源码核对及结果前独立审计冻结通过即执行，不重复人类许可；本轮尚未启动。所有数值2203、Windows轻量，原数据/患者/下载/服务器Git/自动PR边界不变。以下为历史入口。
+
+# 历史入口：D46固定输出组合提升，独立完整核验已通过
 
 2026-12-04。原七规则/14配对完整计算和原真实EXIT0已齐，预冻独立256661检查覆盖全部5264块/343人/35story、752矩及3008旧桥通过，0NN/fit/标定。[独立数值审阅](../reports/pub_01/s03/incremental_continuity/long_window_complement/run01/COORDINATOR_NUMERIC_REVIEW.md)。同六专家ET6 r=0.243979601713、EW6=.241957107897，九专家ETW9=.247049686683，三者整体r/MSE均胜C6的.239610235008；仍有个人/故事MSE反例。普通均值、不同时间权限和旧VAL暴露，不称SOTA或创新，goal ACTIVE。
 
