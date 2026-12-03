@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "status": "PASS_WITH_LIMITATIONS",
+  "protocol_sha256": "2b61c991bf4048ef168354e8fa2429a96088a7510cb217f20c98b49e4cfd47be",
+  "actual_source_review": true,
+  "sources": {
+    "driver": "af536060fc1e7e810467be200f3fba5da909e951ccc7c79899b4566c12aeb4be",
+    "run": "5f10dd675d042bc8ed482fbb05fc0d7fe1fc7ed364411bdf5c2ee381c26a66a6",
+    "synthetic": "ca66f14f146c25f7d893a41edbe37d71862a4782baa0a28a3b59564284d1d996"
+  },
+  "audit_source_sha256": "7b5ccab9c5f0b648d8adf4e5bf7512e1a281857db840d4c5cffb53e472287f3e",
+  "audit_frozen_sha256": "e408e0aac74c330f9c45d141b7e7377917524cf92c017d59d77aead7da4e6a8e",
+  "observed_pure": {
+    "PID": 3684348,
+    "exit_code": 0,
+    "real_arrays": 0,
+    "real_NN": 0,
+    "optimizer": 0
+  },
+  "reviewed": [
+    "Full1788 original controls before E model loading/EEG/NN",
+    "Original48 only; original target read closed",
+    "Fixed D44/D45 model, crop/F32/norm, original genuine-tail deployment",
+    "Exactly144 E model records/561B8/3825windows/7344000points",
+    "Original positive TRAIN scales once, then mean3",
+    "Exact7 formulas/14 pairs and unchanged old support",
+    "144 selected/96 old cache actual SHA once + original48 EEG stamps",
+    "V01 metadata-key failure preserved; V02 driver identity-key/version/evidence only, run/synthetic unchanged",
+    "True Popen.wait failure/normal resource paths",
+    "Independent direct saved-score audit + at most3firstB8E pre-frozen"
+  ],
+  "permission": "Launch the unique original input_v02 run after exact code commit; no additional pilot, fit, scale, test support or user permission needed.",
+  "claim_boundary": "Old exposed test_seen, same people, unequal context/budget; not independent SOTA."
+}
