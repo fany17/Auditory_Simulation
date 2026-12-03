@@ -1,4 +1,12 @@
-# 当前入口：D45完整训练和独立核验已结束
+# 当前入口：D45完成终验，执行D46固定输出互补诊断
+
+2026-12-04。D45全部147个人fit及371037独立检查、完整634行正文与五图已实际终验；PERSONAL_E3 r=0.229735393058 / MSE=0.243752913406仍低于强C6，未达SOTA，goal ACTIVE。[实际全文终验](../reports/pub_01/s03/incremental_continuity/personal_long_window/run01/COORDINATOR_FINAL_REVIEW.md)。执行者精确提交/完整归档，原D45矩阵与报告冻结。
+
+[唯一D46决定](../reports/pub_01/s03/incremental_continuity/personal_long_window/run01/COORDINATOR_NEXT_DECISION.md)：只复用D30和D45同49人/752块缓存，固定ET6=(E3+T3)/2、EW6=(E3+W3)/2、ETW9=(E3+T3+W3)/3，四原控制/全七规则与14配对全部报告。0新NN/fit/尺度/权重搜索，不开TRAIN/CAL/旧test/外部。先全3008控制块桥，再一次新规则评分；具体薄适配/必要纯合成与结果前独立缓存审计一次核对后直接执行，不重复问用户。
+
+这只检验长窗输出互补，不把普通集成阳性称创新或独立SOTA；六/九专家及不同上下文/来源成本保留。所有数值仍2203、Windows轻量，原数据/患者/下载/服务器Git/自动合并边界不变。以下是历史入口。
+
+# 历史入口：D45完整训练和独立核验已结束
 
 2026-12-04。原147fit/1735epoch/80729更新及全部真实退出已齐；结果前冻结的独立审计371037检查、全27824保存块评分与限定6次B8前向点检真实PASS，未放宽门。[实际数值审阅](../reports/pub_01/s03/incremental_continuity/personal_long_window/run01/COORDINATOR_NUMERIC_REVIEW.md)。PERSONAL_E3 r=0.229735393058，高于共享E3的0.210276517145，但仍低强C6的0.239610235008；单模型seed均值亦低于原个人T/W。−1选择保障、旧VAL暴露、固定尺度MSE反例和不同预算必须保留，尚非SOTA，goal ACTIVE。
 
