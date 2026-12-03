@@ -1,6 +1,6 @@
 # D40：固定个人C6的旧test_seen同人跨记录复核
 
-2026-12-03。科学矩阵依据[D39后的实际协调决定](../../fixed_multiseed_waveform/run01/COORDINATOR_NEXT_DECISION.md)。本轮是PUB-01-S03_SS07内的追加run，patient data FORBIDDEN。**当前状态：源/纯合成/元数据协议已冻结，正式前向尚未启动；待一次实际执行审阅后直接运行。** 不重复索取用户许可，不新增真实数据pilot。
+2026-12-03。科学矩阵依据[D39后的实际协调决定](../../fixed_multiseed_waveform/run01/COORDINATOR_NEXT_DECISION.md)。本轮是PUB-01-S03_SS07内的追加run，patient data FORBIDDEN。**历史准备状态：下述为正式启动前的冻结方案；当前已完整完成，终态见末节与REPORT。** 不重复索取用户许可，不新增真实数据pilot。
 
 唯一运行根为2203 `/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_c6_seen_transfer_20261203`，入口 `input_v01/pub_01_s03_ss07_personal_c6_seen.py launch`。协议[PROTOCOL_V01.json](PROTOCOL_V01.json) SHA256 `38446980cf8bd25f53087671d1b2ddef4d0681050fe973cb79775c097b136a49`；源、原模型/读出统计和receipt共334项实际hash绑定，288个个人selected checkpoint已在prepare各核一次实际SHA，再用原stamp作运行准入。原EEG/目标只绑定已有路径与size/mtime，不新增大数据内容hash流程。
 
@@ -28,3 +28,7 @@
 [SYNTHETIC_V01](SYNTHETIC_V01.json)与[实际EXIT](SYNTHETIC_EXIT_V01.json)已完成：mock总83窗下64+19批、原槽位零填充、首/跨批/尾批与独立直接取窗逐位一致，C6平均恒等误差1.11e-16，mask先行、非等块人宏、常量/NaN处理均通过；0科研数组读取、0真实专家调用、0optimizer。它证明薄接口，不替代真实EEG→NN核验。父子PID/UID/startticks、数值import前CPU/GPU、实际调用计数和真实Popen.wait均保留；fresh-only，失败不自动重试。
 
 完整COMPLETED及真实EXIT0后才生成标量结果和图文/白名单镜像；独立审查由协调负责全缓存12规则及预定首记录有限原专家点检，不重复全量NN。阳性/阴性均全量报告，不能依据测试结果继续调参。整体科研目标仍ACTIVE，普通六专家平均不自动构成方法新意。
+
+## 实际终态
+
+2026-12-03，原唯一288模型-record/48人全部完成，12规则/7152块/576人/60story/240配对齐全。原worker3554024和supervisor3554021真实EXIT0，科学wall37.579458秒，0optimizer/新校准/其余21或外部读取。C6 r0.217269384528/MSE0.266400897174，对预定五参考整体r均提高/MSE均降低，个体及story反例在[REPORT](REPORT.md)完整保留。预冻独立全缓存/有限六专家首块核验真实PASS/EXIT0；不称完整288专家NN重放或独立新盲测。原协议与源保持不变，goal ACTIVE。
