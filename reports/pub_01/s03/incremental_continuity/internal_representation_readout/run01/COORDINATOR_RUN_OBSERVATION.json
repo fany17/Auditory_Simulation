@@ -1,0 +1,56 @@
+{
+  "observed_at_UTC": "2026-12-03T00:02:13.709629+00:00",
+  "actual_proc_identity_verified": {
+    "supervisor": {
+      "PID": 3544309,
+      "UID": 1012,
+      "startticks": 152836162,
+      "state": "S",
+      "command": "/opt/miniconda3/bin/python3 /sata5/fanyu/auditory_simulation_m6a/pub_01/s03_internal_representation_readout_20261203/input_v04/pub_01_s03_ss07_internal_readout.py supervise "
+    },
+    "worker": {
+      "PID": 3544311,
+      "UID": 1012,
+      "startticks": 152836172,
+      "state": "D",
+      "command": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_strong_baselines_20261013/env01/bin/python /sata5/fanyu/auditory_simulation_m6a/pub_01/s03_internal_representation_readout_20261203/input_v04/pub_01_s03_ss07_internal_readout.py run "
+    }
+  },
+  "PREIMPORT": {
+    "PID": 3544311,
+    "UID": 1012,
+    "startticks": 152836172,
+    "CPUs": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+    "protocol_sha256": "e509e73a108f2226e21d6530140ab19379aeb60951e6d7f5c538e033b5784aad"
+  },
+  "progress": {
+    "phase": "FEATURES",
+    "records": 27,
+    "counts": {
+      "HELD_cache_hash_bytes": 84827472,
+      "EEG_reads": 27,
+      "HELD_wave_reads": 27,
+      "HELD_mask_reads": 27,
+      "T_calls": 798,
+      "T_input_windows": 51072,
+      "T_retained_windows": 46389,
+      "T_model_records": 81,
+      "W_calls": 1131,
+      "W_input_sample_times": 4724640,
+      "W_model_records": 81,
+      "record_moment_segment_calls": 1131,
+      "record_moment_points": 4343040,
+      "Gram_lower_product_terms": 21068087040
+    }
+  },
+  "FAILURE_present": false,
+  "EXIT_present": false,
+  "performance_scores_read": false,
+  "NN_or_optimizer_by_observation": 0
+}

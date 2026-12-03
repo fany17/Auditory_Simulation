@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "reviewed_at_UTC": "2026-12-02T23:53:25.894976+00:00",
+  "engineering_protocol_sha256": "4075d62120bfc1bf244da81c9af1187709006dcd1102d46a40c631f280205e2f",
+  "actual_worker": {
+    "PID": 3542086,
+    "UID": 1012,
+    "startticks": 152757275
+  },
+  "true_Popen_wait_exit": 0,
+  "worker_absent_after_exit": true,
+  "full_expert_calls": {
+    "T": 2,
+    "W": 2
+  },
+  "small_layer_calls": {
+    "T_projection": 1,
+    "W_scalar": 1
+  },
+  "EEG_reads": 1,
+  "target_reads": 0,
+  "optimizer_updates": 0,
+  "performance_evaluations": 0,
+  "plain_hook_bitwise_equal": true,
+  "original_layers_bitwise_equal": true,
+  "unchanged_state_RNG_eval": true,
+  "all_hooks_removed": true,
+  "scientific_wall_seconds": 1.0643822359852493,
+  "CPU_seconds": 1.1864802909999999,
+  "supervisor_wall_seconds": 3.0775629840791225,
+  "peak_RSS_bytes": 1388331008,
+  "peak_CUDA_reserved": 236978176,
+  "synthetic_Hann_max_abs": 0.0,
+  "synthetic_role_moment_max_abs": 8.881784197001252e-16,
+  "actual_source_hashes_checked": 43,
+  "actual_asset_stamps_checked": 94,
+  "unique_model_bindings_checked": 294,
+  "model_identity_scope": "Reviewed actual V02 prepare SHA computation and bound receipts; V03 inherited exact verified stamps and receipts; coordinator did not rehash all 6.3GB CURRENT states",
+  "preserved_failures": [
+    "V01 protocol-only not launched",
+    "V02 engineering EXIT1 in synthetic FP32-reference multiplication before EEG/models; corrected reference cast only; original 2e-12 gate unchanged"
+  ],
+  "formal_training_launched": false,
+  "scientific_performance_conclusion": null
+}
