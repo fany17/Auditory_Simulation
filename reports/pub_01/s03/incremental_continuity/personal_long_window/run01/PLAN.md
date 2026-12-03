@@ -11,3 +11,7 @@
 代码范围为personal_long_window driver/core/train/synthetic四入口，明确引用冻结D44 joint/model/data。首prepare对3初始/3selected cache/3a,b/2norm实际SHA一次，之后未变stamp复用；原EEG/目标仅已有stamp，不重hash大信号。纯合成只用人工坐标/标量/临时I/O，无真实NN/optimizer或原信号；实际源/协议及真pure回执一次协调核对后立即唯一launch。
 
 当前实现准备，尚无D45正式训练/新性能。−1保护带来选点保障不等于独立泛化；需全seed对原个人T/W、单系统PERSONAL_E3对强C6，保留人员/story与raw/固定尺度反例，普通个人FT不称创新/SOTA。goal ACTIVE。
+
+## 当前原队列实际运行
+
+2026-12-04 03:15:56（北京时间）一次自身核验：原监督3672841/UID1012/ticks159759410真实S，target8已按2→4→8原资源规则自然准入，快照1项完成/8active/138pending。8自身PREIMPORT/STARTED及实际/proc身份/四核/GPU相符，每人完整own-cache，实际更新20–670，各原始与固定尺度三头−1块桥差均0，无FAILURE/EXIT；未读取中途成绩。PROCESS、ADMISSION_4/8与LAUNCH_OBSERVATION_V01为实际单次启动证据。原147矩阵继续，不重启或扩模型，完成全矩阵及真退出后再做既定标量图文/协调预冻审计。
