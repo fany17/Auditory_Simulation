@@ -2,7 +2,7 @@
 
 2026-12-03，PUB-01-S03_SS07，patient data FORBIDDEN。沿[D42具体协调决定](../../shared_c6_external/run01/COORDINATOR_NEXT_DECISION.md)，D41原图文/结果/归档封存，不据其外部成绩改变模型、权重、norm或lag。当前已完成具体源码、原metadata准入和必要纯合成；**正式T重建/新W推理尚未启动**。一次实际源审阅绑定后直接唯一launch，不新增真实pilot或人类批准门。
 
-服务器新根 `/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_shared_c6_heldout_20261203`，正式入口 `input_v01/pub_01_s03_ss07_shared_c6_heldout.py launch`。[PROTOCOL_V01](PROTOCOL_V01.json) SHA256 `37a31b20eb878f252b466f25fb72e27625fe910dfefbdcd72f05de53b3b66699`，43源/依赖与84原输入stamp已绑定。
+服务器新根 `/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_shared_c6_heldout_20261203`，正式入口 `input_v02/pub_01_s03_ss07_shared_c6_heldout.py launch`。[PROTOCOL_V02](PROTOCOL_V02.json) SHA256 `1ce42d209ec375b54df652b4a8a3827a0d6d4ccdb646fd4fbde94f158971189f`，48源/依赖与84原输入stamp已绑定。
 
 ## 固定对象与历史暴露
 
@@ -41,3 +41,9 @@ T为原三seed共享完整FT epoch4+正仿射/Ccap，D10与D41三checkpoint SHA�
 保留父子自身PID/UID/startticks、numeric import前四核/命名GPU、实际逐阶段计数和真实Popen.wait，无resume/自动重试。全部COMPLETED+真EXIT0后再标量白名单镜像/完整中文报告和图文终验；权重、cache、target、统计/affine参数只留2203，不传Windows或Git。共享T训练/读出与W initial、旧T编码等继承成本非零，当前0T NN不代表未来新record无需T推理，1/2/3/6专家成本区分。
 
 协调预冻全部缓存/原9目标/原T桥及全12规则复算，另首记录T缓存独立代数和三W有限点检，不重做全EEG或加训练。无论正负均完整报告、封存，不以测试分数追加搜索。D42完成不等于整体科研目标完成。
+
+## 启动前V02分组schema订正
+
+协调实际源码审阅发现V01块表写clip字段，而分组筛选读取group，若运行会在收尾KeyError。V01从未正式启动，原源/协议/已通过pure全部保留，不将静态发现写成实际训练失败。V02仅引入实际运行调用的group_summary按b[clip]筛选并统一两处/driver协议V02；六个数学函数AST与V01完全一致。GROUPS.csv继续保留旧clip列名表示目标条件组，不改变输入或分组。
+
+[订正回执](GROUP_SCHEMA_CORRECTION_V02.json)及[group-only模拟](SYNTHETIC_V02.json)/[真实EXIT](SYNTHETIC_EXIT_V02.json)记录补充测试实际通过，worker3563387/UID1012/ticks153567037；同人多record不等块数r=.3/MSE=.4，排除其他规则/目标，组人数2/1。旧schema/归一化/读出合成未重跑，0真实NN/optimizer。V02对旧六cache复用V01当前SHA及未变stamp，不再次hash。科学矩阵、3516桥的原1e-12门、预算和权重保持。正式仍待一次实际V02源审绑定后唯一launch。

@@ -58,10 +58,11 @@ def guard(p):
     need(tree_bytes()<=p['root_cap'] and shutil.disk_usage(ROOT).free>=p['SATA_reserve'],'D42 disk bounds')
 
 def prepare():
-    need(not (ROOT/'PROTOCOL_V01.json').exists(),'Preserve original protocol')
+    need(not (ROOT/'PROTOCOL_V02.json').exists(),'Preserve original protocol')
     need(sha(D10/'PROTOCOL.json')=='14b2cedd0df026637624afbc63004c3803644d420e7966bad234cab33babb78e','Original D10 provenance')
     need(sha(MASK)=='ffc8b151201e06c1b842e3ca896978cab6d5b7555fa7f61848f242d9928492c7' and sha(PREPARED)=='4c0c2bcc6841437752fbc2c302e5df0693b9db120c19e68d7360d5125bd0c5e0','Original membership and target-independent mask')
     old=read(D10/'PROTOCOL.json');mask=read(MASK);previous=read(D41/'PROTOCOL_V02.json');original=read(PREPARED)['records']
+    prior=read(ROOT/'PROTOCOL_V01.json');need(sha(ROOT/'PROTOCOL_V01.json')==read(ROOT/'FROZEN_V01.json')['protocol_sha256'],'Preserved original V01 current cache SHA')
     selected=[r for r in old['records'] if r['phase']=='test_heldout'];by_mask={r['record']:r for r in mask['record_masks']}
     need(len(selected)==75 and len({r['subject'] for r in selected})==13,'Original75/13 cohort')
     need([r['record'] for r in selected]==[r['record'] for r in original if r['phase']=='test_heldout'],'Exact original heldout phase order')
@@ -86,7 +87,7 @@ def prepare():
         need(completion['seed']==seed and completion['new_fits']==0,'Original complete D10 FT provenance')
         for name,width in [('Z',1536),('P',192)]:
             path=oldcache[name];need(Path(path).is_relative_to(folder) and Path(path).stat().st_size==48119*width*4+128,'Correct phase FT cache bytes, not pre-FT or external cache')
-            before=stamp(path);digest=sha(path);need(stamp(path)==before,'Cache unchanged during current hash')
+            before=stamp(path);checked=prior['caches'][str(seed)][name];digest=checked['sha256'];need(checked['path']==path and before==checked['stamp'],'V01 current cache SHA reused by unchanged stamp, no second hash')
             cache[name]=dict(path=path,sha256=digest,stamp=before,shape=[48119,8,192] if name=='Z' else [48119,192],historical_gold_SHA_available=False,current_SHA_only=True)
         caches[str(seed)]=cache
         t=next(t for t in previous['T'] if t['seed']==seed)
@@ -107,7 +108,7 @@ def prepare():
     for path in paths[3:]:need(sha(path)==previous['sources'][str(path)],'Same fixed readout functions, no external EEG access')
     paths += [WROOT/'input_v04/pub_01_s03_ss07_seawave_seen_model.py',WROOT/'input_v04/pub_01_s03_ss07_seawave_seen_data.py']
     paths += [WROOT/'author'/name for name in ['EEGWaveRegressor.py','cyclic_scheduler.py','util.py','LICENSE']]
-    paths += [D10/'PROTOCOL.json',D10/'COORDINATOR_NUMERICAL_AUDIT.json',D41/'PROTOCOL_V02.json',MASK,PREPARED,NORM,ROOT/'COORDINATOR_DECISION.md',ROOT/'SYNTHETIC_V01.json']
+    paths += [D10/'PROTOCOL.json',D10/'COORDINATOR_NUMERICAL_AUDIT.json',D41/'PROTOCOL_V02.json',MASK,PREPARED,NORM,ROOT/'COORDINATOR_DECISION.md',ROOT/'SYNTHETIC_V02.json',ROOT/'PROTOCOL_V01.json',ROOT/'FROZEN_V01.json',ROOT/'SYNTHETIC_V01.json',ROOT/'SYNTHETIC_EXIT_V01.json',ROOT/'GROUP_SCHEMA_CORRECTION_V02.json']
     for path in paths:sources[str(path)]=sha(path)
     samples=sum(r['length'] for r in rows);cache_bytes=samples*57+75*256;need(samples==4630357 and cache_bytes==263949549,'Exact output NPY bytes')
     p=dict(run='D42',task='PUB-01-S03_SS07',patient_data='FORBIDDEN',status='POST-HOC INTERNAL EXPLORATORY HELDOUT PEOPLE',phase='test_heldout',rows=rows,T=T,W=W,weights=weights,caches=caches,sources=sources,inputs=inputs,input_headers=headers,seeds=SEEDS,columns=COLS,
@@ -116,12 +117,12 @@ def prepare():
         cache=dict(columns=COLS,waves_dtype='float64',valid_dtype='bool',total_samples=samples,npy_bytes=cache_bytes,server_only=True),T_score_bridge_abs=1e-12,T_bridge_must_finish_before_any_W_forward=True,
         CPUs=[0,1,2,3],GPU=GPU,RSS_cap=8*GIB,CUDA_cap=4*GIB,root_cap=512*1024**2,SATA_reserve=64*GIB,wall_cap=1200,precision=previous['precision'],zero_variance_prediction_r=0,nonfinite='fail without person/record deletion',
         new_training=0,new_calibration=0,weight_search=False,automatic_retry=False,personal_weights_allowed=False,new_T_NN_allowed=False,bootstrap=None,aggregation='original eligible blocks within person then fixed13 mean',
-        external_gain_or_channel_remapping_allowed=False,original_current_six_cache_bytes_hashed=997796352,historical_cache_gold_SHA_available=False,old_raw_input_stamp_reused=True,original_full_phase_native_windows=48119)
-    write(ROOT/'PROTOCOL_V01.json',p);write(ROOT/'FROZEN_V01.json',dict(protocol_sha256=sha(ROOT/'PROTOCOL_V01.json'),new_NN=0,new_fit=0,current_cache_SHA_checked_once=True,historical_cache_gold_SHA_available=False))
-    print(json.dumps(dict(protocol_sha256=sha(ROOT/'PROTOCOL_V01.json'),sources=len(sources),input_stamps=len(inputs),cache=p['cache'],expected=p['expected'])),flush=True)
+        external_gain_or_channel_remapping_allowed=False,original_current_six_cache_bytes_hashed=997796352,historical_cache_gold_SHA_available=False,cache_current_SHA_from_V01_by_unchanged_stamp=True,old_raw_input_stamp_reused=True,original_full_phase_native_windows=48119)
+    write(ROOT/'PROTOCOL_V02.json',p);write(ROOT/'FROZEN_V02.json',dict(protocol_sha256=sha(ROOT/'PROTOCOL_V02.json'),new_NN=0,new_fit=0,current_cache_SHA_checked_once=True,historical_cache_gold_SHA_available=False))
+    print(json.dumps(dict(protocol_sha256=sha(ROOT/'PROTOCOL_V02.json'),sources=len(sources),input_stamps=len(inputs),cache=p['cache'],expected=p['expected'])),flush=True)
 
 def frozen():
-    p=read(ROOT/'PROTOCOL_V01.json');need(sha(ROOT/'PROTOCOL_V01.json')==read(ROOT/'FROZEN_V01.json')['protocol_sha256'],'Frozen protocol')
+    p=read(ROOT/'PROTOCOL_V02.json');need(sha(ROOT/'PROTOCOL_V02.json')==read(ROOT/'FROZEN_V02.json')['protocol_sha256'],'Frozen protocol')
     for path,expected in p['sources'].items():need(sha(path)==expected,'Actual dependency '+path)
     for path,meta in p['weights'].items():need(stamp(path)==meta['stamp'],'Previously byte-verified selected weight stamp')
     for path,expected in p['inputs'].items():need(stamp(path)==expected,'Only original processed external payload identity')
@@ -131,12 +132,12 @@ def frozen():
 def synthetic():
     os.sched_setaffinity(0,[0,1,2,3]);os.environ['CUDA_VISIBLE_DEVICES']=''
     import pub_01_s03_ss07_shared_c6_heldout_synthetic as module
-    write(ROOT/'SYNTHETIC_V01.json',module.run())
+    write(ROOT/'SYNTHETIC_V02.json',module.run())
 def gpu_empty():
     result=subprocess.run(['nvidia-smi','--query-compute-apps=gpu_uuid,pid','--format=csv,noheader,nounits'],check=True,capture_output=True,text=True,timeout=10)
     need(all(line.split(',')[0].strip()!=GPU for line in result.stdout.splitlines() if line.strip()),'Selected GPU has no existing compute client')
 def launch():
-    p=frozen();review=read(ROOT/'EXECUTION_REVIEW.json');need(review['passed'] and review['protocol_sha256']==sha(ROOT/'PROTOCOL_V01.json'),'Actual bound source review')
+    p=frozen();review=read(ROOT/'EXECUTION_REVIEW.json');need(review['passed'] and review['protocol_sha256']==sha(ROOT/'PROTOCOL_V02.json'),'Actual bound source review')
     need(not (ROOT/'PROCESS.json').exists(),'One fresh launch, no retry');gpu_empty()
     need(shutil.disk_usage(ROOT).free>=p['SATA_reserve']+p['root_cap'],'SATA reserve admission')
     env=dict(os.environ,CUDA_VISIBLE_DEVICES=p['GPU'],OMP_NUM_THREADS='4',MKL_NUM_THREADS='4',OPENBLAS_NUM_THREADS='4',NUMEXPR_NUM_THREADS='4',PYTHONDONTWRITEBYTECODE='1')
@@ -169,7 +170,7 @@ def run():
     while not (ROOT/'WORKER_PROCESS.json').exists():
         need(time.monotonic()<deadline,'Worker registration');time.sleep(.02)
     need(who==read(ROOT/'WORKER_PROCESS.json') and os.environ.get('CUDA_VISIBLE_DEVICES')==p['GPU'],'Actual worker identity/GPU')
-    write(ROOT/'PREIMPORT.json',dict(**who,CPUs=sorted(os.sched_getaffinity(0)),GPU=os.environ['CUDA_VISIBLE_DEVICES'],protocol_sha256=sha(ROOT/'PROTOCOL_V01.json')))
+    write(ROOT/'PREIMPORT.json',dict(**who,CPUs=sorted(os.sched_getaffinity(0)),GPU=os.environ['CUDA_VISIBLE_DEVICES'],protocol_sha256=sha(ROOT/'PROTOCOL_V02.json')))
     try:
         import pub_01_s03_ss07_shared_c6_heldout_run as module
         module.run(p)

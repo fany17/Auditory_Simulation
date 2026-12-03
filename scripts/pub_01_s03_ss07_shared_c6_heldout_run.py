@@ -67,11 +67,14 @@ def normalize_sparr(raw,n,mean,std):
     d.need(np.isfinite(x).all(),'Finite original common-duration normalized EEG')
     return x
 
+def group_summary(blocks,rule,target):
+    return aggregate([b for b in blocks if b['rule']==rule and b['clip']==target])
+
 def run(p):
     begin=time.monotonic();cpu=time.process_time();torch.set_num_threads(4)
     sys.path.insert(0,str(d.READOUT_SOURCE_ROOT))
     scoring=module('d42_original_external_scoring',d.READOUT_SOURCE_ROOT/'pub_01_s03_ss07_openneuro_scoring.py')
-    d.write(d.ROOT/'STARTED.json',dict(**d.identity(),CPUs=sorted(os.sched_getaffinity(0)),GPU=os.environ['CUDA_VISIBLE_DEVICES'],protocol_sha256=d.sha(d.ROOT/'PROTOCOL_V01.json'),new_T_NN=0,optimizer_updates=0))
+    d.write(d.ROOT/'STARTED.json',dict(**d.identity(),CPUs=sorted(os.sched_getaffinity(0)),GPU=os.environ['CUDA_VISIBLE_DEVICES'],protocol_sha256=d.sha(d.ROOT/'PROTOCOL_V02.json'),new_T_NN=0,optimizer_updates=0))
     count={k:0 for k in p['expected']};old={};cached={};readouts={};target_cache={};checks=[];costs=[]
     def guard():
         d.guard(p);d.need(time.monotonic()-begin<=p['wall_cap'],'D42 science wall')
@@ -162,7 +165,7 @@ def run(p):
         pr,macro=aggregate([b for b in blocks if b['rule']==rule]);d.need(len(pr)==13,'Fixed13 macro')
         people.extend(dict(rule=rule,**r) for r in pr);rules.append(dict(rule=rule,**macro));index[rule]={r['subject']:r for r in pr}
         for clip in sorted({r['run'] for r in p['rows']}):
-            _,cm=aggregate([b for b in blocks if b['rule']==rule and b['group']==clip]);clips.append(dict(rule=rule,clip=clip,**cm))
+            _,cm=group_summary(blocks,rule,clip);clips.append(dict(rule=rule,clip=clip,**cm))
     paired=[];pair_people=[]
     for left,right in PAIRS:
         drs=[];dms=[]
@@ -177,6 +180,6 @@ def run(p):
     cachebytes=sum(Path(m[k+'_path']).stat().st_size for m in manifests for k in ['waves','valid']);d.need(cachebytes==p['cache']['npy_bytes'],'Exact seven-column NPY bytes')
     d.write(d.ROOT/'CACHE_MANIFEST.json',dict(columns=d.COLS,records=manifests,npy_bytes=cachebytes,server_only=True));d.write(d.ROOT/'INFERENCE_COSTS.json',costs);d.write(d.ROOT/'ACTUAL_INPUT_READS.json',accesses)
     d.frozen();guard()
-    d.write(d.ROOT/'COMPLETED.json',dict(passed=True,protocol_sha256=d.sha(d.ROOT/'PROTOCOL_V01.json'),process=d.identity(),status=p['status'],rules=rules,pairs=paired,counters=count,table_rows={k:len(v) for k,v in tables.items()},cache_bytes=cachebytes,
+    d.write(d.ROOT/'COMPLETED.json',dict(passed=True,protocol_sha256=d.sha(d.ROOT/'PROTOCOL_V02.json'),process=d.identity(),status=p['status'],rules=rules,pairs=paired,counters=count,table_rows={k:len(v) for k,v in tables.items()},cache_bytes=cachebytes,
         wall_seconds=time.monotonic()-begin,CPU_seconds=time.process_time()-cpu,RSS_peak=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss*1024,CUDA_peak_reserved=torch.cuda.max_memory_reserved(),CUDA_peak_allocated=torch.cuda.max_memory_allocated(),root_bytes_before_receipt=d.tree_bytes(),
         new_T_NN=0,optimizer_updates=0,new_calibration=0,personal_weights_read=0,shared_system_not_personal_C6=True,independent_C6_seed_repeats=0,EEG_unique_files=75,target_unique_files=9,T_bridge_max_r_difference=maxr,T_bridge_max_MSE_difference=maxm))
