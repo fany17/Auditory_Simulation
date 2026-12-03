@@ -1,4 +1,10 @@
-# 当前入口：D47完整终验通过，执行D48固定共享系统两支持迁移
+# 当前入口：D48固定共享组合两支持提升，独立核验通过
+
+2026-12-04。原两支持完整推理/真EXIT及预冻601306独立检查、全部保存评分与限定6调用39窗均实际PASS，[数值审阅](../reports/pub_01/s03/incremental_continuity/shared_long_window_complement/run01/COORDINATOR_NUMERIC_REVIEW.md)。固定九专家ETW9在原ds00440819人 r=.212736656（C6 .197086999），原Sparr13人 r=.184388628（C6 .172902256），整体MSE也均低于C6；个人反例、共享系统/旧暴露和不同成本保持，尚非独立SOTA，goal ACTIVE。
+
+执行者收束全部两支持7/14矩阵、图文与归档，协调实际全文图审。原E/T/W、规范、尺度、七公式冻结；不按两支持成绩选权、调幅或新拟合，下一科研需唯一具体决定，当前未启动。D47及其三图全文/完整中文归档已独立核验封存，不重做。全部数值2203/Windows轻量，新下载/患者/原CNN/TRF/stash/服务器Git/自动PR边界不变。以下历史入口。
+
+# 历史入口：D47完整终验通过，执行D48固定共享系统两支持迁移
 
 2026-12-04。D47预冻161073检查、完整正文/三图和249行附表均实际通过，[最终审阅](../reports/pub_01/s03/incremental_continuity/long_window_seen_complement/run01/COORDINATOR_FINAL_REVIEW.md)。ETW9旧48人seen r=.224191628高于C6 .217269385，但三个新公式MSE都变差；不称SOTA，goal ACTIVE。执行者精确提交/归档D47，协调独立校验归档，原公式/尺度冻结。
 
