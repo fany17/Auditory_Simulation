@@ -1,10 +1,10 @@
-# 当前入口：D48完整结果与归档封存，推进单模型知识转移接口
+# 当前入口：D49 固定九专家知识转移六fit矩阵已审定
 
-2026-12-04。D48 两支持完整真实退出，601306 独立数值检查、限定6调用39窗、747行全文主附表/四图及完整归档均实际通过。[最终审阅](../reports/pub_01/s03/incremental_continuity/shared_long_window_complement/run01/COORDINATOR_FINAL_REVIEW.md)、[归档独立回执](../reports/pub_01/s03/incremental_continuity/shared_long_window_complement/run01/COORDINATOR_ARCHIVE_CHECK.json)。固定 ETW9 在原 ds00440819人 r=.212736656（C6 .197086999）、原 Sparr13人 r=.184388628（C6 .172902256），总体 MSE 也均低于 C6；各人/组及更强参考的反例完整保留。旧数据暴露与普通多专家组合不构成独立 SOTA，goal ACTIVE。
+2026-12-04。D48完整数值/全文/四图/归档已独立核验封存，ETW9相对原C6在两组旧暴露支持整体r/MSE改善；仍不是SOTA，goal ACTIVE。原报告7697fb0f及8f4ccfa8归档不重建。
 
-[下一唯一范围](../reports/pub_01/s03/incremental_continuity/shared_long_window_complement/run01/COORDINATOR_NEXT_SCOPE.md)：仅既有 JSON/源/stat 核固定 ETW9 的 TRAIN teacher 与单个 L_E 学生接口、共同合法支持和完整成本。核真目标MSE控制与固定teacher混合候选六fit预算；原E/T/W权重/统计和旧D48公式不再改变。当前0新数组/NN/fit，旧测试与外部关闭；接口核清后一次冻结正式D49范围，不重复用户许可。
+[唯一D49执行决定](../reports/pub_01/s03/incremental_continuity/shared_long_window_complement/run01/COORDINATOR_NEXT_DECISION.md)已批准G/D×三seed、原L_E随机初始化/60轮共1110960更新。G为原PCC+.1真y MSE；D为原PCC+.1等权真y/固定ETW9 teacher MSE，共同合法mask。T/E TRAIN缓存可复用，W需一次1278 model-record/18528core推理；旧49VAL缓存只作参考，原PCC-only E可复用。已核[实际接口](../reports/pub_01/s03/incremental_continuity/shared_long_window_complement/run01/KNOWLEDGE_TRANSFER_FEASIBILITY_V01.json)与[独立几何](../reports/pub_01/s03/incremental_continuity/shared_long_window_complement/run01/COORDINATOR_D49_GEOMETRY.json)。
 
-D48报告/四图/8f4ccfa8归档快照不重建，后续scope另行提交未混入旧包。所有科学数值2203/Windows轻量，新下载/患者/原CNN/TRF/stash/服务器Git/自动PR合并边界保持。以下历史入口。
+PUB实现/必要pure/完整身份预算一次源码核对与预冻独立审计后直接执行，无新增真实工程或重复用户许可。当前正式teacher/六fit尚未启动。按record join原T offset，teacher crop外上下文、in-sample和额外成本均披露；原外部/旧test关闭，不调整比例/teacher或读个人权重。SATA只有forecast之外约312MB余量，按64GiB保留+真实forecast准入并持续守writer上限，不能把4GiB cap说成已全部预留。科学数值仅2203/Windows轻量，原下载/患者/服务器Git/原CNN/TRF/stash/自动PR边界不变。以下历史入口。
 
 # 历史入口：D47完整终验通过，执行D48固定共享系统两支持迁移
 
