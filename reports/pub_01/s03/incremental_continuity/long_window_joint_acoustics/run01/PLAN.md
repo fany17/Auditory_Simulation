@@ -1,6 +1,6 @@
 # D44 完整六fit长窗口联合声学监督
 
-2026-12-03。依据D43后实际COORDINATOR_NEXT_DECISION授权，正在实现/固定提取与≤4真实丢弃工程；正式尚未启动。PUB-01-S03_SS07内同一研究主线，patient FORBIDDEN；2203唯一科学计算，原426TRAIN/49VAL/64Hz预处理EEG/envelope/752块不变，旧test/外部关闭，D43封存不重建。
+2026-12-03。依据D43后实际COORDINATOR_NEXT_DECISION授权，历史准备状态为实现/固定提取与≤4真实丢弃工程；当前已正式运行，见末节。PUB-01-S03_SS07内同一研究主线，patient FORBIDDEN；2203唯一科学计算，原426TRAIN/49VAL/64Hz预处理EEG/envelope/752块不变，旧test/外部关闭，D43封存不重建。
 
 两角色L_E与L_EM各三seed1024/2026/31415，公开SHINE启发自写适配，无官方源码/创新或论文参数等价宣称。公共627744参数/三env头初始化完全配对，活跃L_E628131/L_EM632001，相差3870/与论文64ch差576。depthwise乘数2按同输入channel reshape[B96,2,T]成value/gate；所有初始化用CPU default_generator+fork，额外Mel流seed+440000不消耗公共CPU/CUDA状态。
 
@@ -21,3 +21,9 @@
 ENGINEERING worker3646747真EXIT0（24.478秒），仅L_E/L_EM各B8和B6两更新，总4，VALreads0，状态明确丢弃不作正式起点；实际参数628131/632001、共同初始化SHA一致，最大CUDAreserved8692695040B/RSS1913106432B。必要pure含独立PCC梯度max5.68e−14、随机流不消耗、同channel gate sentinel、真尾拼接与sampler全部通过。代码和原数值门不改，不再增加真实工程。
 
 FORMAL_BINDING已写，完整bank/六TRAIN fused/规范/原子临时预测上界4029284592B<8GiB；首B8冷耗时0.43955s×185160仅粗上限投影81387秒，非ETA，其他三步0.020–0.038s，24h/96h保护保留。当前正式尚未启动，待实际一次bound review后直接launch；所有载荷/权重/参数仅2203。
+
+## 当前实际运行：D44 ACTIVE
+
+已按唯一input_v01正式launch，父3648589/UID1012/ticks158422109。两初始worker为L_E1024=3648596/t158422123（CPU0–3/GPUbe77）及L_EM1024=3648597/t158422131（CPU4–7/GPUcd05），自身PREIMPORT/STARTED与实际/proc一致。各完整475record cache，载荷E7,080,364,460B/EM8,169,651,300B，共同初始SHAcd80e7fb同原工程且重新构造、没有丢弃state热启动。2026-12-03 23:35（Asia/Shanghai）的启动阶段观测记录E8000/EM7500真实更新、epoch2进行中，maxGPUreserved8.623/9.590GB、RSS低2GB，root无FAILURE；未读中途r作任何准入/预算修改。详见PROCESS.json及LAUNCH_OBSERVATION_V01.json，原protocol d28106a1/formal_binding60420e21未改。
+
+两卡各一fit按固定六fit/60完整轮自动队列继续，训练未完成、没有最终性能结论。独立审计在结果前冻结，由协调在完整COMPLETED+真EXIT后执行，执行者不重复NN/拟合。以后只报告异常、实际阶段或完整结果，不重复启动或追加新研究范围；旧test/外部关闭，goal ACTIVE。
