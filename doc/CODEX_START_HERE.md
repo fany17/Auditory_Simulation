@@ -1,4 +1,12 @@
-# 当前入口：D44 已完整核验，长窗与声学辅助仍未超过强基线
+# 当前入口：D44封存，D45个人长窗适配进入实现
+
+2026-12-04。D44六fit完整训练、预冻独立数值及六图全文均已实际核验，联合Mel三seed主r都下降，E3/EM3均未超过强C6；[实际全文终验](../reports/pub_01/s03/incremental_continuity/long_window_joint_acoustics/run01/COORDINATOR_FINAL_REVIEW.md)。执行者收束绑定归档，不重跑D44。
+
+[唯一D45执行决定](../reports/pub_01/s03/incremental_continuity/long_window_joint_acoustics/run01/COORDINATOR_NEXT_DECISION.md)已审定：从D44三个L_E selected出发，原49人/305个人TRAIN做147fit，1920/hop960/B8、固定原norm及全局尺度、lr3e-5、21轮/pat5/−1，最多139923新更新。该缺口只补个人适配，非已证明连续性创新。一个固定PERSONAL_E3；目标仍超过个人T/W与强C6，全部旧VAL探索，不打开旧test/外部。
+
+具体源/绑定/纯合成一次集中核对后直接训练，无新增真实工程或人类重复许可。仅2203数值，Windows轻量，原数据/CNN/TRF/stash/患者/新下载/服务器Git/自动PR边界不变；goal ACTIVE、未达SOTA。当前正式D45尚未启动。以下为历史入口。
+
+# 历史入口：D44 已完整核验，长窗与声学辅助仍未超过强基线
 
 2026-12-04。原六项各 60 轮 / 185160 更新，总 1110960 更新和全部真实退出已齐。预冻结独立审计实际 PASS：140255 检查、完整保存评分与 TRAIN 尺度、有限特征 / 12 次 B8 NN 点检，非全 EEG 重放。[实际数值审阅](../reports/pub_01/s03/incremental_continuity/long_window_joint_acoustics/run01/COORDINATOR_NUMERIC_REVIEW.md)。
 
