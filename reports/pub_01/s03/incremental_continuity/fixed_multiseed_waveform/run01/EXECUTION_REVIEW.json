@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "protocol_sha256": "022eb52c7fdd325d4eaf2c40e562b9352848d64e7679a2abe0c37901d7ee1d16",
+  "reviewed_sources": {
+    "pub_01_s03_ss07_multiseed_waveform.py": "ad7f1cf873807a338488d4d87fa8bf6e23219d8a6433e1b3a1d3d17a2b41bcbd",
+    "pub_01_s03_ss07_multiseed_waveform_run.py": "ea0a62886b76d346b4e53580cbbf04549d0c326221ef949cca4a440da71b9250",
+    "pub_01_s03_ss07_multiseed_waveform_synthetic.py": "e7bac7a4ef6ac36dda4f8e1b2ad8dfc9e9f3a27a246f7676187eb815dd4c835e"
+  },
+  "actual_server_source_and_reference_hashes_checked": 13,
+  "actual_existing_cache_stamps_checked": 268,
+  "cache_bytes": 429301133,
+  "CAL": {
+    "records": 85,
+    "people": 49,
+    "groups": 4,
+    "blocks": 1153,
+    "points": 4427520
+  },
+  "FULL": {
+    "records": 49,
+    "people": 49,
+    "stories": 5,
+    "blocks": 752,
+    "points": 2887631
+  },
+  "review_scope": [
+    "Read entire runtime, driver and synthetic source",
+    "Fixed six waveform formulae; original C gate before new scores; same original physical masks",
+    "Equal-person aggregation, 22 predeclared comparisons, leave-group regroup and absent people",
+    "Only original D33 CAL and expressly authorized D30 old FULL VAL caches; no EEG or original target",
+    "No training, NN, search, coefficients, new waveform arrays, or external data",
+    "Unique fresh launch with actual process identity, 120s/2GiB/four CPUs/64MiB and true wait; complete failure receipts"
+  ],
+  "limitations": [
+    "Both supports internal exploratory; FULL repeatedly viewed and selected checkpoints use it",
+    "C6 is one six-expert ensemble, not three replicates; no SOTA or new-method claim",
+    "Independent cache-score audit frozen before new production results; no EEG-to-NN replay"
+  ],
+  "independent_audit_frozen_before_new_results": true,
+  "authorization": "Existing user goal and committed D39 decision; directly launch once original review bound"
+}

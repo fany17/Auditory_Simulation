@@ -1,3 +1,9 @@
+# 当前入口：D39固定C6有内部增益，已独立核验
+
+2026-12-03。两组原缓存的固定六专家波形平均已完整执行、独立全评分核验真实EXIT0。FULL旧开发r从原三C均值0.231533661提高到C6 0.239610235；HELD CAL从0.228002553提高到0.235970041。C6是一个六专家系统，非三独立重复；两支持不pool，MSE不全面优于每个C，普通集成尚不构成SOTA或新机制。[数值审阅](../reports/pub_01/s03/incremental_continuity/fixed_multiseed_waveform/run01/COORDINATOR_NUMERIC_REVIEW.md)。
+
+执行者继续完整图文/轻量归档；协调核验已完，不重复专家NN或重评分。下一仅现有已授权ds004408轻量元数据的暴露历史和个人模型接口核查，不读其信号/目标或开新训练；不追加当前VAL权重搜索。goal ACTIVE，未完成独立泛化/创新目标。以下入口是历史记录。
+
 # 当前入口：D38完成且未提升，接续D39固定波形平均
 
 2026-12-03。D38完整原矩阵及预冻结独立审计均真实EXIT0。C人宏r三seed均值0.228002553475，联合内部表征TW为0.225974329890（−0.002028223585）；三seed及四family均未超过C，亦不胜P2/W控制。封存本轮拟合，不追加λ或读出结构。[真实数值及五图审阅](../reports/pub_01/s03/incremental_continuity/internal_representation_readout/run01/COORDINATOR_NUMERIC_REVIEW.md)；完整全文与归档继续收束。
