@@ -1,4 +1,10 @@
-# 当前入口：D44封存，D45个人长窗适配进入实现
+# 当前入口：D45个人长窗适配已真实启动
+
+2026-12-04。原 input_v01 / protocol606b7219 已通过实际四源、输入绑定、必要CPU纯合成和结果前独立audit冻结，[实际执行审阅](../reports/pub_01/s03/incremental_continuity/personal_long_window/run01/COORDINATOR_EXECUTION_REVIEW.md)。唯一147fit已正式启动，协调独立核parent3672841/UID1012/ticks159759410及当前8worker自身/proc身份、四核/GPU、完整本人cache和首批真实更新；首次观测1complete/8active/138pending，无失败，[原观测](../reports/pub_01/s03/incremental_continuity/personal_long_window/run01/COORDINATOR_LAUNCH_OBSERVATION.json)。
+
+沿原49人305TRAIN、三D44 L_E起点、固定规范/a,b、lr3e-5、21轮/pat5/−1及139923更新上限运行；不重启、不按中途VAL调整矩阵、不新增真实工程或开旧test/外部。完整原矩阵真退出后协调按已冻结全保存评分/状态及最多6 B8有限前向审计，执行者收束完整中文图文。D44数值/全文/六图/完整归档均已独立核验封存，不再复算。goal ACTIVE，尚无完整D45结果，未达SOTA；2203数值、Windows轻量及既有数据/原目录/患者/服务器Git/自动PR边界不变。以下为历史入口。
+
+# 历史入口：D44封存，D45个人长窗适配进入实现
 
 2026-12-04。D44六fit完整训练、预冻独立数值及六图全文均已实际核验，联合Mel三seed主r都下降，E3/EM3均未超过强C6；[实际全文终验](../reports/pub_01/s03/incremental_continuity/long_window_joint_acoustics/run01/COORDINATOR_FINAL_REVIEW.md)。执行者收束绑定归档，不重跑D44。
 
