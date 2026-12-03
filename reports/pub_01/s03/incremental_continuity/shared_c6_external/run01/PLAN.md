@@ -1,6 +1,6 @@
 # D41：固定共享六专家的既有外部迁移
 
-2026-12-03，PUB-01-S03_SS07内追加run，patient data FORBIDDEN。依据[具体协调决定](../../personal_c6_seen_transfer/run01/COORDINATOR_NEXT_DECISION.md)，现已完成实际源/准入与纯合成准备，**正式T读出/新W前向尚未启动**；实际源一次审阅绑定后直接唯一launch，无人类重复批准或真实工程pilot。
+2026-12-03，PUB-01-S03_SS07内追加run，patient data FORBIDDEN。依据[具体协调决定](../../personal_c6_seen_transfer/run01/COORDINATOR_NEXT_DECISION.md)，现已完成实际源/准入与纯合成准备，**历史准备状态：下述为启动前冻结方案，当前已完整结束，见文末与REPORT**；实际源一次审阅绑定后直接唯一launch，无人类重复批准或真实工程pilot。
 
 独立服务器根 `/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_shared_c6_external_20261203`。正式入口 `input_v02/pub_01_s03_ss07_shared_c6_external.py launch`，实际[PROTOCOL_V02](PROTOCOL_V02.json) SHA256 `8ee7700fc24ef4781f024017b8189af1a804c59dac897f62063fd3aeda1cb035`。原V01和源原件保留，V02不改变数学、网络、精度、矩阵或门限。
 
@@ -43,3 +43,7 @@ V01纯合成已真实EXIT0（worker3557045/UID1012/ticks153319276），0科研�
 唯一fresh运行、无resume/自动重试，保存父子PID/UID/startticks、import前四核/命名GPU、阶段计数及真实Popen.wait；正常退出竞态/异常wait证据沿已审计路径。全部COMPLETED+真EXIT0后白名单镜像标量表/静态图和中文报告，所有PT/NPY/NPZ、target、波形与参数只留2203。协调独立全缓存/目标/12规则复算，另预定首record三W首core及旧T缓存固定代数点检，不额外T NN或全W重放。
 
 完整矩阵阳性/阴性都封存，不因已查看外部成绩追加增益、lag或权重搜索。整体科研goal保持ACTIVE，独立SOTA资格和方法新意仍未满足。
+
+## 实际终态
+
+2026-12-03，原supervisor3558912/worker3558915真实EXIT0。全部2964原T桥maxr1.11e-16/MSE0，先通过才新W一次1140model-record/3534calls；0T NN/fit/校准。12规则11856块/228人/240clip/95配对齐，科学wall75.423104秒/父wait77.071332秒。共享C6 r.197086998821/MSE.170116693478，但不胜W3的MSE.169263062609，相对W3有10/19人r负；[完整REPORT](REPORT.md)保留全部反例。预冻独立全缓存/有限三W点检真实PASS/EXIT0，不声称全EEG重放或个人C6外部确认。原科学源和协议不变，goal ACTIVE，下一仅旧test_heldout元数据接口。
