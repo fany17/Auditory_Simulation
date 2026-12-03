@@ -1,10 +1,8 @@
-# 当前入口：D38 内部表征读出正式运行
+# 当前入口：D38完成且未提升，接续D39固定波形平均
 
-2026-12-03。D37完整结果、数值审计、四图/全文与归档已核验封存，相关增量阴性。协调已实际核T64/W32接口和源码/几何，批准[D38唯一矩阵](../reports/pub_01/s03/incremental_continuity/internal_representation_readout/run01/COORDINATOR_DECISION.md)：固定D33 HELD专家，P输出控制/T/W/TW四角色、三seed、四family嵌套，120分解/696向量、18规则；只用原85CAL/49人/1153段。不同个人轴语义和96/64/32容量限制保留，禁止向FULL直接移植系数。
+2026-12-03。D38完整原矩阵及预冻结独立审计均真实EXIT0。C人宏r三seed均值0.228002553475，联合内部表征TW为0.225974329890（−0.002028223585）；三seed及四family均未超过C，亦不胜P2/W控制。封存本轮拟合，不追加λ或读出结构。[真实数值及五图审阅](../reports/pub_01/s03/incremental_continuity/internal_representation_readout/run01/COORDINATOR_NUMERIC_REVIEW.md)；完整全文与归档继续收束。
 
-2026-12-03 已完成唯一4次无梯度工程及正式源码核验，原input_v04 / 协议e509e73a…已真实启动：supervisor3544309/UID1012/ticks152836162，worker3544311/UID1012/ticks152836172，CPU0–3/GPUbe77。实际27/85记录提取快照、原标量桥固定门通过，无失败；不因会话等待重启。[执行审阅](../reports/pub_01/s03/incremental_continuity/internal_representation_readout/run01/EXECUTION_REVIEW.json) · [真实运行观察](../reports/pub_01/s03/incremental_continuity/internal_representation_readout/run01/COORDINATOR_RUN_OBSERVATION.json)。
-
-完整120分解/696向量与18规则运行后，按[预冻结独立审计](../reports/pub_01/s03/incremental_continuity/internal_representation_readout/run01/COORDINATOR_AUDIT_FROZEN_V01.json)核全部保存矩/选点/OOF，以及4个预定EEG片段；审计不重拟合读出、不冒称全EEG复算。单worker4CPU/RSS32GiB/GPU8GiB/2h/root1GiB不变，旧D1–D37/test/外部与数据/患者/服务器Git/自动PR边界不变。目前没有D38性能结论；goal ACTIVE、未达SOTA。
+[唯一D39决定](../reports/pub_01/s03/incremental_continuity/internal_representation_readout/run01/COORDINATOR_NEXT_DECISION.md)：只用已有D33 HELD CAL和D30 FULL旧VAL缓存，固定T3/W3/C6波形平均后评分，0新NN/拟合/权重搜索，三新规则和原三C全部报告、两个支持分开。只开放该旧VAL缓存给固定公式，不打开test/外部/新数据；3/6专家不同推理成本披露，不称普通ensemble为创新或独立SOTA。先完成D38归档，再保存D39具体源/协议，一次实际审阅后直接执行。科研goal ACTIVE，未完成SOTA目标。
 
 # 历史入口：D37 完成且独立核验，未提高相关性
 
