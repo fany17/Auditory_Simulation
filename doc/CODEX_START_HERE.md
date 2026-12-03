@@ -1,4 +1,10 @@
-# 当前入口：D45个人长窗适配已真实启动
+# 当前入口：D45完整训练和独立核验已结束
+
+2026-12-04。原147fit/1735epoch/80729更新及全部真实退出已齐；结果前冻结的独立审计371037检查、全27824保存块评分与限定6次B8前向点检真实PASS，未放宽门。[实际数值审阅](../reports/pub_01/s03/incremental_continuity/personal_long_window/run01/COORDINATOR_NUMERIC_REVIEW.md)。PERSONAL_E3 r=0.229735393058，高于共享E3的0.210276517145，但仍低强C6的0.239610235008；单模型seed均值亦低于原个人T/W。−1选择保障、旧VAL暴露、固定尺度MSE反例和不同预算必须保留，尚非SOTA，goal ACTIVE。
+
+执行者收束完整中文图文/全表/归档，协调做实际全文与图审核。原D45四源/协议与所有结果冻结，不再追加fit、学习率/轮数/Mel网格或开旧test/外部；下一唯一科研决定待完整证据，不以本轮局部增益结束goal。只有2203数值、Windows轻量，原数据/目录/患者/新下载/服务器Git/自动PR边界不变。以下为历史入口。
+
+# 历史入口：D45个人长窗适配已真实启动
 
 2026-12-04。原 input_v01 / protocol606b7219 已通过实际四源、输入绑定、必要CPU纯合成和结果前独立audit冻结，[实际执行审阅](../reports/pub_01/s03/incremental_continuity/personal_long_window/run01/COORDINATOR_EXECUTION_REVIEW.md)。唯一147fit已正式启动，协调独立核parent3672841/UID1012/ticks159759410及当前8worker自身/proc身份、四核/GPU、完整本人cache和首批真实更新；首次观测1complete/8active/138pending，无失败，[原观测](../reports/pub_01/s03/incremental_continuity/personal_long_window/run01/COORDINATOR_LAUNCH_OBSERVATION.json)。
 
