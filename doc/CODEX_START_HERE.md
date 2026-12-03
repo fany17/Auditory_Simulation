@@ -1,10 +1,10 @@
-# 当前入口：D43封存，执行D44长窗口联合声学候选
+# 当前入口：D44 六fit已正式启动，D43封存
 
-2026-12-03。D43三群体fit按原pat5完成、selected均为原initial，未提升；独立数值核验、四图全文和完整中文归档已实际通过有限制，原结果封存。选回原权重不需要重开旧test/外部。goal ACTIVE，仍未达SOTA。
+2026-12-03。D44实际六runtime、固定46音频特征/24,107,520 TRAIN统计点及仅四次丢弃工程已完成集中审阅。原 input_v01 / PROTOCOL_V01（d28106a1…）与FORMAL_BINDING（60420e21…）均已实际绑定放行，唯一两卡队列启动；协调已独立核父3648589、L_E1024子3648596与L_EM1024子3648597自身身份、实际进程、各四核/GPU和完整475cache，首观测真实4750/4400更新、无失败。当前没有完整D44性能结果，goal ACTIVE，未达SOTA。
 
-唯一[D44执行决定](../reports/pub_01/s03/incremental_continuity/population_finetuning/run01/COORDINATOR_NEXT_DECISION.md)已依据原音频/坐标事实及独立整数几何形成：既有64Hz预处理EEG，30秒长窗直接训练，包络单目标/包络+十Mel两角色×三seed、固定60轮/1,110,960更新。原426TRAIN/49VAL/752块不变；仅46个合法既有音频派生固定Mel，无新数据。公开SHINE结构启发的自写适配，不冒称作者复现或我方创新。
+[实际执行审阅](../reports/pub_01/s03/incremental_continuity/long_window_joint_acoustics/run01/COORDINATOR_EXECUTION_REVIEW.md) · [原启动观测](../reports/pub_01/s03/incremental_continuity/long_window_joint_acoustics/run01/COORDINATOR_LAUNCH_OBSERVATION.json) · [结果前独立验收冻结](../reports/pub_01/s03/incremental_continuity/long_window_joint_acoustics/run01/coordinator_audit_v01/FROZEN.json)。仅跟进同一2203根s03_long_window_joint_acoustics_20261203，原426TRAIN/49VAL/752块、两角色×三seed×60完整epoch/1,110,960更新保持；不按中途VAL改矩阵或预算，不重复工程/试跑。完整真退出后执行预冻全缓存/全TRAIN尺度与有限NN/特征点检，再完整图文交付。
 
-现已授权固定提取/统计、完整实现、必要合成及最多4个TRAIN丢弃工程更新；实际源/特征回执/预算一次核对后直接正式六fit，不停在准备或重复问人。当前尚无D44正式性能结果。独立核验范围在结果前冻结；旧test/外部、患者、原CNN/TRF/stash、服务器Git与自动PR合并继续关闭。所有数值只2203，Windows代码与轻量证据。D43的[SPEC](../reports/pub_01/s03/incremental_continuity/population_finetuning/run01/COORDINATOR_LONG_WINDOW_SPEC.md)为结构原稿，最新执行决定补全并优先于其历史阶段限制。以下是旧入口快照。
+既有64Hz预处理EEG、30秒离线长窗，包络单目标/包络加10Mel的自写SHINE启发适配，不冒称官方复现或我方创新。旧test/外部、患者、新下载、原CNN/TRF/stash、服务器Git和自动PR合并继续关闭。Windows仅轻量；全部信号/特征/模型/系数/预测留2203。D43及其归档不再重算。下列为历史入口。
 
 # 历史入口：D43 已完成并独立核验，群体微调未提升
 

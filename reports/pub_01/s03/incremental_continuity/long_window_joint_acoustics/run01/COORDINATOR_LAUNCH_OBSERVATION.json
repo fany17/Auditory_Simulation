@@ -1,0 +1,324 @@
+{
+  "observed_UTC": "2026-12-03T15:34:03Z",
+  "root_failure": false,
+  "workers": [
+    {
+      "fit": "L_EM_seed1024",
+      "failure": false,
+      "PARENT_PROCESS.json": {
+        "PID": 3648597,
+        "UID": 1012,
+        "startticks": 158422131,
+        "role": "L_EM",
+        "seed": 1024,
+        "slot": 1,
+        "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba"
+      },
+      "PREIMPORT.json": {
+        "PID": 3648597,
+        "UID": 1012,
+        "startticks": 158422131,
+        "CPU_affinity": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+        "protocol_sha256": "d28106a1181b946c48205818ce574597d41211134066b3fc928850d794a2e28b"
+      },
+      "STARTED.json": {
+        "process": {
+          "PID": 3648597,
+          "UID": 1012,
+          "startticks": 158422131
+        },
+        "role": "L_EM",
+        "seed": 1024,
+        "parameters": 632001,
+        "common_initial_sha256": "cd80e7fbbf35222271e8e5f57c939517d404482b37f0fab3136d34e08b1f5257",
+        "model_dtype": "float32",
+        "AMP": false,
+        "TF32_matmul": false,
+        "TF32_cudnn": false,
+        "full_GPU_cache_records": 475,
+        "GPU_cache_bytes": 8169651300,
+        "target_norm_sha256": "fe09c3180c156dbc7c19f08c9128b18c5db8a81cad311ca4717804be90e56085"
+      },
+      "PROGRESS.json": {
+        "process": {
+          "PID": 3648597,
+          "UID": 1012,
+          "startticks": 158422131
+        },
+        "updates": 4400,
+        "epoch": 1,
+        "next_step": 1314,
+        "last_completed_epoch": 0,
+        "full_GPU_cache_records": 475,
+        "GPU_cache_bytes": 8169651300,
+        "GPU_reserved": 9590276096,
+        "RSS": 1858711552
+      },
+      "actual": {
+        "exists": true,
+        "PID": 3648597,
+        "UID": 1012,
+        "startticks": 158422131,
+        "state": "S",
+        "affinity": [
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "fit": "L_E_seed1024",
+      "failure": false,
+      "PARENT_PROCESS.json": {
+        "PID": 3648596,
+        "UID": 1012,
+        "startticks": 158422123,
+        "role": "L_E",
+        "seed": 1024,
+        "slot": 0,
+        "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9"
+      },
+      "PREIMPORT.json": {
+        "PID": 3648596,
+        "UID": 1012,
+        "startticks": 158422123,
+        "CPU_affinity": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+        "protocol_sha256": "d28106a1181b946c48205818ce574597d41211134066b3fc928850d794a2e28b"
+      },
+      "STARTED.json": {
+        "process": {
+          "PID": 3648596,
+          "UID": 1012,
+          "startticks": 158422123
+        },
+        "role": "L_E",
+        "seed": 1024,
+        "parameters": 628131,
+        "common_initial_sha256": "cd80e7fbbf35222271e8e5f57c939517d404482b37f0fab3136d34e08b1f5257",
+        "model_dtype": "float32",
+        "AMP": false,
+        "TF32_matmul": false,
+        "TF32_cudnn": false,
+        "full_GPU_cache_records": 475,
+        "GPU_cache_bytes": 7080364460,
+        "target_norm_sha256": "fe09c3180c156dbc7c19f08c9128b18c5db8a81cad311ca4717804be90e56085"
+      },
+      "PROGRESS.json": {
+        "process": {
+          "PID": 3648596,
+          "UID": 1012,
+          "startticks": 158422123
+        },
+        "updates": 4750,
+        "epoch": 1,
+        "next_step": 1664,
+        "last_completed_epoch": 0,
+        "full_GPU_cache_records": 475,
+        "GPU_cache_bytes": 7080364460,
+        "GPU_reserved": 8623489024,
+        "RSS": 1713950720
+      },
+      "actual": {
+        "exists": true,
+        "PID": 3648596,
+        "UID": 1012,
+        "startticks": 158422123,
+        "state": "R",
+        "affinity": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  ],
+  "PROCESS.json": {
+    "PID": 3648589,
+    "UID": 1012,
+    "startticks": 158422109
+  },
+  "QUEUE.json": {
+    "completed": 0,
+    "pending": [
+      [
+        "L_E",
+        2026
+      ],
+      [
+        "L_EM",
+        2026
+      ],
+      [
+        "L_E",
+        31415
+      ],
+      [
+        "L_EM",
+        31415
+      ]
+    ],
+    "active": [
+      {
+        "key": "L_E_seed1024",
+        "PID": 3648596,
+        "UID": 1012,
+        "startticks": 158422123
+      },
+      {
+        "key": "L_EM_seed1024",
+        "PID": 3648597,
+        "UID": 1012,
+        "startticks": 158422131
+      }
+    ],
+    "resources": {
+      "GPU_free": {
+        "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9": 38476447744,
+        "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba": 37509660672
+      },
+      "worker_GPU": {
+        "3648596": 9168748544,
+        "3648597": 10135535616
+      },
+      "MemAvailable": 1594442387456,
+      "root_bytes": 425262716
+    },
+    "elapsed_seconds": 98.5140817030333
+  },
+  "supervisor_actual": {
+    "exists": true,
+    "PID": 3648589,
+    "UID": 1012,
+    "startticks": 158422109,
+    "state": "S",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111
+    ]
+  }
+}
