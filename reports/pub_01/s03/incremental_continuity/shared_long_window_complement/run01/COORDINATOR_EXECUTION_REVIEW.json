@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "status": "PASS_WITH_LIMITATIONS",
+  "date": "2026-12-04",
+  "protocol_sha256": "d147f67458e4cf6f1e3e8f07b1bc588919b8205c98dd3737cd5cccbf0ed981eb",
+  "audit_source_sha256": "dfdabc7871568d75d66991dc999fa3286371c94e0e90f612aa68236609b86aad",
+  "audit_frozen_sha256": "ae1090adcaad13741037fa06c04ff006062e0b47f4683a4798f4b430232258d4",
+  "actual_review": {
+    "three_runtime_sources_read": true,
+    "local_server_frozen_SHA_equal": true,
+    "complete_old_bridges_before_E": 6480,
+    "two_supports_separate": true,
+    "original_EEG_conversions_and_fixed_scales": true,
+    "three_original_shared_E_only": true,
+    "no_real_engineering": true,
+    "pure_true_EXIT0": true,
+    "prepare_true_EXIT0": true,
+    "independent_audit_freeze_exit0": true,
+    "assets_once_verified": 918,
+    "original_EEG_stamps": 455
+  },
+  "authorized": {
+    "supports": [
+      "EXTERNAL",
+      "HELDOUT"
+    ],
+    "rules_per_support": 7,
+    "pairs_per_support": 14,
+    "E_model_records": 1365,
+    "windows": 14910,
+    "B8_calls": 2112,
+    "input_points": 28627200,
+    "new_T_W_NN": 0,
+    "new_fits": 0,
+    "new_calibration": 0
+  },
+  "audit": {
+    "score_atol": 1e-12,
+    "NN_atol": 1e-05,
+    "NN_rtol": 1e-05,
+    "NN_calls": 6,
+    "NN_windows": 39,
+    "original_target_reads": 0,
+    "full_EEG_replay": false
+  },
+  "limitations": [
+    "Both supports previously exposed, not independent confirmation",
+    "Shared E, not D47 personal E external validation",
+    "Original external unlabelled offline gain/physical synchronization caveats retained",
+    "Error message Original48 in guard is stale text; actual455 input loop correct"
+  ],
+  "permission": "Original unique input_v01 launch; no additional pilot or human approval needed"
+}
