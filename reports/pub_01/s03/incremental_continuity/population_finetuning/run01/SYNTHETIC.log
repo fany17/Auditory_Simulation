@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203/input_v02/pub_01_s03_ss07_population_finetuning_synthetic.py", line 78, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203/input_v02/pub_01_s03_ss07_population_finetuning_synthetic.py", line 38, in main
+    opt2.load_state_dict(copy.deepcopy(opt.state_dict()));s2=m.scheduler(opt2,settings,n);m.restore_scheduler(s2,snap)
+                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/input_v04/pub_01_s03_ss07_seawave_seen_model.py", line 53, in restore_scheduler
+    data.check(getattr(obj,key)==saved[key],f"Frozen scheduler {key}")
+  File "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/input_v04/pub_01_s03_ss07_seawave_seen_data.py", line 41, in check
+    raise RuntimeError(message)
+RuntimeError: Frozen scheduler base_weight_decays
