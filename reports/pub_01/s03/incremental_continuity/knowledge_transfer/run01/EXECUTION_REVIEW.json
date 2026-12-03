@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "status": "PASS_WITH_SCIENTIFIC_LIMITATIONS",
+  "reviewed_at_utc": "2026-12-03T21:59:06.903856+00:00",
+  "protocol_sha256": "1466c5512aa4cf58036b87b0d73a2065e93d282347c90bb391fa6a8f4161b8b3",
+  "formal_binding_sha256": "72f429d165645220708f6542bfaa01ec3bdfff2f40b09b9a7f5a28dfe276aa75",
+  "audit_frozen_sha256": "10dfdb9529c19ad9bcc3b0a4da1c1b5c55a36c13e07ca2b90c8a4436c040cf8c",
+  "actual_five_runtime_source_review": true,
+  "actual_old_gold_schema_checked": true,
+  "independent_objective_synthetic_sha256": "5b142d154867cb4d0b1dd59f7cf37e37c4fcbda2555b36389e76a60fbc5d8d67",
+  "independent_objective_true_EXIT_sha256": "d262d7712cc1d38ff8de2a2b25b1510d65777d92e0c6070e61a3b67c3a97ef38",
+  "authorized_execution": "One original launch: all7520 old VAL bridges before once-only W TRAIN teacher; G/D six fresh fits, each60epochs; original60checkpoints and selected TRAIN calibration; no other supports",
+  "original_engineering_updates": 0,
+  "total_formal_updates": 1110960,
+  "fresh_only": true,
+  "no_automatic_retries": true,
+  "checked": [
+    "Original record-key join with inherited T offsets",
+    "Physical T/W/E scales and exactly one E affine",
+    "Positive Hann support including first4 calibratedP fallback",
+    "G and D identical legal auxiliary points; G never loads q values",
+    "Original L_E initialization/order/dropout/precision/PCC unchanged; fixed extra MSE only",
+    "Original strict earliest validation selection and60 full epochs",
+    "Once-only selected TRAIN OLS and saved physical predictions",
+    "Full persistent plus atomic forecast3576180754 bytes and64GiB runtime reserve",
+    "Existing small sources and once-SHA payload identities bound",
+    "Pre-result independent audit frozen before any teacher/student run"
+  ],
+  "limitations": [
+    "Teacher is in-sample and may use EEG outside student crop; no OOF or exact compressibility claim",
+    "Repeatedly exposed development VAL; all results POST-HOC INTERNAL EXPLORATORY",
+    "D must be compared against G as well as original PCC-only E; positive teacher loss does not establish novel method or SOTA",
+    "Independent final replay covers all saved scoring/OLS and only6 W teacher cores plus6 selected student B8 calls; no full EEG replay"
+  ]
+}

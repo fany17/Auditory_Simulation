@@ -1,0 +1,194 @@
+{
+  "passed": true,
+  "scope": "CPU synthetic output-value/analytic-gradient/autograd and bounded ordinary finite difference only",
+  "sources": {
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_knowledge_transfer_20261204/coordinator_input_v01/pub_01_s03_ss07_knowledge_transfer_audit_synthetic.py": "8484236b7f4285f40f9115be5acc7bffb3bfe1aa8f5e7b1da218530bb72f89db",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_knowledge_transfer_20261204/input_v01/pub_01_s03_ss07_knowledge_transfer_core.py": "49181fc47b912490e194d7ab9a7536d8bacd58a7691f64915785f2a732e88893",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/input_v01/pub_01_s03_ss07_long_window_model.py": "54e7b1197d101bedb3d7fac8a19cf44589a61db2d0c64b7c0a2c57ca9102371b",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_knowledge_transfer_20261204/coordinator_input_v01/pub_01_s03_ss07_knowledge_transfer_audit_core.py": "0c6403359ca073d9a453b684b6d49849bd82f0dbdf5e8c322452a46b1bbef6db"
+  },
+  "cases": [
+    {
+      "batch": 6,
+      "case": "ordinary",
+      "role": "G",
+      "valid_points": 75,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 6,
+      "case": "ordinary",
+      "role": "D",
+      "valid_points": 75,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 6,
+      "case": "constant_prediction",
+      "role": "G",
+      "valid_points": 73,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 6,
+      "case": "constant_prediction",
+      "role": "D",
+      "valid_points": 73,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 6,
+      "case": "constant_target",
+      "role": "G",
+      "valid_points": 75,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 6,
+      "case": "constant_target",
+      "role": "D",
+      "valid_points": 75,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 6,
+      "case": "both_constant",
+      "role": "G",
+      "valid_points": 75,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 6,
+      "case": "both_constant",
+      "role": "D",
+      "valid_points": 75,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 6,
+      "case": "one_valid",
+      "role": "G",
+      "valid_points": 1,
+      "loss_abs": 2.220446049250313e-16
+    },
+    {
+      "batch": 6,
+      "case": "one_valid",
+      "role": "D",
+      "valid_points": 1,
+      "loss_abs": 2.220446049250313e-16
+    },
+    {
+      "batch": 6,
+      "case": "excluded_nan",
+      "role": "G",
+      "valid_points": 71,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 6,
+      "case": "excluded_nan",
+      "role": "D",
+      "valid_points": 71,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 8,
+      "case": "ordinary",
+      "role": "G",
+      "valid_points": 101,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 8,
+      "case": "ordinary",
+      "role": "D",
+      "valid_points": 101,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 8,
+      "case": "constant_prediction",
+      "role": "G",
+      "valid_points": 102,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 8,
+      "case": "constant_prediction",
+      "role": "D",
+      "valid_points": 102,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 8,
+      "case": "constant_target",
+      "role": "G",
+      "valid_points": 91,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 8,
+      "case": "constant_target",
+      "role": "D",
+      "valid_points": 91,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 8,
+      "case": "both_constant",
+      "role": "G",
+      "valid_points": 105,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 8,
+      "case": "both_constant",
+      "role": "D",
+      "valid_points": 105,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 8,
+      "case": "one_valid",
+      "role": "G",
+      "valid_points": 1,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 8,
+      "case": "one_valid",
+      "role": "D",
+      "valid_points": 1,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 8,
+      "case": "excluded_nan",
+      "role": "G",
+      "valid_points": 94,
+      "loss_abs": 0.0
+    },
+    {
+      "batch": 8,
+      "case": "excluded_nan",
+      "role": "D",
+      "valid_points": 94,
+      "loss_abs": 2.220446049250313e-16
+    }
+  ],
+  "checks": 8622,
+  "rejected_bad_masks": 2,
+  "max_loss_abs": 2.220446049250313e-16,
+  "max_output_gradient_abs": 8.526512829121202e-14,
+  "max_ordinary_finite_difference_abs": 1.0033530777053823e-10,
+  "loss_atol": 1e-12,
+  "loss_rtol": 1e-12,
+  "grad_atol": 1e-10,
+  "grad_rtol": 1e-09,
+  "finite_difference_atol": 1e-07,
+  "real_arrays": 0,
+  "real_model_NN": 0,
+  "optimizer_updates": 0,
+  "wall_seconds": 1.0674412250518799
+}
