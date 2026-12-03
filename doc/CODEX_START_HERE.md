@@ -1,4 +1,12 @@
-# 当前入口：D47跨记录相关性提升，MSE变差，独立核验完成
+# 当前入口：D47完整终验通过，执行D48固定共享系统两支持迁移
+
+2026-12-04。D47预冻161073检查、完整正文/三图和249行附表均实际通过，[最终审阅](../reports/pub_01/s03/incremental_continuity/long_window_seen_complement/run01/COORDINATOR_FINAL_REVIEW.md)。ETW9旧48人seen r=.224191628高于C6 .217269385，但三个新公式MSE都变差；不称SOTA，goal ACTIVE。执行者精确提交/归档D47，协调独立校验归档，原公式/尺度冻结。
+
+[唯一D48决定](../reports/pub_01/s03/incremental_continuity/long_window_seen_complement/run01/COORDINATOR_NEXT_DECISION.md)已授权：使用原D44共享L_E三selected与D41/D42旧共享T/W物理缓存，分别在已暴露的ds004408 19人380record及Sparr留出13人75record上评价固定七系统/各14配对。先6480旧桥，新增E1365 model-record/2112 B8，0fit/标定/新T/W NN；不是个人模型外部确认，不pool两支持。薄接口pure/实际源审及结果前独立审计冻结通过即唯一执行，无新真实工程或重复用户许可。当前D48尚未启动。
+
+全部数值仍2203、Windows轻量；旧增益/同步限制与数据暴露如实保留，新下载/患者/原CNN/TRF/stash/服务器Git/自动PR边界不变。以下历史入口。
+
+# 历史入口：D47跨记录相关性提升，MSE变差，独立核验完成
 
 2026-12-04。固定七系统/14配对完成，预冻独立161073检查、全4172保存块/336人/35story及限定3次B8 E点检均真实PASS。[实际数值审阅](../reports/pub_01/s03/incremental_continuity/long_window_seen_complement/run01/COORDINATOR_NUMERIC_REVIEW.md)。原48人旧seen上ET6 r=.222680255、ETW9=.224191628，均高于C6 .217269385；三新公式MSE却全部更差，ETW9仍30/48人MSE升。普通固定组合与旧数据暴露不构成独立SOTA，goal ACTIVE。
 

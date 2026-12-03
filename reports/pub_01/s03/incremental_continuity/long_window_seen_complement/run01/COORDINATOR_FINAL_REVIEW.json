@@ -1,0 +1,42 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "date": "2026-12-04",
+  "goal_status": "ACTIVE",
+  "bound_files": {
+    "REPORT.md": "428862db9943f4028354100b705c712bfb1c4c74f9a1564b18399bc5780067e0",
+    "REVIEW.md": "a6a6f563bf053456955b1d4f5b1c09424d79161ad173be9ceec9cb7896d4bd79",
+    "NEXT_SCOPE.md": "dd608ec076857597e164927dc5fac070d6dea64272a0ec8ab246049a81dabeea",
+    "report_v01/01_SEVEN_SYSTEMS.png": "22de093263458b531239279c47ac2495b3057c025b6642f0371f2707635065bb",
+    "report_v01/02_PEOPLE_AND_STORIES.png": "876570916bf3044995a3238bb26ecbc65bd188b0adee9269ed2ca5667fd10424",
+    "report_v01/03_DEPLOYMENT_COST.png": "98516223573ff16af558ea49c6ff3cd49e5ae3a50587ab4103115e939fcdb00b",
+    "SHARED_E_INTERFACE.md": "829998320eabd91a8e3c099274b66c42569c666f804b01e0a740122631621948"
+  },
+  "actual_review": {
+    "full_prose": true,
+    "three_figures_visually_inspected": true,
+    "appendix_rows": 249,
+    "appendix_cells_against_original_csv": 1459,
+    "wording_correction": "EW6 podcast22/31 negative delta-r relative C6; absolute r positive; original tables/figures unchanged",
+    "E48_independent_cost_aggregation": {
+      "subjects": 48,
+      "fits": 144,
+      "updates": 78757,
+      "epochs": 1701,
+      "selected_minus1": 11,
+      "worker_seconds": 8158.161069486057
+    },
+    "preparatory_checker_errors": "Incorrect cost parent nesting and CACHE_MANIFEST root location corrected to actual lightweight files. Initial link check ran before its own output JSON was written; reordered. No science rerun.",
+    "local_references": 30
+  },
+  "independent_numeric_audit": {
+    "checks": 161073,
+    "completed_sha256": "feef7010fa39b2c6da5d801bf5839497f9ed8f5e80f8c61e5391bf9473dc847c",
+    "score_max_abs": 3.3306690738754696e-16,
+    "limited_NN_calls": 3,
+    "limited_NN_windows": 24,
+    "E3_max_abs": 2.220446049250313e-16,
+    "scope": "all saved scores; only predeclared sub002 first B8 per seed; not full EEG replay"
+  },
+  "interpretation": "r transfer retained, all three new MSE worse than C6; old exposed same-person records, ordinary ensembles, not SOTA",
+  "next": "D48 fixed shared-E + shared-T/W seven systems separately on pre-existing D41/D42 supports; no fit or tuning"
+}
