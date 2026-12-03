@@ -1,0 +1,557 @@
+{
+  "metadata_only": true,
+  "arrays_read": 0,
+  "new_NN": 0,
+  "new_fits": 0,
+  "sources": {
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s03_incremental_continuity_20261101/SPARR_TEST_MASK.json": "ffc8b151201e06c1b842e3ca896978cab6d5b7555fa7f61848f242d9928492c7",
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s03_strong_baselines_20261015/transformer_available01/prepared/manifest_frozen.json": "4c0c2bcc6841437752fbc2c302e5df0693b9db120c19e68d7360d5125bd0c5e0"
+  },
+  "phase": "test_heldout",
+  "records": 75,
+  "people": 13,
+  "unique_EEG": 75,
+  "unique_targets": 9,
+  "TRAIN_VAL_record_overlap": [],
+  "TRAIN_VAL_person_overlap": [],
+  "all_blocks": 1172,
+  "eligible_blocks": 1172,
+  "samples": 4500405,
+  "total_record_samples": 4630357,
+  "native_phase_total": 48119,
+  "inference_if_fresh": {
+    "T_native_windows": 144357,
+    "T_forward_calls_if_fresh": 2475,
+    "T_input_windows_if_fresh": 158373,
+    "W_calls": 3498,
+    "W_input_times": 14702775
+  },
+  "cache_7columns_plusmask_bytes": 263949549,
+  "rows": [
+    {
+      "subject": "sub-072",
+      "record": "sub-072_ses-varyingStories09_task-listeningActive_run-06_eeg.bdf.gz",
+      "common_samples": 59956,
+      "phase_offset": 0,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-072",
+      "record": "sub-072_ses-varyingStories09_task-listeningActive_run-02_eeg.bdf.gz",
+      "common_samples": 67342,
+      "phase_offset": 623,
+      "readout_windows": 700
+    },
+    {
+      "subject": "sub-072",
+      "record": "sub-072_ses-varyingStories09_task-listeningActive_run-03_eeg.bdf.gz",
+      "common_samples": 73486,
+      "phase_offset": 1323,
+      "readout_windows": 764
+    },
+    {
+      "subject": "sub-072",
+      "record": "sub-072_ses-varyingStories09_task-listeningActive_run-01_eeg.bdf.gz",
+      "common_samples": 60394,
+      "phase_offset": 2087,
+      "readout_windows": 628
+    },
+    {
+      "subject": "sub-072",
+      "record": "sub-072_ses-varyingStories09_task-listeningActive_run-07_eeg.bdf.gz",
+      "common_samples": 45473,
+      "phase_offset": 2715,
+      "readout_windows": 472
+    },
+    {
+      "subject": "sub-072",
+      "record": "sub-072_ses-varyingStories09_task-listeningActive_run-04_eeg.bdf.gz",
+      "common_samples": 61619,
+      "phase_offset": 3187,
+      "readout_windows": 640
+    },
+    {
+      "subject": "sub-073",
+      "record": "sub-073_ses-varyingStories09_task-listeningActive_run-06_eeg.bdf.gz",
+      "common_samples": 59956,
+      "phase_offset": 3827,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-073",
+      "record": "sub-073_ses-varyingStories09_task-listeningActive_run-03_eeg.bdf.gz",
+      "common_samples": 67342,
+      "phase_offset": 4450,
+      "readout_windows": 700
+    },
+    {
+      "subject": "sub-073",
+      "record": "sub-073_ses-varyingStories09_task-listeningActive_run-04_eeg.bdf.gz",
+      "common_samples": 73486,
+      "phase_offset": 5150,
+      "readout_windows": 764
+    },
+    {
+      "subject": "sub-073",
+      "record": "sub-073_ses-varyingStories09_task-listeningActive_run-08_eeg.bdf.gz",
+      "common_samples": 60394,
+      "phase_offset": 5914,
+      "readout_windows": 628
+    },
+    {
+      "subject": "sub-073",
+      "record": "sub-073_ses-varyingStories09_task-listeningActive_run-02_eeg.bdf.gz",
+      "common_samples": 45473,
+      "phase_offset": 6542,
+      "readout_windows": 472
+    },
+    {
+      "subject": "sub-073",
+      "record": "sub-073_ses-varyingStories09_task-listeningActive_run-07_eeg.bdf.gz",
+      "common_samples": 61619,
+      "phase_offset": 7014,
+      "readout_windows": 640
+    },
+    {
+      "subject": "sub-074",
+      "record": "sub-074_ses-varyingStories09_task-listeningActive_run-06_eeg.bdf.gz",
+      "common_samples": 59956,
+      "phase_offset": 7654,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-074",
+      "record": "sub-074_ses-varyingStories09_task-listeningActive_run-03_eeg.bdf.gz",
+      "common_samples": 67342,
+      "phase_offset": 8277,
+      "readout_windows": 700
+    },
+    {
+      "subject": "sub-074",
+      "record": "sub-074_ses-varyingStories09_task-listeningActive_run-04_eeg.bdf.gz",
+      "common_samples": 73486,
+      "phase_offset": 8977,
+      "readout_windows": 764
+    },
+    {
+      "subject": "sub-074",
+      "record": "sub-074_ses-varyingStories09_task-listeningActive_run-07_eeg.bdf.gz",
+      "common_samples": 60394,
+      "phase_offset": 9741,
+      "readout_windows": 628
+    },
+    {
+      "subject": "sub-074",
+      "record": "sub-074_ses-varyingStories09_task-listeningActive_run-05_eeg.bdf.gz",
+      "common_samples": 45473,
+      "phase_offset": 10369,
+      "readout_windows": 472
+    },
+    {
+      "subject": "sub-074",
+      "record": "sub-074_ses-varyingStories09_task-listeningActive_run-08_eeg.bdf.gz",
+      "common_samples": 61619,
+      "phase_offset": 10841,
+      "readout_windows": 640
+    },
+    {
+      "subject": "sub-075",
+      "record": "sub-075_ses-varyingStories09_task-listeningActive_run-07_eeg.bdf.gz",
+      "common_samples": 59956,
+      "phase_offset": 11481,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-075",
+      "record": "sub-075_ses-varyingStories09_task-listeningActive_run-02_eeg.bdf.gz",
+      "common_samples": 67342,
+      "phase_offset": 12104,
+      "readout_windows": 700
+    },
+    {
+      "subject": "sub-075",
+      "record": "sub-075_ses-varyingStories09_task-listeningActive_run-03_eeg.bdf",
+      "common_samples": 73486,
+      "phase_offset": 12804,
+      "readout_windows": 764
+    },
+    {
+      "subject": "sub-075",
+      "record": "sub-075_ses-varyingStories09_task-listeningActive_run-08_eeg.bdf.gz",
+      "common_samples": 60394,
+      "phase_offset": 13568,
+      "readout_windows": 628
+    },
+    {
+      "subject": "sub-075",
+      "record": "sub-075_ses-varyingStories09_task-listeningActive_run-01_eeg.bdf.gz",
+      "common_samples": 45473,
+      "phase_offset": 14196,
+      "readout_windows": 472
+    },
+    {
+      "subject": "sub-075",
+      "record": "sub-075_ses-varyingStories09_task-listeningActive_run-04_eeg.bdf.gz",
+      "common_samples": 61619,
+      "phase_offset": 14668,
+      "readout_windows": 640
+    },
+    {
+      "subject": "sub-076",
+      "record": "sub-076_ses-varyingStories09_task-listeningActive_run-01_eeg.bdf.gz",
+      "common_samples": 59956,
+      "phase_offset": 15308,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-076",
+      "record": "sub-076_ses-varyingStories09_task-listeningActive_run-05_eeg.bdf.gz",
+      "common_samples": 67342,
+      "phase_offset": 15931,
+      "readout_windows": 700
+    },
+    {
+      "subject": "sub-076",
+      "record": "sub-076_ses-varyingStories09_task-listeningActive_run-06_eeg.bdf.gz",
+      "common_samples": 73486,
+      "phase_offset": 16631,
+      "readout_windows": 764
+    },
+    {
+      "subject": "sub-076",
+      "record": "sub-076_ses-varyingStories09_task-listeningActive_run-03_eeg.bdf.gz",
+      "common_samples": 60394,
+      "phase_offset": 17395,
+      "readout_windows": 628
+    },
+    {
+      "subject": "sub-076",
+      "record": "sub-076_ses-varyingStories09_task-listeningActive_run-04_eeg.bdf.gz",
+      "common_samples": 45473,
+      "phase_offset": 18023,
+      "readout_windows": 472
+    },
+    {
+      "subject": "sub-076",
+      "record": "sub-076_ses-varyingStories09_task-listeningActive_run-08_eeg.bdf.gz",
+      "common_samples": 61619,
+      "phase_offset": 18495,
+      "readout_windows": 640
+    },
+    {
+      "subject": "sub-078",
+      "record": "sub-078_ses-varyingStories09_task-listeningActive_run-01_eeg.bdf.gz",
+      "common_samples": 59956,
+      "phase_offset": 19135,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-078",
+      "record": "sub-078_ses-varyingStories09_task-listeningActive_run-03_eeg.bdf.gz",
+      "common_samples": 67342,
+      "phase_offset": 19758,
+      "readout_windows": 700
+    },
+    {
+      "subject": "sub-078",
+      "record": "sub-078_ses-varyingStories09_task-listeningActive_run-04_eeg.bdf.gz",
+      "common_samples": 73486,
+      "phase_offset": 20458,
+      "readout_windows": 764
+    },
+    {
+      "subject": "sub-078",
+      "record": "sub-078_ses-varyingStories09_task-listeningActive_run-05_eeg.bdf.gz",
+      "common_samples": 60394,
+      "phase_offset": 21222,
+      "readout_windows": 628
+    },
+    {
+      "subject": "sub-078",
+      "record": "sub-078_ses-varyingStories09_task-listeningActive_run-08_eeg.bdf.gz",
+      "common_samples": 45473,
+      "phase_offset": 21850,
+      "readout_windows": 472
+    },
+    {
+      "subject": "sub-078",
+      "record": "sub-078_ses-varyingStories09_task-listeningActive_run-06_eeg.bdf.gz",
+      "common_samples": 61619,
+      "phase_offset": 22322,
+      "readout_windows": 640
+    },
+    {
+      "subject": "sub-079",
+      "record": "sub-079_ses-varyingStories10_task-listeningActive_run-05_eeg.bdf.gz",
+      "common_samples": 59956,
+      "phase_offset": 22962,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-079",
+      "record": "sub-079_ses-varyingStories10_task-listeningActive_run-01_eeg.bdf.gz",
+      "common_samples": 67342,
+      "phase_offset": 23585,
+      "readout_windows": 700
+    },
+    {
+      "subject": "sub-079",
+      "record": "sub-079_ses-varyingStories10_task-listeningActive_run-02_eeg.bdf.gz",
+      "common_samples": 73486,
+      "phase_offset": 24285,
+      "readout_windows": 764
+    },
+    {
+      "subject": "sub-079",
+      "record": "sub-079_ses-varyingStories10_task-listeningActive_run-08_eeg.bdf.gz",
+      "common_samples": 59914,
+      "phase_offset": 25049,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-079",
+      "record": "sub-079_ses-varyingStories10_task-listeningActive_run-03_eeg.bdf.gz",
+      "common_samples": 59110,
+      "phase_offset": 25672,
+      "readout_windows": 614
+    },
+    {
+      "subject": "sub-079",
+      "record": "sub-079_ses-varyingStories10_task-listeningActive_run-07_eeg.bdf",
+      "common_samples": 54689,
+      "phase_offset": 26286,
+      "readout_windows": 568
+    },
+    {
+      "subject": "sub-080",
+      "record": "sub-080_ses-varyingStories10_task-listeningActive_run-06_eeg.bdf.gz",
+      "common_samples": 59956,
+      "phase_offset": 26854,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-080",
+      "record": "sub-080_ses-varyingStories10_task-listeningActive_run-02_eeg.bdf.gz",
+      "common_samples": 67342,
+      "phase_offset": 27477,
+      "readout_windows": 700
+    },
+    {
+      "subject": "sub-080",
+      "record": "sub-080_ses-varyingStories10_task-listeningActive_run-03_eeg.bdf.gz",
+      "common_samples": 73486,
+      "phase_offset": 28177,
+      "readout_windows": 764
+    },
+    {
+      "subject": "sub-080",
+      "record": "sub-080_ses-varyingStories10_task-listeningActive_run-08_eeg.bdf.gz",
+      "common_samples": 59914,
+      "phase_offset": 28941,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-080",
+      "record": "sub-080_ses-varyingStories10_task-listeningActive_run-05_eeg.bdf.gz",
+      "common_samples": 59110,
+      "phase_offset": 29564,
+      "readout_windows": 614
+    },
+    {
+      "subject": "sub-080",
+      "record": "sub-080_ses-varyingStories10_task-listeningActive_run-07_eeg.bdf.gz",
+      "common_samples": 54689,
+      "phase_offset": 30178,
+      "readout_windows": 568
+    },
+    {
+      "subject": "sub-081",
+      "record": "sub-081_ses-varyingStories10_task-listeningActive_run-08_eeg.bdf.gz",
+      "common_samples": 59956,
+      "phase_offset": 30746,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-081",
+      "record": "sub-081_ses-varyingStories10_task-listeningActive_run-07_eeg.bdf.gz",
+      "common_samples": 59110,
+      "phase_offset": 31369,
+      "readout_windows": 614
+    },
+    {
+      "subject": "sub-081",
+      "record": "sub-081_ses-varyingStories10_task-listeningActive_run-01_eeg.bdf.gz",
+      "common_samples": 54689,
+      "phase_offset": 31983,
+      "readout_windows": 568
+    },
+    {
+      "subject": "sub-082",
+      "record": "sub-082_ses-varyingStories10_task-listeningActive_run-08_eeg.bdf.gz",
+      "common_samples": 59956,
+      "phase_offset": 32551,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-082",
+      "record": "sub-082_ses-varyingStories10_task-listeningActive_run-01_eeg.bdf.gz",
+      "common_samples": 67342,
+      "phase_offset": 33174,
+      "readout_windows": 700
+    },
+    {
+      "subject": "sub-082",
+      "record": "sub-082_ses-varyingStories10_task-listeningActive_run-02_eeg.bdf.gz",
+      "common_samples": 73486,
+      "phase_offset": 33874,
+      "readout_windows": 764
+    },
+    {
+      "subject": "sub-082",
+      "record": "sub-082_ses-varyingStories10_task-listeningActive_run-07_eeg.bdf.gz",
+      "common_samples": 59914,
+      "phase_offset": 34638,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-082",
+      "record": "sub-082_ses-varyingStories10_task-listeningActive_run-06_eeg.bdf.gz",
+      "common_samples": 59110,
+      "phase_offset": 35261,
+      "readout_windows": 614
+    },
+    {
+      "subject": "sub-082",
+      "record": "sub-082_ses-varyingStories10_task-listeningActive_run-03_eeg.bdf.gz",
+      "common_samples": 54689,
+      "phase_offset": 35875,
+      "readout_windows": 568
+    },
+    {
+      "subject": "sub-083",
+      "record": "sub-083_ses-varyingStories10_task-listeningActive_run-01_eeg.bdf.gz",
+      "common_samples": 59956,
+      "phase_offset": 36443,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-083",
+      "record": "sub-083_ses-varyingStories10_task-listeningActive_run-06_eeg.bdf.gz",
+      "common_samples": 67342,
+      "phase_offset": 37066,
+      "readout_windows": 700
+    },
+    {
+      "subject": "sub-083",
+      "record": "sub-083_ses-varyingStories10_task-listeningActive_run-07_eeg.bdf.gz",
+      "common_samples": 73486,
+      "phase_offset": 37766,
+      "readout_windows": 764
+    },
+    {
+      "subject": "sub-083",
+      "record": "sub-083_ses-varyingStories10_task-listeningActive_run-04_eeg.bdf.gz",
+      "common_samples": 59914,
+      "phase_offset": 38530,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-083",
+      "record": "sub-083_ses-varyingStories10_task-listeningActive_run-03_eeg.bdf.gz",
+      "common_samples": 59110,
+      "phase_offset": 39153,
+      "readout_windows": 614
+    },
+    {
+      "subject": "sub-083",
+      "record": "sub-083_ses-varyingStories10_task-listeningActive_run-05_eeg.bdf.gz",
+      "common_samples": 54689,
+      "phase_offset": 39767,
+      "readout_windows": 568
+    },
+    {
+      "subject": "sub-084",
+      "record": "sub-084_ses-varyingStories10_task-listeningActive_run-08_eeg.bdf.gz",
+      "common_samples": 59956,
+      "phase_offset": 40335,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-084",
+      "record": "sub-084_ses-varyingStories10_task-listeningActive_run-01_eeg.bdf.gz",
+      "common_samples": 67342,
+      "phase_offset": 40958,
+      "readout_windows": 700
+    },
+    {
+      "subject": "sub-084",
+      "record": "sub-084_ses-varyingStories10_task-listeningActive_run-02_eeg.bdf.gz",
+      "common_samples": 73486,
+      "phase_offset": 41658,
+      "readout_windows": 764
+    },
+    {
+      "subject": "sub-084",
+      "record": "sub-084_ses-varyingStories10_task-listeningActive_run-06_eeg.bdf.gz",
+      "common_samples": 59914,
+      "phase_offset": 42422,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-084",
+      "record": "sub-084_ses-varyingStories10_task-listeningActive_run-03_eeg.bdf.gz",
+      "common_samples": 59110,
+      "phase_offset": 43045,
+      "readout_windows": 614
+    },
+    {
+      "subject": "sub-084",
+      "record": "sub-084_ses-varyingStories10_task-listeningActive_run-07_eeg.bdf.gz",
+      "common_samples": 54689,
+      "phase_offset": 43659,
+      "readout_windows": 568
+    },
+    {
+      "subject": "sub-085",
+      "record": "sub-085_ses-varyingStories10_task-listeningActive_run-05_eeg.bdf.gz",
+      "common_samples": 59956,
+      "phase_offset": 44227,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-085",
+      "record": "sub-085_ses-varyingStories10_task-listeningActive_run-06_eeg.bdf.gz",
+      "common_samples": 67342,
+      "phase_offset": 44850,
+      "readout_windows": 700
+    },
+    {
+      "subject": "sub-085",
+      "record": "sub-085_ses-varyingStories10_task-listeningActive_run-07_eeg.bdf.gz",
+      "common_samples": 73486,
+      "phase_offset": 45550,
+      "readout_windows": 764
+    },
+    {
+      "subject": "sub-085",
+      "record": "sub-085_ses-varyingStories10_task-listeningActive_run-04_eeg.bdf.gz",
+      "common_samples": 59914,
+      "phase_offset": 46314,
+      "readout_windows": 623
+    },
+    {
+      "subject": "sub-085",
+      "record": "sub-085_ses-varyingStories10_task-listeningActive_run-03_eeg.bdf.gz",
+      "common_samples": 59110,
+      "phase_offset": 46937,
+      "readout_windows": 614
+    },
+    {
+      "subject": "sub-085",
+      "record": "sub-085_ses-varyingStories10_task-listeningActive_run-02_eeg.bdf.gz",
+      "common_samples": 54689,
+      "phase_offset": 47551,
+      "readout_windows": 568
+    }
+  ]
+}

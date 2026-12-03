@@ -1,0 +1,36 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "passed": true,
+  "files_sha256": {
+    "REPORT.md": "73ff239f3c4ceea46095f8238f7dbf743c0d5fffe3ecdf0951751f6fa69408bb",
+    "REVIEW.md": "1023ff23c3224826d3a2f2fbf796925b65eafbd811968b5c9f0c1719ba7ec901",
+    "NEXT_SCOPE.md": "708716baff823418c7dd51879f585bd2870a176035b038dee6e3a68c1fe33739",
+    "results/report_v01/01_ALL_TW_C_AND_C6.png": "3074593f3cc785aac3868db16f76c75e8b4b69156a7efe55fadf429b4caf3db3",
+    "results/report_v01/02_PAIRED_PEOPLE.png": "bca3ecfadc8a9dc1ac1ba0d5d4737b0ee7e68ee1e394e56d636393681f455eff",
+    "results/report_v01/03_CLIP_AND_COST.png": "c206f85cd3a0b2f298b918ed8cd1f5929958a1a1fa773cde423abd784f94ff96"
+  },
+  "actual_full_prose_read": true,
+  "actual_images_viewed": 3,
+  "numerical_scope": "predeclared independent all8 tables/all11856 blocks/228 people plus one record algebra and3 W forwards; no full EEG NN replay",
+  "C6_vs_W3": {
+    "delta_r": 0.002395441968163099,
+    "delta_MSE": 0.0008536308682207306,
+    "people_r_positive": 9,
+    "people_r_negative": 10,
+    "people_MSE_worse": 15,
+    "clip_r_positive": 15,
+    "clip_r_negative": 5,
+    "clip_MSE_worse": 18
+  },
+  "shared_cost_updates": 17311865,
+  "historical_worker_seconds": 233915.58774664812,
+  "limitations": [
+    "Shared system different from personal C6",
+    "External records previously evaluated",
+    "One narration,20 clips and19 repeated people",
+    "Offline record gain/physical gain and synchronization caveats",
+    "Six experts,not matched-compute new mechanism or SOTA"
+  ],
+  "goal": "ACTIVE",
+  "next": "Metadata only existing test_heldout interface; no new fit/test inference in this review"
+}
