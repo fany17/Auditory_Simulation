@@ -30,8 +30,12 @@
 
 教师是同TRAIN拟合、经旧VAL选点的in-sample监督，不是OOF。T/W的halo及E全局1920瓦片与学生hop960锚点可带入当前学生crop外信息，故不保证逐点可压缩或相同时间权限。原W教师cuDNN TF32=true，与学生全TF32关闭分开保留。本轮是自写、已有模型上的普通固定知识转移；只能据D对G和旧PCC控制的完整双指标结果判断，不预称新机制、创新或SOTA。已反复开发VAL，全部POST-HOC INTERNAL EXPLORATORY。目标ACTIVE。
 
-## 实际运行态：原唯一队列 ACTIVE
+## 历史运行态：原唯一队列 ACTIVE（启动快照）
 
 原supervisor PID3696989、UID1012、startticks160744087已启动。7520旧块桥先于任何新NN完成，r/MSE差均0。一次teacher真实退出0，完整426条、18528 W调用与77165193输入时点符合冻结预算，科学wall 122.55788112408482秒、父wait 126.35353982402012秒；0新T/E NN、0训练更新或新标定。
 
 G_seed1024：PID3697666、3050更新；D_seed1024：PID3697667、3050更新；首两项自身身份/四核/各GPU、475记录完整cache和原共同初始化均核一致。此快照未读取中途VAL性能，不等于六项完成或性能提升。后续只依原60轮矩阵自然运行；无恢复、重试或新范围。见[一次启动观察](LAUNCH_OBSERVATION_V01.json)、[教师完成](TEACHER_COMPLETED.json)与[教师真实退出](TEACHER_EXIT.json)。独立终态审计仍待全部真退出，由协调按结果前冻结源码执行。
+
+## 完整终态：D49 原矩阵已结束
+
+六G/D×三seed均60完整轮/185160更新，合计360轮/1110960更新及17062799040辅助有效呈现；全部六worker真实Popen.EXIT0、finalize真实EXIT0、root COMPLETED/EXIT和SUPERVISOR_EXIT齐全。最终性能与限定独立审计见REPORT/REVIEW；原V01审计EXIT1与V02零新增NN续核EXIT0分开保留，原生产和科学预算不变。当前仅收束完整图文/归档，后续新科学矩阵未授权。

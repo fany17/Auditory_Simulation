@@ -1,0 +1,35 @@
+{
+  "epoch": 24,
+  "updates": 77150,
+  "windows": 24686,
+  "train_objective": 0.843751045667226,
+  "mean_gradient_norm_before_clip": 1.139373148619472,
+  "train_PCC": 0.7623723778086853,
+  "train_true_MSE": 0.8137860641219345,
+  "train_teacher_MSE": null,
+  "auxiliary_valid_points": 47396664,
+  "lr_used": 9.375e-06,
+  "lr_next": 9.375e-06,
+  "VAL_r": 0.16994784946215669,
+  "VAL_MSE": 0.2503818103145861,
+  "selected_epoch": 8,
+  "branch_r": {
+    "fused": 0.16994784946215669,
+    "local": 0.14933999089574077,
+    "context": 0.16971434051169132
+  },
+  "branch_MSE": {
+    "fused": 0.2503818103145861,
+    "local": 0.2446375778757432,
+    "context": 0.31437396299264087
+  },
+  "mean_Mel_r": null,
+  "permutation_sha256": "22df978abc416d043114fea67c638991fb28219b42563e1b813e627d040cfe50",
+  "VAL": {
+    "records": 49,
+    "calls": 212,
+    "windows": 1560,
+    "input_points": 2995200
+  },
+  "wall_seconds": 1475.4800338519271
+}
