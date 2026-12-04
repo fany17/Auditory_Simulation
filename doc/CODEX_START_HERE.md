@@ -1,4 +1,10 @@
-# 当前入口：D49 固定教师已完成，六fit正式队列运行
+# 当前入口：D49 六项训练完成，独立数值有限通过
+
+2026-12-04。六fit全部60轮/共1,110,960更新及真实退出0；[独立数值审阅](../reports/pub_01/s03/incremental_continuity/knowledge_transfer/run01/COORDINATOR_NUMERIC_REVIEW.md)保留原审计末尾G_3SEED名称错误EXIT1，以及仅名称适配/0新NN的V02续接EXIT0。253411项全缓存/状态/六TRAIN OLS/参考核验通过；原限定6W+6学生前向已由到达末尾失败的实际控制流证明过门，但其最大误差未保存，明确此限制，不称完整EEG重放或原审计一次成功。
+
+D−G三seed r小幅增加而标定MSE均更差；D3 r=.208436398/MSE=.238397772，对照G3 .207527727/.236663939，原PCC-only E3 r=.210276517、共享教师ETW9 r=.211366360。尚未建立更强模型/SOTA/创新，goal ACTIVE。执行者收束完整图表/个人和story反例/全部成本，协调终验与归档；不补比例网格、训练或旧test/external。数值仍仅2203，Windows轻量。以下历史入口。
+
+# 历史入口：D49 固定教师已完成，六fit正式队列运行
 
 2026-12-04。原协议1466c551/formal72f429d1通过[实际执行审阅](../reports/pub_01/s03/incremental_continuity/knowledge_transfer/run01/COORDINATOR_EXECUTION_REVIEW.md)，结果前独立audit10dfdb95已冻结。唯一teacher3696990真实EXIT0：7520旧VAL桥全部先行0差，426TRAIN/24,297,126点/18,528W calls，0T/E新NN或拟合；原supervisor3696989继续。
 
