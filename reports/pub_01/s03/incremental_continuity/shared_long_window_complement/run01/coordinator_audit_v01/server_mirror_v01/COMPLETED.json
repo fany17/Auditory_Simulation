@@ -1,0 +1,222 @@
+{
+  "passed": true,
+  "source_sha256": "dfdabc7871568d75d66991dc999fa3286371c94e0e90f612aa68236609b86aad",
+  "checks": 601306,
+  "max_score_difference": 3.3306690738754696e-16,
+  "tables": [
+    {
+      "file": "PEOPLE.csv",
+      "rows": 224,
+      "sha256": "6e1f27ac7246867ce3a38141790c622fc25a1ddede70f2bd6652cfb42e227b69"
+    },
+    {
+      "file": "RULES.csv",
+      "rows": 14,
+      "sha256": "5219c6356d00e044c39a4a6aa8ff8154de492bb6a636601eff3d3f903d7061df"
+    },
+    {
+      "file": "STORIES.csv",
+      "rows": 203,
+      "sha256": "30480ed3b504abf1329747fdcddfcf4d6d80563e8b32ec6a9578b7d3d2128f2a"
+    },
+    {
+      "file": "PAIR_PEOPLE.csv",
+      "rows": 448,
+      "sha256": "77f552045c89ebfbea718cbcc4c08959013c8ca5ee5d2430dc78f6d0dafeb632"
+    },
+    {
+      "file": "PAIR_SUMMARY.csv",
+      "rows": 28,
+      "sha256": "b5bb087ddf1855ee0104249ac434720396409c571d97a9fd1f1d5378c64e1a24"
+    },
+    {
+      "file": "PAIR_STORIES.csv",
+      "rows": 406,
+      "sha256": "7e297d6113d16682f9eedfed03cd18f52cf136df842c172e539cbc4d03cdbc64"
+    },
+    {
+      "file": "BLOCKS.csv",
+      "rows": 15120,
+      "sha256": "6ccd25822cd6ac589ade9e21618944a504fe299ff662106a08101e188104db13"
+    },
+    {
+      "file": "BRIDGE_CHECKS.csv",
+      "rows": 6480,
+      "sha256": "a33a422e6dd4a8b37aeffc76880403999049fbff83575cb3a165ffd807fc9109"
+    }
+  ],
+  "rules": [
+    {
+      "support": "EXTERNAL",
+      "rule": "T3",
+      "people": 19,
+      "r": 0.1758129159245234,
+      "MSE": 0.17310929150505414
+    },
+    {
+      "support": "EXTERNAL",
+      "rule": "W3",
+      "people": 19,
+      "r": 0.19469155685258796,
+      "MSE": 0.16926306260947546
+    },
+    {
+      "support": "EXTERNAL",
+      "rule": "E3",
+      "people": 19,
+      "r": 0.2092092550060083,
+      "MSE": 0.17263042885894822
+    },
+    {
+      "support": "EXTERNAL",
+      "rule": "C6",
+      "people": 19,
+      "r": 0.19708699882075106,
+      "MSE": 0.1701166934776962
+    },
+    {
+      "support": "EXTERNAL",
+      "rule": "ET6",
+      "people": 19,
+      "r": 0.2071313716154613,
+      "MSE": 0.1714185055344759
+    },
+    {
+      "support": "EXTERNAL",
+      "rule": "EW6",
+      "people": 19,
+      "r": 0.21746397300434034,
+      "MSE": 0.16933009824627523
+    },
+    {
+      "support": "EXTERNAL",
+      "rule": "ETW9",
+      "people": 19,
+      "r": 0.21273665604936717,
+      "MSE": 0.16982871178447906
+    },
+    {
+      "support": "HELDOUT",
+      "rule": "T3",
+      "people": 13,
+      "r": 0.1608944325108923,
+      "MSE": 0.280689218706736
+    },
+    {
+      "support": "HELDOUT",
+      "rule": "W3",
+      "people": 13,
+      "r": 0.16297126168034484,
+      "MSE": 0.2828085569641919
+    },
+    {
+      "support": "HELDOUT",
+      "rule": "E3",
+      "people": 13,
+      "r": 0.17522151639505118,
+      "MSE": 0.2812266265712113
+    },
+    {
+      "support": "HELDOUT",
+      "rule": "C6",
+      "people": 13,
+      "r": 0.17290225646310772,
+      "MSE": 0.28069900881177606
+    },
+    {
+      "support": "HELDOUT",
+      "rule": "ET6",
+      "people": 13,
+      "r": 0.18151482281008732,
+      "MSE": 0.2796519732154825
+    },
+    {
+      "support": "HELDOUT",
+      "rule": "EW6",
+      "people": 13,
+      "r": 0.18323676121766871,
+      "MSE": 0.2807440097340731
+    },
+    {
+      "support": "HELDOUT",
+      "rule": "ETW9",
+      "people": 13,
+      "r": 0.1843886278684919,
+      "MSE": 0.2799617294225764
+    }
+  ],
+  "NN": [
+    {
+      "support": "EXTERNAL",
+      "record": "sub-001_task-listening_run-01_eeg",
+      "subject": "sub-001",
+      "calls": 3,
+      "windows": 15,
+      "start": 0,
+      "stop": 9600,
+      "max_abs": 2.220446049250313e-16,
+      "identities": [
+        {
+          "seed": 1024,
+          "weight": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed1024/SELECTED.pt",
+          "weight_sha256": "7132e4a86da6f4a30fd20193c0dacb041ef8e2f9429500a3cdbfd22d31d5fb8a",
+          "affine_sha256": "e3843519a25189d45d557f03d0648a8d5e027d02f212c967a0c69c6eddb77a4d"
+        },
+        {
+          "seed": 2026,
+          "weight": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed2026/SELECTED.pt",
+          "weight_sha256": "3d9c7492772511091d2d3308399d51aa9e97ff981d51f5ceb189c2429dcbeb12",
+          "affine_sha256": "613049a51a015128d229b9e68451073c7872da49a1217d3fb33a1960135d18fa"
+        },
+        {
+          "seed": 31415,
+          "weight": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed31415/SELECTED.pt",
+          "weight_sha256": "9dd15bf94297ecd64057d408fecd81f1395fb593c3c50bd39927f9f26938c122",
+          "affine_sha256": "9945db514250b2448f56c7d9407802156ae20b32c69093d0f6048662c314f105"
+        }
+      ],
+      "raw_EEG_files": 1,
+      "CUDA_peak": 104857600
+    },
+    {
+      "support": "HELDOUT",
+      "record": "sub-072_ses-varyingStories09_task-listeningActive_run-06_eeg.bdf.gz",
+      "subject": "sub-072",
+      "calls": 3,
+      "windows": 24,
+      "start": 0,
+      "stop": 15360,
+      "max_abs": 2.220446049250313e-16,
+      "identities": [
+        {
+          "seed": 1024,
+          "weight": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed1024/SELECTED.pt",
+          "weight_sha256": "7132e4a86da6f4a30fd20193c0dacb041ef8e2f9429500a3cdbfd22d31d5fb8a",
+          "affine_sha256": "e3843519a25189d45d557f03d0648a8d5e027d02f212c967a0c69c6eddb77a4d"
+        },
+        {
+          "seed": 2026,
+          "weight": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed2026/SELECTED.pt",
+          "weight_sha256": "3d9c7492772511091d2d3308399d51aa9e97ff981d51f5ceb189c2429dcbeb12",
+          "affine_sha256": "613049a51a015128d229b9e68451073c7872da49a1217d3fb33a1960135d18fa"
+        },
+        {
+          "seed": 31415,
+          "weight": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed31415/SELECTED.pt",
+          "weight_sha256": "9dd15bf94297ecd64057d408fecd81f1395fb593c3c50bd39927f9f26938c122",
+          "affine_sha256": "9945db514250b2448f56c7d9407802156ae20b32c69093d0f6048662c314f105"
+        }
+      ],
+      "raw_EEG_files": 1,
+      "CUDA_peak": 186646528
+    }
+  ],
+  "new_optimizer": 0,
+  "new_calibration": 0,
+  "full_EEG_replay": false,
+  "production_functions_imported": false,
+  "original_target_files": 0,
+  "wall_seconds": 3.915588353993371,
+  "CPU_seconds": 4.288538349,
+  "RSS_peak": 1127071744
+}

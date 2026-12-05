@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "protocol_sha256": "022eb52c7fdd325d4eaf2c40e562b9352848d64e7679a2abe0c37901d7ee1d16",
+  "checks": 177769,
+  "max_abs": 3.219646771412954e-15,
+  "atol": 2e-12,
+  "rtol": 2e-11,
+  "rows": 11430,
+  "people_rows": 588,
+  "original_C_rows": 5715,
+  "cache_arrays": 268,
+  "input_bytes": 429301133,
+  "all_ten_scalar_tables": true,
+  "all_LOFO_missing_people": true,
+  "scope": "Complete old-cache waveform combinations and physical scores; no independent EEG-to-expert NN replay",
+  "NN": 0,
+  "fits": 0,
+  "optimizer_updates": 0,
+  "wall_seconds": 2.125194942113012,
+  "CPU_seconds": 2.288798835,
+  "RSS_peak": 70295552,
+  "results": [
+    {
+      "support": "CAL",
+      "rule": "C_1024",
+      "people": 49,
+      "r": 0.22597954690688374,
+      "MSE": 0.22633356941192911
+    },
+    {
+      "support": "CAL",
+      "rule": "C_2026",
+      "people": 49,
+      "r": 0.22828486696604,
+      "MSE": 0.22619110250200736
+    },
+    {
+      "support": "CAL",
+      "rule": "C_31415",
+      "people": 49,
+      "r": 0.22974324655312728,
+      "MSE": 0.22300408554001536
+    },
+    {
+      "support": "CAL",
+      "rule": "T3",
+      "people": 49,
+      "r": 0.22509441628333163,
+      "MSE": 0.22793882856362352
+    },
+    {
+      "support": "CAL",
+      "rule": "W3",
+      "people": 49,
+      "r": 0.22055262448457436,
+      "MSE": 0.22502339187557668
+    },
+    {
+      "support": "CAL",
+      "rule": "C6",
+      "people": 49,
+      "r": 0.2359700411464292,
+      "MSE": 0.22365256563821592
+    },
+    {
+      "support": "FULL",
+      "rule": "C_1024",
+      "people": 49,
+      "r": 0.23078592679292265,
+      "MSE": 0.24017389797030603
+    },
+    {
+      "support": "FULL",
+      "rule": "C_2026",
+      "people": 49,
+      "r": 0.23226203871078005,
+      "MSE": 0.23311603246366774
+    },
+    {
+      "support": "FULL",
+      "rule": "C_31415",
+      "people": 49,
+      "r": 0.23155301761003,
+      "MSE": 0.23406792604313642
+    },
+    {
+      "support": "FULL",
+      "rule": "T3",
+      "people": 49,
+      "r": 0.22877344816525919,
+      "MSE": 0.2392614284637845
+    },
+    {
+      "support": "FULL",
+      "rule": "W3",
+      "people": 49,
+      "r": 0.22607258373975608,
+      "MSE": 0.23528454120502007
+    },
+    {
+      "support": "FULL",
+      "rule": "C6",
+      "people": 49,
+      "r": 0.239610235007767,
+      "MSE": 0.23392153583648903
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "source_sha": "e3987ba638287c7ec88a1055ef10dfacfd96779a1d1910c9192f202bff430c81",
+  "runtime_verified": {
+    "pub_01_s03_ss07_personal_long_window.py": "23ed1f4de010c72a5ec11e7e9b64a7d17a49f8ebe86c411a40567680f45ff691",
+    "pub_01_s03_ss07_personal_long_window_core.py": "4f66ab3418f0bc547ce06e3aba3073f3eb726626b1897bf983ece0b942db21e4",
+    "pub_01_s03_ss07_personal_long_window_train.py": "d2bd4f7e18ec6fa92117751932e511cebe5856db954a0adfd70967bfc375e3db",
+    "pub_01_s03_ss07_personal_long_window_synthetic.py": "abf1afdd7298b8047c5df5d4c492c37f3bb956de2bfa68700a47bf9bc47881aa"
+  },
+  "pure_receipt": {
+    "passed": true,
+    "source_sha256": "e3987ba638287c7ec88a1055ef10dfacfd96779a1d1910c9192f202bff430c81",
+    "protocol_sha256": "606b72197c99d1b38b322948a5cc6dfd358d982ac154fc48de00f7bb2aaf4e0d",
+    "checks": [
+      "independent_score_exact_affine",
+      "constant_prediction",
+      "unequal_person_block_macro",
+      "nonfinite_rejection"
+    ],
+    "real_array_reads": 0,
+    "NN": 0,
+    "optimizer": 0,
+    "wall_seconds": 0.0005812749732285738
+  },
+  "frozen": {
+    "passed": true,
+    "pins": {
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_long_window_20261204/COORDINATOR_AUDIT_V01.py": "e3987ba638287c7ec88a1055ef10dfacfd96779a1d1910c9192f202bff430c81",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_long_window_20261204/PROTOCOL_V01.json": "606b72197c99d1b38b322948a5cc6dfd358d982ac154fc48de00f7bb2aaf4e0d",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_long_window_20261204/input_v01/pub_01_s03_ss07_personal_long_window.py": "23ed1f4de010c72a5ec11e7e9b64a7d17a49f8ebe86c411a40567680f45ff691",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_long_window_20261204/input_v01/pub_01_s03_ss07_personal_long_window_core.py": "4f66ab3418f0bc547ce06e3aba3073f3eb726626b1897bf983ece0b942db21e4",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_long_window_20261204/input_v01/pub_01_s03_ss07_personal_long_window_train.py": "d2bd4f7e18ec6fa92117751932e511cebe5856db954a0adfd70967bfc375e3db",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_long_window_20261204/input_v01/pub_01_s03_ss07_personal_long_window_synthetic.py": "abf1afdd7298b8047c5df5d4c492c37f3bb956de2bfa68700a47bf9bc47881aa",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/input_v01/pub_01_s03_ss07_long_window_joint.py": "c6f274c7b5224153e50cadec715f7c9202284d036cf6919082a3c9fc4fb6d683",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/input_v01/pub_01_s03_ss07_long_window_model.py": "54e7b1197d101bedb3d7fac8a19cf44589a61db2d0c64b7c0a2c57ca9102371b",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/input_v01/pub_01_s03_ss07_long_window_data.py": "6bc40806e2b3be36f62bc3b77c820d68214bb3d377f54a8735897b723f5a81df",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_long_window_20261204/COORDINATOR_DECISION.md": "74dff39d5e41d991bbe4932e5e79ed6420cdec91cac06ceeb1aebd9aaa9bd99f",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_long_window_20261204/COORDINATOR_GEOMETRY.json": "c54fc7ac075042337aeb67201a5b4c898bc6deaf057f071358c5a473fe2b73a6",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_long_window_20261204/COORDINATOR_AUDIT_PLAN.md": "203d2a49936af5b6473973a1d3501d0812514659dbf5b32ab99c5a4fce60d51d",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/INPUTS.json": "f433f21f7652dc4953c2de1950db05b09ae88baa4519f7a4f1238287e801f70c",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/PROTOCOL_V01.json": "d28106a1181b946c48205818ce574597d41211134066b3fc928850d794a2e28b",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/FORMAL_BINDING.json": "60420e21630c59ed262c4caf212060d3ecbe953417030db818407288c24114de",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/COMPLETED.json": "47bb7c8a4447a656b4c715eada1f5bece1a45360ebe244ac370bf7e68b7bb2ec",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/FEATURE_MANIFEST.json": "9dbe0836de2d524c9089facda28431e14e7a12bc78ddca403bc961251bfb5d0c",
+      "/home/fanyu/auditory_simulation_m6a/pub_01/s03_incremental_continuity_20261101/block_eligibility/val.json": "c655eda48e136de39c686bcedd04049d4bfc4414bfd201d38119aea36f869c22",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed1024/COMPLETED.json": "4de65456edfb233d5779f1915ab8173d6ae3c7642be1857581041386faa2ad1b",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed1024/EXIT.json": "d5d5ce072b027c995a462053297e97c14e967e0839ec21e6c3226bbe55135f3c",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed1024/SELECTED_CACHE.json": "c9db06fd85440d4bfa0b8ccd13ac9ff0da046e44e0a582391a91c4ddfa187314",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed1024/CALIBRATION_STATUS.json": "ff0042d90c50098601dd3c94b128f0f51360a3d400657380c5877474762db806",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed1024/SELECTED_METRICS.json": "03edc3de66d53cacb6c024b2d8508dba5ba1c1e59461c40714d512ae52fabc5c",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed1024/CALIBRATED_SELECTED_METRICS.json": "dec525bc42504b0cfd83d421989d07767fd417b6c20c8395b5b4119ebc8b6506",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed2026/COMPLETED.json": "275a37d4119489829044d58ae8e1e2cedc4c6fe94eaa8f68886af98062516616",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed2026/EXIT.json": "7102bbcfa7fd4074d90782dfaa2937870375898382e398390c13dc1ef54cff5c",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed2026/SELECTED_CACHE.json": "60c2e6ea3dc54ac6e489b84c567cb751cfb38805ba2ea819a98a4c2a60c49ab2",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed2026/CALIBRATION_STATUS.json": "49ed6ac6d55e7d12779454e45b08e69b5393eeb88bf596187ee1f3dae9e1c178",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed2026/SELECTED_METRICS.json": "5982c7edb2876caa20f561c4c694fed2e6bbc01d4fcb206760185df74aa2e386",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed2026/CALIBRATED_SELECTED_METRICS.json": "5ce56b10c07695f89636e832b4f641b7dae776c405401d469429041022fbb13b",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed31415/COMPLETED.json": "9f47c12ba9b3935bdc8e008e46239a12f269b82366301383831c7e3d18da7bd8",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed31415/EXIT.json": "f3226accb0ae502df65aeccdd259e516d015871ebd28ed01f72ab5a1d84efc56",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed31415/SELECTED_CACHE.json": "b6c1b154a6e2a715e886022f32758f387c54f78df1c1b80eeeec9e7610b3d298",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed31415/CALIBRATION_STATUS.json": "8330c942ef396aac1b80f915d9fb03815bf57ab2f1dd9d3988dd4292c5593f85",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed31415/SELECTED_METRICS.json": "f34133567217e662caccd874620cb9f455ec89c86a3f7c9640d6eabdd685847e",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/fits/L_E_seed31415/CALIBRATED_SELECTED_METRICS.json": "e14a32d6b452786c6faceb412b14c8a0fe64e3933c81ef8c297bbd397d344d93"
+    },
+    "NN_subject": "sub-001",
+    "NN_seed": [
+      1024,
+      2026,
+      31415
+    ],
+    "NN_states": [
+      "SELECTED",
+      "FINAL"
+    ],
+    "max_NN_calls": 6,
+    "max_input_windows": 48,
+    "score_tolerance": {
+      "atol": 1e-10,
+      "rtol": 1e-10
+    },
+    "NN_tolerance": {
+      "atol": 1e-05,
+      "rtol": 1e-05
+    },
+    "baseline_absolute": 1e-12,
+    "new_optimizer": 0,
+    "new_calibration": 0,
+    "CPU": 4,
+    "RSS": 4294967296,
+    "CUDA": 4294967296,
+    "wall_cap": 600,
+    "root_cap": 67108864
+  },
+  "production_synthetic": {
+    "passed": true,
+    "protocol_sha256": "606b72197c99d1b38b322948a5cc6dfd358d982ac154fc48de00f7bb2aaf4e0d",
+    "source_sha256": "abf1afdd7298b8047c5df5d4c492c37f3bb956de2bfa68700a47bf9bc47881aa",
+    "checks": [
+      "actual subject/grid/record boundary/permutation/dropout identity",
+      "minus1/earliest tie/pat5/end-of-executed-epoch",
+      "true-tail/full prefix/three-head coordinates with float64 toy reference",
+      "hand-derived3839point raw/fixed MSE/Pearson; wrong record cache rejected",
+      "two-bank/current atomic reference boundary/fsync-replace and exact copy"
+    ],
+    "baseline_handcheck_max_abs": 0.0,
+    "real_signals_read": 0,
+    "real_NN_calls": 0,
+    "optimizer_updates": 0,
+    "real_calibration_fits": 0,
+    "CUDA_visible": "",
+    "wall_seconds": 0.4083476150408387
+  },
+  "production_exit": {
+    "exit_code": 0,
+    "true_Popen_wait": true,
+    "PID": 3671877,
+    "wall_seconds": 1.751345955999568
+  },
+  "settings": {
+    "parameters": 628131,
+    "window": 1920,
+    "hop": 960,
+    "batch": 8,
+    "epochs_cap": 21,
+    "patience": 5,
+    "initial_candidate": -1,
+    "lr": 3e-05,
+    "wd": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "clip5": true,
+    "scheduler": "D44 ReduceLROnPlateau max/.5/pat2/threshold0abs/min1e-7/eps1e-8, step(baseline_r) once then aftereachVAL",
+    "shuffle": "SeedSequence([seed,45,actual_integer_subject_id,epoch]); dropout SeedSequence(same+[1]).uint32 independent of queue",
+    "selection": "Earliest strict person block-mean fused r with -1; tie keeps earlier; 5 full non-improving epochs or21",
+    "validation": "Same original true-tail1920; exact raw3head; original fixed TRAIN affine fused only; no RNG consumed",
+    "FP32": true,
+    "AMP": false,
+    "TF32": false
+  },
+  "VAL_upper": {
+    "records": 3087,
+    "windows": 98280,
+    "calls": 13356,
+    "input_points": 188697600
+  },
+  "forecast": 6413993376
+}

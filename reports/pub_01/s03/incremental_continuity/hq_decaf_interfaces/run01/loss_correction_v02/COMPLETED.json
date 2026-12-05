@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "source_files": {
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_strong_20261202/input_v02/pub_01_s03_ss07_hq_decaf_data.py": "15c08dfc5ff3ff0ff70dc4ce45292a5c503555d496fa0764b9bff1428e33e7f4",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_strong_20261202/input_v02/pub_01_s03_ss07_hq_decaf_checks.py": "fe5b40aa9ad94c0e034d99df6eb2a8a01d95b4307314ae473bd6e1e34a59e9ab",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_strong_20261202/input_v02/pub_01_s03_ss07_hq_decaf_engineering.py": "ac02dfb826160d0c2f4c2bac36298f5efb9f6a7ebfe7a2fe90a5489a5b05fcce",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_strong_20261202/input_v02/pub_01_s03_ss07_hq_decaf_model.py": "d58adefc4d13f839b3cbd5cae6825c63aea270f25189be240b508e40dcc7f55c",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_strong_20261202/input_v02/pub_01_s03_ss07_hq_decaf.py": "25a479055f9ac049be4f82c857a919d11d3e2523cb388c3aef7ec38e4e8fd9ea"
+  },
+  "DECAF_author_loss_cases": [
+    {
+      "case": "normal",
+      "loss_abs": 0.0,
+      "gradient_abs": 5.820766091346741e-11,
+      "max_gradient": 0.0059374477714300156
+    },
+    {
+      "case": "constant_prediction",
+      "loss_abs": 0.0,
+      "gradient_abs": 0.0,
+      "max_gradient": 1003.903564453125
+    },
+    {
+      "case": "constant_target",
+      "loss_abs": 0.0,
+      "gradient_abs": 0.0,
+      "max_gradient": 0.0004464286030270159
+    },
+    {
+      "case": "both_constant",
+      "loss_abs": 0.0,
+      "gradient_abs": 0.0,
+      "max_gradient": 0.0
+    }
+  ],
+  "HQ_zero_norm_gradient_finite": true,
+  "HQ_zero_norm_max_gradient": 1569185.125,
+  "HQ_zero_norm_rule": "finite limiting numerator gradient, not author sqrt0 autograd equivalence",
+  "synthetic_inference_timing": [
+    {
+      "role": "HQ",
+      "synthetic_B64_eval_seconds": [
+        0.19079948496073484,
+        0.025141241028904915,
+        0.028169635916128755,
+        0.030746711883693933
+      ],
+      "real_VAL_reads": 0
+    },
+    {
+      "role": "DECAF_EEG",
+      "synthetic_B64_eval_seconds": [
+        0.020297653041779995,
+        0.015252846060320735,
+        0.015935464994981885,
+        0.01740080607123673
+      ],
+      "real_VAL_reads": 0
+    },
+    {
+      "role": "DECAF_FULL",
+      "synthetic_B64_eval_seconds": [
+        0.0348237119615078,
+        0.016755098942667246,
+        0.016336951171979308,
+        0.016592676052823663
+      ],
+      "real_VAL_reads": 0
+    }
+  ],
+  "TRAIN_optimizer_updates": 0,
+  "VAL_performance_pilot": false,
+  "scientific_array_reads": 0
+}

@@ -1,0 +1,123 @@
+{
+  "passed": true,
+  "scope": "Two synthetic records; independent complete native-grid Hann reference",
+  "sources": {
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_physical_check.py": "022df746c86115040866dc530116cd07587fca9dc40b832413ce2a23b0d4c040",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_core.py": "0d07c2fa1c7857aadf4d02f35403032a09e1f1a4770aca1e1c358f17ec1b4be9"
+  },
+  "cases": [
+    {
+      "batch": 8,
+      "step": 0,
+      "record_count": 1,
+      "physical_spans": 8,
+      "undefined_target_points": 1,
+      "maximum_output_error": 4.440892098500626e-16,
+      "maximum_analytic_parameter_gradient_error": 2.7755575615628914e-17,
+      "loss_error": 1.1102230246251565e-16,
+      "cost": {
+        "physical512_spans": 8,
+        "nominal_target_points": 4096,
+        "valid_target_points": 4095,
+        "native192_windows": 6,
+        "native192_input_sample_times": 1152,
+        "native_forward_batches": 1
+      }
+    },
+    {
+      "batch": 8,
+      "step": 10,
+      "record_count": 2,
+      "physical_spans": 8,
+      "undefined_target_points": 358,
+      "maximum_output_error": 3.3306690738754696e-16,
+      "maximum_analytic_parameter_gradient_error": 3.469446951953614e-17,
+      "loss_error": 0.0,
+      "cost": {
+        "physical512_spans": 8,
+        "nominal_target_points": 4096,
+        "valid_target_points": 3738,
+        "native192_windows": 11,
+        "native192_input_sample_times": 2112,
+        "native_forward_batches": 1
+      }
+    },
+    {
+      "batch": 8,
+      "step": 24,
+      "record_count": 1,
+      "physical_spans": 6,
+      "undefined_target_points": 48,
+      "maximum_output_error": 2.220446049250313e-16,
+      "maximum_analytic_parameter_gradient_error": 1.1102230246251565e-16,
+      "loss_error": 0.0,
+      "cost": {
+        "physical512_spans": 6,
+        "nominal_target_points": 3072,
+        "valid_target_points": 3024,
+        "native192_windows": 6,
+        "native192_input_sample_times": 1152,
+        "native_forward_batches": 1
+      }
+    },
+    {
+      "batch": 64,
+      "step": 0,
+      "record_count": 1,
+      "physical_spans": 64,
+      "undefined_target_points": 1,
+      "maximum_output_error": 4.440892098500626e-16,
+      "maximum_analytic_parameter_gradient_error": 1.1102230246251565e-16,
+      "loss_error": 5.551115123125783e-17,
+      "cost": {
+        "physical512_spans": 64,
+        "nominal_target_points": 32768,
+        "valid_target_points": 32767,
+        "native192_windows": 9,
+        "native192_input_sample_times": 1728,
+        "native_forward_batches": 1
+      }
+    },
+    {
+      "batch": 64,
+      "step": 1,
+      "record_count": 2,
+      "physical_spans": 64,
+      "undefined_target_points": 433,
+      "maximum_output_error": 3.3306690738754696e-16,
+      "maximum_analytic_parameter_gradient_error": 1.3877787807814457e-17,
+      "loss_error": 0.0,
+      "cost": {
+        "physical512_spans": 64,
+        "nominal_target_points": 32768,
+        "valid_target_points": 32335,
+        "native192_windows": 14,
+        "native192_input_sample_times": 2688,
+        "native_forward_batches": 1
+      }
+    },
+    {
+      "batch": 64,
+      "step": 3,
+      "record_count": 1,
+      "physical_spans": 6,
+      "undefined_target_points": 48,
+      "maximum_output_error": 2.220446049250313e-16,
+      "maximum_analytic_parameter_gradient_error": 1.1102230246251565e-16,
+      "loss_error": 0.0,
+      "cost": {
+        "physical512_spans": 6,
+        "nominal_target_points": 3072,
+        "valid_target_points": 3024,
+        "native192_windows": 6,
+        "native192_input_sample_times": 1152,
+        "native_forward_batches": 1
+      }
+    }
+  ],
+  "actual_signal_or_weight_reads": 0,
+  "actual_NN_windows": 0,
+  "optimizer_updates": 0,
+  "CPU_threads": 1,
+  "wall_seconds": 0.058142219961155206
+}

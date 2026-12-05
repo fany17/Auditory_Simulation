@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "source_sha256": "496b628d89cea458f1fd573cc04f2dbbd81e312bc50bc4a64944005041cbe39d",
+  "scope": "Invented numeric checks and actual early-completion refusal only; not a completed D35 audit",
+  "checks": [
+    {
+      "mode": "--synthetic",
+      "PID": 3461032,
+      "exit_code": 0,
+      "true_Popen_wait": true,
+      "wall_seconds": 0.09437073185108602,
+      "result": {
+        "passed": true,
+        "scope": "Invented numeric/mask/selection checks; scheduler terminal arithmetic fixtures, not a production replay",
+        "checks": 60,
+        "expected_rejections": 2,
+        "max_scalar_difference": 0.0,
+        "real_array_reads": 0,
+        "checkpoint_reads": 0,
+        "NN": 0,
+        "optimizer_updates": 0
+      },
+      "stderr": ""
+    },
+    {
+      "mode": "--check-completion",
+      "PID": 3461036,
+      "exit_code": 0,
+      "true_Popen_wait": true,
+      "wall_seconds": 0.032296250108629465,
+      "result": {
+        "ready": false,
+        "details": {
+          "missing_root_files": [
+            "COMPLETED.json",
+            "EXIT.json",
+            "SUPERVISOR_EXIT.json"
+          ]
+        },
+        "scientific_payload_imported": false,
+        "NN": 0,
+        "optimizer_updates": 0
+      },
+      "stderr": ""
+    }
+  ],
+  "real_ARRAY_reads": 0,
+  "checkpoint_reads": 0,
+  "NN": 0,
+  "optimizer_updates": 0,
+  "final_audit_run": false,
+  "final_audit_output_exists": false
+}

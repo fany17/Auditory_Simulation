@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "seed": 2026,
+  "subject": "sub-066",
+  "epochs": 5,
+  "updates": 32045,
+  "selected_epoch": -1,
+  "selected_prefix_updates": 0,
+  "initial_r": 0.17460556764094612,
+  "initial_MSE": 0.4534137428281574,
+  "selected_r": 0.17460556764094612,
+  "selected_MSE": 0.4534137428281574,
+  "delta_r": 0.0,
+  "delta_MSE": 0.0,
+  "training": {
+    "physical512_spans": 256360,
+    "nominal_target_points": 131256320,
+    "valid_target_points": 131248570,
+    "native320_windows": 87530,
+    "native320_input_sample_times": 28009600,
+    "native_forward_calls": 32045,
+    "tail320_windows": 80
+  },
+  "validation": {
+    "native_forward_calls": 24,
+    "native320_windows": 1164,
+    "native320_input_sample_times": 372480
+  },
+  "wall_seconds": 1456.955948170973,
+  "CPU_seconds": 1329.0382309410002,
+  "CUDA_peak_allocated": 511339520,
+  "CUDA_peak_reserved": 765460480,
+  "RSS_peak": 1940107264,
+  "process": {
+    "PID": 3497964,
+    "UID": 1012,
+    "startticks": 150656286
+  },
+  "protocol_sha256": "55440da976644bd267d653e3b5a0e2efa66bbd66aaae66707705a79b735890e3",
+  "selected_checkpoint_sha256": "41004feb20f654ea2433bcf021e95f4cf877a61a9355015625fdabacb1b1ce1a",
+  "selected_cache_sha256": "3bb0e2dd69f6295a76ef4ea757725ace93e070cb16b685522b5b56313fee1d0c",
+  "CURRENT_bytes": 133363465,
+  "SELECTED_bytes": 44420275,
+  "selected_cache_bytes": 496914,
+  "initial_replay": {
+    "prediction_max_abs": 0.0,
+    "block_max_abs": {
+      "r": 0.0,
+      "MSE": 0.0
+    }
+  },
+  "actual_record_reads": [
+    "sub-066_ses-varyingStories08_task-listeningActive_run-01_eeg.bdf.gz",
+    "sub-066_ses-varyingStories08_task-listeningActive_run-02_eeg.bdf.gz",
+    "sub-066_ses-varyingStories08_task-listeningActive_run-03_eeg.bdf.gz",
+    "sub-066_ses-varyingStories08_task-listeningActive_run-04_eeg.bdf.gz",
+    "sub-066_ses-varyingStories08_task-listeningActive_run-09_eeg.bdf.gz",
+    "sub-066_ses-varyingStories08_task-listeningActive_run-08_eeg.bdf.gz"
+  ],
+  "source_dtypes": {
+    "sub-066_ses-varyingStories08_task-listeningActive_run-01_eeg.bdf.gz": {
+      "EEG": "float64",
+      "target": "float64"
+    },
+    "sub-066_ses-varyingStories08_task-listeningActive_run-02_eeg.bdf.gz": {
+      "EEG": "float64",
+      "target": "float64"
+    },
+    "sub-066_ses-varyingStories08_task-listeningActive_run-03_eeg.bdf.gz": {
+      "EEG": "float64",
+      "target": "float64"
+    },
+    "sub-066_ses-varyingStories08_task-listeningActive_run-04_eeg.bdf.gz": {
+      "EEG": "float64",
+      "target": "float64"
+    },
+    "sub-066_ses-varyingStories08_task-listeningActive_run-09_eeg.bdf.gz": {
+      "EEG": "float64",
+      "target": "float64"
+    },
+    "sub-066_ses-varyingStories08_task-listeningActive_run-08_eeg.bdf.gz": {
+      "EEG": "float64",
+      "target": "float64"
+    }
+  },
+  "resume_allowed": false,
+  "personal_or_VAL_scale_fits": 0,
+  "old_test_or_external_reads": 0,
+  "engineering_initializer_reused": false
+}

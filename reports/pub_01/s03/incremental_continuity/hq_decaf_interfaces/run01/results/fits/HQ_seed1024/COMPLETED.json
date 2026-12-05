@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "role": "HQ",
+  "seed": 1024,
+  "epochs": 1000,
+  "updates": 6000,
+  "selected_epoch": 1000,
+  "rules": {
+    "original": {
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "r": 0.18280089990299955,
+      "MSE": 0.2415335019106469,
+      "uncalibrated_numeric_MSE": 0.2638845694929564,
+      "no_warmup_r": 0.1831905483649859,
+      "no_warmup_MSE": 0.24126564445678994,
+      "native_person_macro_r": 0.18033429347104907
+    }
+  },
+  "selected_uncalibrated": {
+    "people": 49,
+    "blocks": 752,
+    "valid_points": 2887631,
+    "r": 0.18280089990299955,
+    "MSE": 0.2638845694929564,
+    "uncalibrated_numeric_MSE": 0.2638845694929564,
+    "no_warmup_r": 0.18319054836498597,
+    "no_warmup_MSE": 0.2635797477838915
+  },
+  "last_uncalibrated": {
+    "people": 49,
+    "blocks": 752,
+    "valid_points": 2887631,
+    "r": 0.18280089990299955,
+    "MSE": 0.2638845694929564,
+    "uncalibrated_numeric_MSE": 0.2638845694929564,
+    "no_warmup_r": 0.18319054836498597,
+    "no_warmup_MSE": 0.2635797477838915
+  },
+  "prediction_counts": {
+    "EEG_calls": 17643,
+    "EEG_windows": 989933,
+    "EEG_time_points": 316778560,
+    "forecaster_calls": 0,
+    "forecaster_windows": 0,
+    "dynamic_gate_calls": 0,
+    "dynamic_gate_windows": 0
+  },
+  "training_counts": {
+    "EEG_calls": 6000,
+    "EEG_windows": 384000,
+    "EEG_time_points": 122880000,
+    "supervised_current_target_points": 122880000,
+    "teacher_raw_minmax_target_points": 0,
+    "teacher_context_target_points": 0,
+    "forecaster_calls": 0,
+    "forecaster_windows": 0,
+    "dynamic_gate_calls": 0,
+    "dynamic_gate_windows": 0
+  },
+  "closed_form_calibrations": 1,
+  "wall_seconds": 1595.441966857994,
+  "CPU_seconds": 1307.435891171,
+  "peak_RSS": 16060506112,
+  "CUDA_peak_allocated": 2842576384,
+  "CUDA_peak_reserved": 2973761536,
+  "TRAIN_read_records": 426,
+  "VAL_read_records": 49,
+  "seen_TRAIN_records": 426,
+  "old_test_or_external_reads": 0,
+  "protocol_sha256": "a765b234314ed542cfada690c5b162f3ce50ea9252d646e451bb73b64b6bafc6",
+  "resume_allowed": false
+}

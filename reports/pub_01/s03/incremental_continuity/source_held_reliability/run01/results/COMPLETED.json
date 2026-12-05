@@ -1,0 +1,862 @@
+{
+  "passed": true,
+  "process": {
+    "pid": 3418796,
+    "uid": 1012,
+    "startticks": 146485313,
+    "affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9"
+  },
+  "protocol_sha256": "504c963102480c46e73369b08b62810ac9cf71b8f31b3e95d427d5f684a804c2",
+  "new_expert_fits": 297,
+  "expert_updates": 16936359,
+  "gate_fits": 18,
+  "counts": {
+    "CAL_EEG_reads": 85,
+    "CAL_target_reads": 85,
+    "CAL_T_calls": 2478,
+    "CAL_T_input_windows": 158592,
+    "CAL_T_retained_windows": 143241,
+    "CAL_W_calls": 3480,
+    "CAL_W_input_sample_times": 14587656,
+    "CAL_T_model_records": 255,
+    "CAL_W_model_records": 255,
+    "gate_updates": 12600,
+    "VAL_EEG_reads": 49,
+    "VAL_target_reads": 49,
+    "VAL_T_calls": 1572,
+    "VAL_T_input_windows": 100524,
+    "VAL_T_retained_windows": 91500,
+    "VAL_W_calls": 2256,
+    "VAL_W_input_sample_times": 9328167,
+    "VAL_T_model_records": 147,
+    "VAL_W_model_records": 147
+  },
+  "rules": [
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 1024,
+      "arm": "T",
+      "people": 49,
+      "r": 0.21255672836424586,
+      "MSE": 0.2465712818137137
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 1024,
+      "arm": "W",
+      "people": 49,
+      "r": 0.2174415109341215,
+      "MSE": 0.24362994962292614
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 1024,
+      "arm": "C",
+      "people": 49,
+      "r": 0.23078592679292265,
+      "MSE": 0.24017389797030603
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 1024,
+      "arm": "TT",
+      "people": 49,
+      "r": 0.2243739206172427,
+      "MSE": 0.24086720733365666
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 1024,
+      "arm": "WW",
+      "people": 49,
+      "r": 0.22422611220978805,
+      "MSE": 0.23729713882885284
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 1024,
+      "arm": "K",
+      "people": 49,
+      "r": 0.2308817969274622,
+      "MSE": 0.24014443671070648
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 1024,
+      "arm": "I",
+      "people": 49,
+      "r": 0.23081769550276549,
+      "MSE": 0.24027517604664592
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 1024,
+      "arm": "H",
+      "people": 49,
+      "r": 0.23079895603129658,
+      "MSE": 0.24023089933091896
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 1024,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.23088018848093342,
+      "MSE": 0.2401449335759741
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.23078179744739927,
+      "MSE": 0.24017334952963637
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 1024,
+      "arm": "K",
+      "people": 49,
+      "r": 0.23069961104186787,
+      "MSE": 0.24020024157767755
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 1024,
+      "arm": "I",
+      "people": 49,
+      "r": 0.230485675094497,
+      "MSE": 0.24041023156559427
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 1024,
+      "arm": "H",
+      "people": 49,
+      "r": 0.23049201605892267,
+      "MSE": 0.2404063202021414
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 1024,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.23069873120679926,
+      "MSE": 0.24020050951488445
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.230538050725539,
+      "MSE": 0.24038585570240292
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 2026,
+      "arm": "T",
+      "people": 49,
+      "r": 0.21550576458033216,
+      "MSE": 0.2410759249785061
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 2026,
+      "arm": "W",
+      "people": 49,
+      "r": 0.21761696365455158,
+      "MSE": 0.23489302898815284
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 2026,
+      "arm": "C",
+      "people": 49,
+      "r": 0.23226203871078005,
+      "MSE": 0.23311603246366774
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 2026,
+      "arm": "TT",
+      "people": 49,
+      "r": 0.22582786290244672,
+      "MSE": 0.2386478673243906
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 2026,
+      "arm": "WW",
+      "people": 49,
+      "r": 0.22309319917332715,
+      "MSE": 0.23351096021208634
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 2026,
+      "arm": "K",
+      "people": 49,
+      "r": 0.23234269030009605,
+      "MSE": 0.23303223413863683
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 2026,
+      "arm": "I",
+      "people": 49,
+      "r": 0.23227639137921158,
+      "MSE": 0.23317957172818427
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 2026,
+      "arm": "H",
+      "people": 49,
+      "r": 0.232196616940862,
+      "MSE": 0.23312425840502404
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 2026,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.23233938146578556,
+      "MSE": 0.23303613382069036
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.23216897990372293,
+      "MSE": 0.23306249979800575
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 2026,
+      "arm": "K",
+      "people": 49,
+      "r": 0.23215433097061827,
+      "MSE": 0.23320810767265726
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 2026,
+      "arm": "I",
+      "people": 49,
+      "r": 0.23193719333140578,
+      "MSE": 0.23341760576652923
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 2026,
+      "arm": "H",
+      "people": 49,
+      "r": 0.2320179345645287,
+      "MSE": 0.2333074152234878
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 2026,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.2321556950948126,
+      "MSE": 0.23320702389267145
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.2320820129295594,
+      "MSE": 0.2332465721063507
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 31415,
+      "arm": "T",
+      "people": 49,
+      "r": 0.2143592912450944,
+      "MSE": 0.2426221236708511
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 31415,
+      "arm": "W",
+      "people": 49,
+      "r": 0.21469937066315706,
+      "MSE": 0.2359130176278497
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 31415,
+      "arm": "C",
+      "people": 49,
+      "r": 0.23155301761003005,
+      "MSE": 0.2340679260431364
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 31415,
+      "arm": "TT",
+      "people": 49,
+      "r": 0.22395895123213996,
+      "MSE": 0.24139047200123553
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": 31415,
+      "arm": "WW",
+      "people": 49,
+      "r": 0.22331782377089576,
+      "MSE": 0.23719111773008816
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 31415,
+      "arm": "K",
+      "people": 49,
+      "r": 0.23156285910734722,
+      "MSE": 0.23405904140542952
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 31415,
+      "arm": "I",
+      "people": 49,
+      "r": 0.23156823842930865,
+      "MSE": 0.23408032329037515
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 31415,
+      "arm": "H",
+      "people": 49,
+      "r": 0.23163879292732034,
+      "MSE": 0.2340048822301256
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 31415,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.23156371434514525,
+      "MSE": 0.23405826222981294
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.23164948073407543,
+      "MSE": 0.23405374608578586
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 31415,
+      "arm": "K",
+      "people": 49,
+      "r": 0.23141785603331125,
+      "MSE": 0.2341787969737987
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 31415,
+      "arm": "I",
+      "people": 49,
+      "r": 0.23124739199235927,
+      "MSE": 0.234459839860245
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 31415,
+      "arm": "H",
+      "people": 49,
+      "r": 0.23126136447797246,
+      "MSE": 0.23432591247136117
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 31415,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.23141902673915737,
+      "MSE": 0.23417790373533795
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.23131861625716033,
+      "MSE": 0.23426537951724802
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 1024,
+      "arm": "T",
+      "people": 49,
+      "r": 0.2015558643406417,
+      "MSE": 0.23606945838229446
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 1024,
+      "arm": "W",
+      "people": 49,
+      "r": 0.20336313525108904,
+      "MSE": 0.23103787155233227
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 1024,
+      "arm": "C",
+      "people": 49,
+      "r": 0.21912335302075142,
+      "MSE": 0.22903247344917843
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 1024,
+      "arm": "TT",
+      "people": 49,
+      "r": 0.21397470564469018,
+      "MSE": 0.23239571193346956
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 1024,
+      "arm": "WW",
+      "people": 49,
+      "r": 0.20899723514837176,
+      "MSE": 0.22948377235729617
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 1024,
+      "arm": "K",
+      "people": 49,
+      "r": 0.2192138113982127,
+      "MSE": 0.22898025374412637
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 1024,
+      "arm": "I",
+      "people": 49,
+      "r": 0.2191596615866445,
+      "MSE": 0.22904560745285982
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 1024,
+      "arm": "H",
+      "people": 49,
+      "r": 0.21918858296224586,
+      "MSE": 0.22899939505114272
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 1024,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.21921231225281906,
+      "MSE": 0.22898116964373352
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.21916802389481949,
+      "MSE": 0.22899973710166485
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 1024,
+      "arm": "K",
+      "people": 49,
+      "r": 0.21904051287828377,
+      "MSE": 0.2290764156818375
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 1024,
+      "arm": "I",
+      "people": 49,
+      "r": 0.21886859038246412,
+      "MSE": 0.22921959527313782
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 1024,
+      "arm": "H",
+      "people": 49,
+      "r": 0.21901367605724434,
+      "MSE": 0.22911278597919305
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 1024,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.21903966346561105,
+      "MSE": 0.22907685226658986
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 1024,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.21900498715642394,
+      "MSE": 0.22912319125149205
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 2026,
+      "arm": "T",
+      "people": 49,
+      "r": 0.20447722410467217,
+      "MSE": 0.23510742885992572
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 2026,
+      "arm": "W",
+      "people": 49,
+      "r": 0.2029061303327101,
+      "MSE": 0.23040602108444147
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 2026,
+      "arm": "C",
+      "people": 49,
+      "r": 0.2202020921606798,
+      "MSE": 0.22858831968357834
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 2026,
+      "arm": "TT",
+      "people": 49,
+      "r": 0.21331932552496916,
+      "MSE": 0.23132269056247431
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 2026,
+      "arm": "WW",
+      "people": 49,
+      "r": 0.20910496169833637,
+      "MSE": 0.2292362595142486
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 2026,
+      "arm": "K",
+      "people": 49,
+      "r": 0.22026558580494476,
+      "MSE": 0.22852497591193394
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 2026,
+      "arm": "I",
+      "people": 49,
+      "r": 0.22020641170051805,
+      "MSE": 0.2285899718089611
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 2026,
+      "arm": "H",
+      "people": 49,
+      "r": 0.22011877452079195,
+      "MSE": 0.22857488075348373
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 2026,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.22026317755960015,
+      "MSE": 0.22852790549540364
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.22011316412896428,
+      "MSE": 0.22858045493089574
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 2026,
+      "arm": "K",
+      "people": 49,
+      "r": 0.22010896707273753,
+      "MSE": 0.22865871170783086
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 2026,
+      "arm": "I",
+      "people": 49,
+      "r": 0.21998713870375902,
+      "MSE": 0.2287729667378078
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 2026,
+      "arm": "H",
+      "people": 49,
+      "r": 0.22003633957113355,
+      "MSE": 0.22869073868430037
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 2026,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.22011018040095243,
+      "MSE": 0.22865787910237204
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 2026,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.2200612877363619,
+      "MSE": 0.2286766674537542
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 31415,
+      "arm": "T",
+      "people": 49,
+      "r": 0.20129297313763006,
+      "MSE": 0.23325907463209986
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 31415,
+      "arm": "W",
+      "people": 49,
+      "r": 0.20420599827057365,
+      "MSE": 0.2303048712593068
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 31415,
+      "arm": "C",
+      "people": 49,
+      "r": 0.21881386112242684,
+      "MSE": 0.22795043447459876
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 31415,
+      "arm": "TT",
+      "people": 49,
+      "r": 0.2124349584961649,
+      "MSE": 0.23151425077687954
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": 31415,
+      "arm": "WW",
+      "people": 49,
+      "r": 0.20950776744049607,
+      "MSE": 0.22944200434347978
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 31415,
+      "arm": "K",
+      "people": 49,
+      "r": 0.21882533423430398,
+      "MSE": 0.22794653323134761
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 31415,
+      "arm": "I",
+      "people": 49,
+      "r": 0.21883715394355466,
+      "MSE": 0.22794562116075476
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 31415,
+      "arm": "H",
+      "people": 49,
+      "r": 0.21889459244667314,
+      "MSE": 0.22790946939686071
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 31415,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.21882633297556314,
+      "MSE": 0.22794619214521508
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.21892280453106136,
+      "MSE": 0.22790050683864177
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 31415,
+      "arm": "K",
+      "people": 49,
+      "r": 0.21865900510860828,
+      "MSE": 0.22800078516663974
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 31415,
+      "arm": "I",
+      "people": 49,
+      "r": 0.21844391912317615,
+      "MSE": 0.22812942290227858
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 31415,
+      "arm": "H",
+      "people": 49,
+      "r": 0.21851573451264406,
+      "MSE": 0.22807873135353307
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 31415,
+      "arm": "H0",
+      "people": 49,
+      "r": 0.21866032993587933,
+      "MSE": 0.22800036835770288
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": 31415,
+      "arm": "H_PERSONAL",
+      "people": 49,
+      "r": 0.21858497274846458,
+      "MSE": 0.22804968399983905
+    }
+  ],
+  "old_FULL_control_max_difference": 0.0,
+  "elapsed_seconds": 227.90010759490542,
+  "CPU_seconds": 241.003510706,
+  "peak_RSS_bytes": 2373984256,
+  "peak_CUDA_reserved": 358612992,
+  "root_bytes_before_receipt": 6956231054,
+  "cache_bytes": 489566261,
+  "VAL_selection_reads": 0,
+  "old_test_external_reads": 0,
+  "gate_parameters_server_only": true
+}

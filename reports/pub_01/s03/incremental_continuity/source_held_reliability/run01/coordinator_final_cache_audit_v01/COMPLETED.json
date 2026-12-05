@@ -1,0 +1,758 @@
+{
+  "passed": true,
+  "protocol_sha256": "504c963102480c46e73369b08b62810ac9cf71b8f31b3e95d427d5f684a804c2",
+  "source_sha256": "8efd699fd85d29bf5fee9e428d36450ae53c71d869eb1a0616e36e7c6c451010",
+  "production_completion_sha256": "cd8029ebc8d43de6740612731f24d5228c193260c7d00b58f64738997d660469",
+  "maximum_absolute_errors": {
+    "fold0_power_all_records": 0.0,
+    "I_mean": 0.0,
+    "I_std": 0.0,
+    "H_mean": 7.482903185973555e-14,
+    "H_std": 2.353672812205332e-14,
+    "personal_CAL_alpha": 8.881784197001252e-16,
+    "bound_personal_alpha": 8.881784197001252e-16,
+    "block_r": 6.328271240363392e-15,
+    "block_MSE": 1.0547118733938987e-15,
+    "person_r": 4.440892098500626e-16,
+    "person_MSE": 1.6653345369377348e-16,
+    "rule_r": 5.551115123125783e-17,
+    "rule_MSE": 8.326672684688674e-17,
+    "story_r": 1.1102230246251565e-16,
+    "story_MSE": 1.1102230246251565e-16
+  },
+  "numeric_tolerance": 1e-08,
+  "expert_states": 297,
+  "gate_epoch_states": 90,
+  "physical_power_target_records": 134,
+  "calibration_source_seed_records": 510,
+  "blocks": 67680,
+  "people": 4410,
+  "rules": [
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "1024",
+      "arm": "T",
+      "r": 0.21255672836424586,
+      "MSE": 0.2465712818137137
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "1024",
+      "arm": "W",
+      "r": 0.21744151093412148,
+      "MSE": 0.24362994962292617
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "1024",
+      "arm": "C",
+      "r": 0.23078592679292265,
+      "MSE": 0.24017389797030606
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "1024",
+      "arm": "TT",
+      "r": 0.2243739206172427,
+      "MSE": 0.24086720733365666
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "1024",
+      "arm": "WW",
+      "r": 0.22422611220978805,
+      "MSE": 0.23729713882885284
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "1024",
+      "arm": "K",
+      "r": 0.2308817969274622,
+      "MSE": 0.24014443671070648
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "1024",
+      "arm": "I",
+      "r": 0.23081769550276549,
+      "MSE": 0.2402751760466459
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "1024",
+      "arm": "H",
+      "r": 0.23079895603129658,
+      "MSE": 0.24023089933091896
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "1024",
+      "arm": "H0",
+      "r": 0.23088018848093342,
+      "MSE": 0.2401449335759741
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "1024",
+      "arm": "H_PERSONAL",
+      "r": 0.23078179744739927,
+      "MSE": 0.24017334952963637
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "1024",
+      "arm": "K",
+      "r": 0.23069961104186787,
+      "MSE": 0.24020024157767758
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "1024",
+      "arm": "I",
+      "r": 0.23048567509449697,
+      "MSE": 0.24041023156559427
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "1024",
+      "arm": "H",
+      "r": 0.23049201605892264,
+      "MSE": 0.2404063202021414
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "1024",
+      "arm": "H0",
+      "r": 0.23069873120679926,
+      "MSE": 0.24020050951488445
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "1024",
+      "arm": "H_PERSONAL",
+      "r": 0.23053805072553896,
+      "MSE": 0.24038585570240292
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "2026",
+      "arm": "T",
+      "r": 0.21550576458033213,
+      "MSE": 0.24107592497850613
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "2026",
+      "arm": "W",
+      "r": 0.21761696365455158,
+      "MSE": 0.23489302898815287
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "2026",
+      "arm": "C",
+      "r": 0.23226203871078005,
+      "MSE": 0.23311603246366774
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "2026",
+      "arm": "TT",
+      "r": 0.2258278629024467,
+      "MSE": 0.2386478673243906
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "2026",
+      "arm": "WW",
+      "r": 0.22309319917332715,
+      "MSE": 0.23351096021208634
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "2026",
+      "arm": "K",
+      "r": 0.23234269030009605,
+      "MSE": 0.23303223413863683
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "2026",
+      "arm": "I",
+      "r": 0.23227639137921155,
+      "MSE": 0.23317957172818432
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "2026",
+      "arm": "H",
+      "r": 0.232196616940862,
+      "MSE": 0.233124258405024
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "2026",
+      "arm": "H0",
+      "r": 0.23233938146578562,
+      "MSE": 0.23303613382069033
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "2026",
+      "arm": "H_PERSONAL",
+      "r": 0.23216897990372293,
+      "MSE": 0.23306249979800572
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "2026",
+      "arm": "K",
+      "r": 0.23215433097061824,
+      "MSE": 0.23320810767265726
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "2026",
+      "arm": "I",
+      "r": 0.23193719333140578,
+      "MSE": 0.23341760576652926
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "2026",
+      "arm": "H",
+      "r": 0.23201793456452866,
+      "MSE": 0.2333074152234878
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "2026",
+      "arm": "H0",
+      "r": 0.23215569509481263,
+      "MSE": 0.23320702389267145
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "2026",
+      "arm": "H_PERSONAL",
+      "r": 0.2320820129295594,
+      "MSE": 0.2332465721063507
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "31415",
+      "arm": "T",
+      "r": 0.2143592912450944,
+      "MSE": 0.2426221236708511
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "31415",
+      "arm": "W",
+      "r": 0.21469937066315703,
+      "MSE": 0.2359130176278497
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "31415",
+      "arm": "C",
+      "r": 0.23155301761003,
+      "MSE": 0.2340679260431364
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "31415",
+      "arm": "TT",
+      "r": 0.22395895123213996,
+      "MSE": 0.24139047200123553
+    },
+    {
+      "deployment": "FULL",
+      "source": "FIXED",
+      "seed": "31415",
+      "arm": "WW",
+      "r": 0.22331782377089576,
+      "MSE": 0.23719111773008816
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "31415",
+      "arm": "K",
+      "r": 0.23156285910734728,
+      "MSE": 0.23405904140542952
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "31415",
+      "arm": "I",
+      "r": 0.23156823842930865,
+      "MSE": 0.23408032329037515
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "31415",
+      "arm": "H",
+      "r": 0.23163879292732034,
+      "MSE": 0.23400488223012567
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "31415",
+      "arm": "H0",
+      "r": 0.23156371434514525,
+      "MSE": 0.23405826222981294
+    },
+    {
+      "deployment": "FULL",
+      "source": "HELD",
+      "seed": "31415",
+      "arm": "H_PERSONAL",
+      "r": 0.23164948073407543,
+      "MSE": 0.23405374608578589
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "31415",
+      "arm": "K",
+      "r": 0.23141785603331125,
+      "MSE": 0.23417879697379868
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "31415",
+      "arm": "I",
+      "r": 0.23124739199235927,
+      "MSE": 0.23445983986024502
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "31415",
+      "arm": "H",
+      "r": 0.2312613644779724,
+      "MSE": 0.23432591247136114
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "31415",
+      "arm": "H0",
+      "r": 0.23141902673915737,
+      "MSE": 0.2341779037353379
+    },
+    {
+      "deployment": "FULL",
+      "source": "IS",
+      "seed": "31415",
+      "arm": "H_PERSONAL",
+      "r": 0.23131861625716033,
+      "MSE": 0.23426537951724807
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "1024",
+      "arm": "T",
+      "r": 0.20155586434064174,
+      "MSE": 0.23606945838229443
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "1024",
+      "arm": "W",
+      "r": 0.20336313525108904,
+      "MSE": 0.23103787155233227
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "1024",
+      "arm": "C",
+      "r": 0.21912335302075142,
+      "MSE": 0.22903247344917843
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "1024",
+      "arm": "TT",
+      "r": 0.21397470564469018,
+      "MSE": 0.23239571193346956
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "1024",
+      "arm": "WW",
+      "r": 0.20899723514837176,
+      "MSE": 0.22948377235729617
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "1024",
+      "arm": "K",
+      "r": 0.2192138113982127,
+      "MSE": 0.2289802537441264
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "1024",
+      "arm": "I",
+      "r": 0.21915966158664446,
+      "MSE": 0.2290456074528598
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "1024",
+      "arm": "H",
+      "r": 0.21918858296224586,
+      "MSE": 0.22899939505114272
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "1024",
+      "arm": "H0",
+      "r": 0.2192123122528191,
+      "MSE": 0.22898116964373352
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "1024",
+      "arm": "H_PERSONAL",
+      "r": 0.21916802389481946,
+      "MSE": 0.22899973710166485
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "1024",
+      "arm": "K",
+      "r": 0.21904051287828377,
+      "MSE": 0.2290764156818375
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "1024",
+      "arm": "I",
+      "r": 0.2188685903824641,
+      "MSE": 0.22921959527313782
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "1024",
+      "arm": "H",
+      "r": 0.21901367605724434,
+      "MSE": 0.22911278597919305
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "1024",
+      "arm": "H0",
+      "r": 0.21903966346561105,
+      "MSE": 0.22907685226658986
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "1024",
+      "arm": "H_PERSONAL",
+      "r": 0.21900498715642394,
+      "MSE": 0.2291231912514921
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "2026",
+      "arm": "T",
+      "r": 0.20447722410467217,
+      "MSE": 0.23510742885992572
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "2026",
+      "arm": "W",
+      "r": 0.20290613033271016,
+      "MSE": 0.23040602108444147
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "2026",
+      "arm": "C",
+      "r": 0.22020209216067982,
+      "MSE": 0.22858831968357834
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "2026",
+      "arm": "TT",
+      "r": 0.21331932552496916,
+      "MSE": 0.23132269056247437
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "2026",
+      "arm": "WW",
+      "r": 0.20910496169833637,
+      "MSE": 0.2292362595142486
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "2026",
+      "arm": "K",
+      "r": 0.22026558580494476,
+      "MSE": 0.22852497591193394
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "2026",
+      "arm": "I",
+      "r": 0.22020641170051805,
+      "MSE": 0.22858997180896112
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "2026",
+      "arm": "H",
+      "r": 0.2201187745207919,
+      "MSE": 0.22857488075348376
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "2026",
+      "arm": "H0",
+      "r": 0.22026317755960015,
+      "MSE": 0.22852790549540364
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "2026",
+      "arm": "H_PERSONAL",
+      "r": 0.22011316412896423,
+      "MSE": 0.22858045493089574
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "2026",
+      "arm": "K",
+      "r": 0.22010896707273753,
+      "MSE": 0.22865871170783086
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "2026",
+      "arm": "I",
+      "r": 0.21998713870375897,
+      "MSE": 0.2287729667378078
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "2026",
+      "arm": "H",
+      "r": 0.2200363395711335,
+      "MSE": 0.22869073868430037
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "2026",
+      "arm": "H0",
+      "r": 0.22011018040095243,
+      "MSE": 0.22865787910237204
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "2026",
+      "arm": "H_PERSONAL",
+      "r": 0.2200612877363619,
+      "MSE": 0.22867666745375412
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "31415",
+      "arm": "T",
+      "r": 0.2012929731376301,
+      "MSE": 0.2332590746320999
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "31415",
+      "arm": "W",
+      "r": 0.2042059982705737,
+      "MSE": 0.2303048712593068
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "31415",
+      "arm": "C",
+      "r": 0.21881386112242684,
+      "MSE": 0.22795043447459876
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "31415",
+      "arm": "TT",
+      "r": 0.2124349584961649,
+      "MSE": 0.2315142507768796
+    },
+    {
+      "deployment": "HELPER",
+      "source": "FIXED",
+      "seed": "31415",
+      "arm": "WW",
+      "r": 0.20950776744049604,
+      "MSE": 0.22944200434347975
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "31415",
+      "arm": "K",
+      "r": 0.218825334234304,
+      "MSE": 0.22794653323134761
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "31415",
+      "arm": "I",
+      "r": 0.21883715394355466,
+      "MSE": 0.22794562116075476
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "31415",
+      "arm": "H",
+      "r": 0.21889459244667314,
+      "MSE": 0.2279094693968607
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "31415",
+      "arm": "H0",
+      "r": 0.21882633297556314,
+      "MSE": 0.22794619214521505
+    },
+    {
+      "deployment": "HELPER",
+      "source": "HELD",
+      "seed": "31415",
+      "arm": "H_PERSONAL",
+      "r": 0.21892280453106136,
+      "MSE": 0.22790050683864177
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "31415",
+      "arm": "K",
+      "r": 0.21865900510860822,
+      "MSE": 0.22800078516663974
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "31415",
+      "arm": "I",
+      "r": 0.21844391912317612,
+      "MSE": 0.22812942290227858
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "31415",
+      "arm": "H",
+      "r": 0.21851573451264403,
+      "MSE": 0.2280787313535331
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "31415",
+      "arm": "H0",
+      "r": 0.21866032993587933,
+      "MSE": 0.22800036835770288
+    },
+    {
+      "deployment": "HELPER",
+      "source": "IS",
+      "seed": "31415",
+      "arm": "H_PERSONAL",
+      "r": 0.21858497274846456,
+      "MSE": 0.22804968399983905
+    }
+  ],
+  "expert_NN_calls": 0,
+  "optimizer_updates": 0,
+  "limitation": "Cached expert predictions verified by identity and arithmetic, not independently recomputed EEG-to-network outputs",
+  "elapsed_seconds": 1407784.896232193,
+  "CPU_seconds": 62.744190894000006,
+  "peak_RSS_bytes": 1363456000
+}

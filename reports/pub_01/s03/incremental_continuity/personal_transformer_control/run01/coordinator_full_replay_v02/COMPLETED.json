@@ -1,0 +1,59 @@
+{
+  "execution_completed": true,
+  "passed": true,
+  "process": {
+    "pid": 1551174,
+    "uid": 1012,
+    "startticks": 130195732
+  },
+  "protocol_sha256": "a3b8147de984afa4b01fd5f87e3ae8549ca882e9f344207d20dc382f5dc6c2c7",
+  "source_sha256": "a9d8cc853a895cf2709eb0fcdfaf6d7fee71730be6a69c8cbe672fd5c8a301f7",
+  "counters": {
+    "actual_record_passes": 147,
+    "real_native_windows_including_padding": 100524,
+    "real_retained_native_windows": 91500,
+    "real_forward_batches": 1572,
+    "raw_record_sample_times": 8805135,
+    "scored_target_sample_times": 8662893,
+    "synthetic_native_windows": 130,
+    "synthetic_forward_batches": 4
+  },
+  "tolerance_r_MSE": 0.0001,
+  "people_macro_means": {
+    "r": 0.2141405947298908,
+    "MSE": 0.243423110154357
+  },
+  "seed_scores": [
+    {
+      "seed": 1024,
+      "r": 0.21255672836424586,
+      "MSE": 0.2465712818137137
+    },
+    {
+      "seed": 2026,
+      "r": 0.21550576458033213,
+      "MSE": 0.24107592497850613
+    },
+    {
+      "seed": 31415,
+      "r": 0.21435929124509445,
+      "MSE": 0.2426221236708511
+    }
+  ],
+  "original_report_means": {
+    "r": 0.2141405947298908,
+    "MSE": 0.243423110154357
+  },
+  "maximum_absolute_block_error": {
+    "r": 2.7755575615628914e-16,
+    "MSE": 3.3306690738754696e-16
+  },
+  "failed_blocks": [],
+  "wall_seconds": 48.129923718981445,
+  "CPU_seconds": 137.029809575,
+  "peak_CUDA_reserved": 375390208,
+  "new_training_updates": 0,
+  "old_test_external_reads": 0,
+  "scientific_goal_achieved": false,
+  "independence": "Direct functional native inference; independent NumPy normalization/readout/Hann/scoring; original class used only on synthetic inputs."
+}

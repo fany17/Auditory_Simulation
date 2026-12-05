@@ -1,0 +1,34 @@
+{
+  "audit_passed": true,
+  "T_continuation_criterion_passed": false,
+  "scope": "Independent saved Adam state comparison only; no renewed NN/optimizer or claims of future trajectory equivalence",
+  "source_sha256": "14fb30bf61b75cccb8e1c06a527dfa428dcf8d17e299bbd4a115172a3db4d4ff",
+  "moments_sha256": "405a22e3b61a058c41638900921a937056e258992f6a225cfe71bedd72689e7e",
+  "receipt_sha256": "7013e106c7740c7cfe1d9ea38a9645ee9708fa36e83c145131b262c91ac10f06",
+  "moment_fields": 332,
+  "changes": [
+    {
+      "parameter_id": 164,
+      "field": "exp_avg",
+      "changed": 24,
+      "failed_elements": 4,
+      "maximum_absolute": 2.9103830456733704e-11,
+      "maximum_relative": 9.073814600824836e-06
+    },
+    {
+      "parameter_id": 164,
+      "field": "exp_avg_sq",
+      "changed": 33,
+      "failed_elements": 3,
+      "maximum_absolute": 4.440892098500626e-16,
+      "maximum_relative": 1.4289215743958773e-06
+    }
+  ],
+  "failed_elements": 7,
+  "parameter_groups_steps_other_fields_exact": true,
+  "signal_reads": 0,
+  "model_constructions": 0,
+  "NN_calls": 0,
+  "optimizer_updates": 0,
+  "elapsed_seconds": 0.269930318929255
+}

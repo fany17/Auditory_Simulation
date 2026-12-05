@@ -1,0 +1,37 @@
+{
+  "status": "CORRECTION_ONLY; original table preserved",
+  "original_table": "INHERITED_D24_T_CHAINS.csv",
+  "original_sha256": "7406d0f01ae723ec91d78d157f8bdb1670c049f6575ac0a0b08c0d866fdf3cec",
+  "affected_columns": [
+    "head_updates",
+    "FT_updates"
+  ],
+  "original_column_actual_meaning": "last epoch updates, not total updates",
+  "fold0_complete_totals": [
+    {
+      "seed": 1024,
+      "head_updates": 656500,
+      "FT_updates": 13130,
+      "CLIP_updates": 5004
+    },
+    {
+      "seed": 2026,
+      "head_updates": 656500,
+      "FT_updates": 13130,
+      "CLIP_updates": 6672
+    },
+    {
+      "seed": 31415,
+      "head_updates": 656500,
+      "FT_updates": 13130,
+      "CLIP_updates": 6116
+    }
+  ],
+  "fold0_total_updates": 2026682,
+  "fold0_worker_elapsed_seconds": 6742.5371987205,
+  "new_expert_budget_unchanged": 16936359,
+  "new_expert_worker_hours_proxy_unchanged": 92.97571902849819,
+  "source": "D24 COMPLETED head/FT history sum, crossfit_upstream.validate_history",
+  "new_NN_calls": 0,
+  "new_fit": 0
+}

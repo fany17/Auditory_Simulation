@@ -1,0 +1,177 @@
+{
+  "status": "CANDIDATE_INTERFACE_METADATA_ONLY_NOT_TRAINING_FREEZE",
+  "task": "PUB-01-S03_SS07",
+  "patient_data": "FORBIDDEN",
+  "captured_UTC": "2026-12-02T07:23:16.770818+00:00",
+  "source_sha256": "3ef665f91f465a9b2f8a5aa4ea7e6db266b1dc461a727bb3e93e8fd2263efc8b",
+  "inputs": {
+    "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/INPUTS.json",
+    "sha256": "f433f21f7652dc4953c2de1950db05b09ae88baa4519f7a4f1238287e801f70c"
+  },
+  "blocks": {
+    "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_incremental_continuity_20261101/block_eligibility/val.json",
+    "sha256": "c655eda48e136de39c686bcedd04049d4bfc4414bfd201d38119aea36f869c22"
+  },
+  "source_receipts": {
+    "SOURCE_ACQUISITION_COMPLETED.json": {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_interfaces_20261202/SOURCE_ACQUISITION_COMPLETED.json",
+      "sha256": "b13a7d6024ffaa6939045eb7a21c219019eff91cd52590e129e10286ee58f8ba"
+    },
+    "HQ_SOURCE_INDEX.csv": {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_interfaces_20261202/HQ_SOURCE_INDEX.csv",
+      "sha256": "456d18210ff52486110e99cd52b18b75bbaac8c409245862290d95e55f60ce65"
+    },
+    "DECAF_SOURCE_REUSE_COMPLETED.json": {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_interfaces_20261202/DECAF_SOURCE_REUSE_COMPLETED.json",
+      "sha256": "d393ee4b3d7d724719100d1528abe04e006690db22f8e7747b021260ee71ed0a"
+    },
+    "DECAF_NECESSARY_SOURCE_INDEX.csv": {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_interfaces_20261202/DECAF_NECESSARY_SOURCE_INDEX.csv",
+      "sha256": "a37393bbdc389ed279f27fd268ef1600058deb058028616c5ae36fe851a5cb4f"
+    }
+  },
+  "HQ_commit": "cad9ddc55953a6e5d33609fa63136e65e9f9b853",
+  "DECAF_commit": "f4c5dbeafa93e97abb32bf189d6d1b5cb6df3332",
+  "counts": {
+    "TRAIN": {
+      "records": 426,
+      "people": 70,
+      "samples": 24297126
+    },
+    "VAL": {
+      "records": 49,
+      "people": 49,
+      "samples": 2935045
+    }
+  },
+  "subject_max": 71,
+  "VAL_unseen_subjects": [],
+  "blocks_count": 752,
+  "block_valid_points": 2887631,
+  "support_missing": {
+    "HQ_native_320_missing": {
+      "points": 0,
+      "blocks": 0
+    },
+    "HQ_native_640_missing": {
+      "points": 0,
+      "blocks": 0
+    },
+    "DECAF_native_shift0_missing": {
+      "points": 1447119,
+      "blocks": 752
+    },
+    "DECAF_native_shift32_missing": {
+      "points": 1447119,
+      "blocks": 752
+    },
+    "dense_shift0_missing": {
+      "points": 0,
+      "blocks": 0
+    },
+    "dense_shift32_unavailable_EEG_target_points": {
+      "points": 0,
+      "blocks": 0
+    }
+  },
+  "native_VAL_windows": {
+    "HQ_native_5s_windows": 9142,
+    "HQ_native_10s_windows": 4556,
+    "DECAF_native_windows_shift0": 6518,
+    "DECAF_native_windows_shift32": 6509
+  },
+  "dense_VAL_calls_per_seed": {
+    "dense_HQ_320_calls": 9184,
+    "dense_DECAF_224_calls": 13125
+  },
+  "TRAIN_budget": [
+    {
+      "candidate": "HQ_PAPER_5s",
+      "roles": 1,
+      "seeds": 3,
+      "epochs_cap": 1000,
+      "windows_per_epoch": 426,
+      "steps_per_epoch": 6,
+      "dropped_windows_per_epoch": 42,
+      "updates_per_seed": 6000,
+      "updates_all_seeds": 18000,
+      "current_target_points_per_seed": 122880000,
+      "EEG_time_points_per_seed": 122880000,
+      "warmup_steps": 0,
+      "peak_lr": 0.0005
+    },
+    {
+      "candidate": "HQ_CODE_10s",
+      "roles": 1,
+      "seeds": 3,
+      "epochs_cap": 1000,
+      "windows_per_epoch": 426,
+      "steps_per_epoch": 6,
+      "dropped_windows_per_epoch": 42,
+      "updates_per_seed": 6000,
+      "updates_all_seeds": 18000,
+      "current_target_points_per_seed": 245760000,
+      "EEG_time_points_per_seed": 245760000,
+      "warmup_steps": 0,
+      "peak_lr": 0.0005
+    },
+    {
+      "candidate": "DECAF_EACH_ROLE_SHIFT_0",
+      "roles": 2,
+      "seeds": 3,
+      "epochs_cap": 10,
+      "windows_per_epoch": 271064,
+      "steps_per_epoch": 4235,
+      "dropped_windows_per_epoch": 24,
+      "updates_per_seed": 42350,
+      "updates_all_seeds": 127050,
+      "current_target_points_per_seed": 607129600,
+      "EEG_time_points_per_seed": 607129600,
+      "warmup_steps": 12705,
+      "peak_lr": 0.0007841654083435844
+    },
+    {
+      "candidate": "DECAF_EACH_ROLE_SHIFT_32",
+      "roles": 2,
+      "seeds": 3,
+      "epochs_cap": 10,
+      "windows_per_epoch": 270946,
+      "steps_per_epoch": 4233,
+      "dropped_windows_per_epoch": 34,
+      "updates_per_seed": 42330,
+      "updates_all_seeds": 126990,
+      "current_target_points_per_seed": 606842880,
+      "EEG_time_points_per_seed": 606842880,
+      "warmup_steps": 12699,
+      "peak_lr": 0.0007843506369769329
+    }
+  ],
+  "parameter_counts": [
+    {
+      "role": "HQ",
+      "declared": 11094273,
+      "output_active": 11094273,
+      "inactive": 0
+    },
+    {
+      "role": "DECAF_EEG",
+      "declared": 11094273,
+      "output_active": 11085057,
+      "inactive": 9216
+    },
+    {
+      "role": "DECAF_FULL",
+      "declared": 11405986,
+      "output_active": 11330466,
+      "inactive": 75520
+    }
+  ],
+  "recommended_candidate_updates_cap": 272100,
+  "author_imports": 0,
+  "author_commands_executed": 0,
+  "scientific_array_reads": 0,
+  "NN": 0,
+  "optimizer_updates": 0,
+  "new_dataset_or_weight_downloads": 0,
+  "elapsed_seconds": 0.15168386604636908
+}

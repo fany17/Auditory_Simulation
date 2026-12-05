@@ -1,0 +1,237 @@
+{
+  "passed": true,
+  "TRAIN_optimizer_updates": 12,
+  "VAL_records_read": 0,
+  "old_test_or_external_reads": 0,
+  "statistics_records": 426,
+  "statistics_record_set_equals_TRAIN": true,
+  "source_dtype_counts": {
+    "EEG:float64": 426,
+    "target:float64": 426
+  },
+  "roles": [
+    {
+      "role": "HQ",
+      "passed": true,
+      "TRAIN_updates": 4,
+      "batch64": true,
+      "input_length": 320,
+      "model_parameters": 11094273,
+      "actual_nonNone_gradient_parameters": [
+        11094273,
+        11094273,
+        11094273,
+        11094273
+      ],
+      "losses": [
+        0.26612091064453125,
+        2.014259099960327,
+        1.648110032081604,
+        0.3719136714935303
+      ],
+      "learning_rates_used": [
+        0.0005,
+        0.0005,
+        0.0005,
+        0.0005
+      ],
+      "timings": [
+        {
+          "step": 1,
+          "data_seconds": 0.009069876978173852,
+          "NN_seconds": 0.1618496999144554,
+          "total_seconds": 0.17109927092678845
+        },
+        {
+          "step": 2,
+          "data_seconds": 0.010291967075318098,
+          "NN_seconds": 0.09153614589013159,
+          "total_seconds": 0.1018718620762229
+        },
+        {
+          "step": 3,
+          "data_seconds": 0.00709738302975893,
+          "NN_seconds": 0.09004990081302822,
+          "total_seconds": 0.09719798783771694
+        },
+        {
+          "step": 4,
+          "data_seconds": 0.006551750935614109,
+          "NN_seconds": 0.09497024607844651,
+          "total_seconds": 0.1015561989042908
+        }
+      ],
+      "worker_role_wall": 0.8425336799118668,
+      "CUDA_peak_allocated": 2842576384,
+      "CUDA_peak_reserved": 2910846976,
+      "peak_RSS": 14619774976,
+      "constant_target_windows": 0,
+      "saved_and_loaded_state_value_exact": true,
+      "resume_allowed": false,
+      "next_step_continuation_not_claimed": true,
+      "state_file": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_strong_20261202/engineering_v01/HQ_CURRENT.pt",
+      "state_sha256": "dd5bc8a4a419ca4acd3c1194b80c3d3595bb430f59e84f3d65ac52b7773c1250",
+      "actual_record_reads": 426,
+      "read_records_are_TRAIN_only": true,
+      "engineering_state_is_formal_initializer": false
+    },
+    {
+      "role": "DECAF_EEG",
+      "passed": true,
+      "TRAIN_updates": 4,
+      "batch64": true,
+      "input_length": 224,
+      "model_parameters": 11094273,
+      "actual_nonNone_gradient_parameters": [
+        11085057,
+        11085057,
+        11085057,
+        11085057
+      ],
+      "losses": [
+        1.0720980167388916,
+        1.0457401275634766,
+        1.0424602031707764,
+        1.064089059829712
+      ],
+      "learning_rates_used": [
+        0.0003,
+        6.172100813408771e-08,
+        1.2344201626817543e-07,
+        1.8516302440226313e-07
+      ],
+      "timings": [
+        {
+          "step": 1,
+          "data_seconds": 0.011345845181494951,
+          "NN_seconds": 0.0690942951478064,
+          "total_seconds": 0.08048009616322815
+        },
+        {
+          "step": 2,
+          "data_seconds": 0.011026320047676563,
+          "NN_seconds": 0.05687689804472029,
+          "total_seconds": 0.06793297291733325
+        },
+        {
+          "step": 3,
+          "data_seconds": 0.011360761942341924,
+          "NN_seconds": 0.0564809360075742,
+          "total_seconds": 0.0678840649779886
+        },
+        {
+          "step": 4,
+          "data_seconds": 0.010787235107272863,
+          "NN_seconds": 0.057082672137767076,
+          "total_seconds": 0.06789555121213198
+        }
+      ],
+      "worker_role_wall": 0.60891297692433,
+      "CUDA_peak_allocated": 1840520192,
+      "CUDA_peak_reserved": 2034237440,
+      "peak_RSS": 14728536064,
+      "constant_target_windows": 0,
+      "saved_and_loaded_state_value_exact": true,
+      "resume_allowed": false,
+      "next_step_continuation_not_claimed": true,
+      "state_file": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_strong_20261202/engineering_v01/DECAF_EEG_CURRENT.pt",
+      "state_sha256": "89846119d79a789d619b5b33829dd37cc30fca6b5204b4d41740ab0f8b20612b",
+      "actual_record_reads": 426,
+      "read_records_are_TRAIN_only": true,
+      "engineering_state_is_formal_initializer": false
+    },
+    {
+      "role": "DECAF_FULL",
+      "passed": true,
+      "TRAIN_updates": 4,
+      "batch64": true,
+      "input_length": 224,
+      "model_parameters": 11405986,
+      "actual_nonNone_gradient_parameters": [
+        11330466,
+        11330466,
+        11330466,
+        11330466
+      ],
+      "losses": [
+        1.0492031574249268,
+        1.0549123287200928,
+        1.035230040550232,
+        1.0488883256912231
+      ],
+      "learning_rates_used": [
+        0.0003,
+        6.172100813408771e-08,
+        1.2344201626817543e-07,
+        1.8516302440226313e-07
+      ],
+      "timings": [
+        {
+          "step": 1,
+          "data_seconds": 0.012200887082144618,
+          "NN_seconds": 0.12894011288881302,
+          "total_seconds": 0.14118258701637387
+        },
+        {
+          "step": 2,
+          "data_seconds": 0.012359553948044777,
+          "NN_seconds": 0.061006393982097507,
+          "total_seconds": 0.07340074190869927
+        },
+        {
+          "step": 3,
+          "data_seconds": 0.012255706824362278,
+          "NN_seconds": 0.06041171192191541,
+          "total_seconds": 0.07271004980430007
+        },
+        {
+          "step": 4,
+          "data_seconds": 0.011716860113665462,
+          "NN_seconds": 0.06208936288021505,
+          "total_seconds": 0.07383287698030472
+        }
+      ],
+      "worker_role_wall": 0.6955130351707339,
+      "CUDA_peak_allocated": 1950238208,
+      "CUDA_peak_reserved": 2107637760,
+      "peak_RSS": 14730129408,
+      "constant_target_windows": 0,
+      "saved_and_loaded_state_value_exact": true,
+      "resume_allowed": false,
+      "next_step_continuation_not_claimed": true,
+      "state_file": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_strong_20261202/engineering_v01/DECAF_FULL_CURRENT.pt",
+      "state_sha256": "d06d4d05aba390ad85303a706f85701e847854a73c5cb3ec0d9e4ff3a3b5b7de",
+      "actual_record_reads": 426,
+      "read_records_are_TRAIN_only": true,
+      "engineering_state_is_formal_initializer": false
+    }
+  ],
+  "synthetic": {
+    "HQ_output_abs": 0.0,
+    "HQ_loss_abs": 0.0,
+    "HQ_input_grad_abs": 1.0244548320770264e-08,
+    "HQ_parameter_grad_max_abs": 2.384185791015625e-07,
+    "HQ_initial_state_exact": true,
+    "DECAF_cache_abs": 0.0,
+    "reverse_equivalence_abs": 0.0,
+    "matched_current_abs": 0.0,
+    "passed": true,
+    "real_TRAIN_optimizer_updates": 0,
+    "VAL_reads": 0,
+    "matched_initial_EEG_exact": true,
+    "constant_target_gradients_finite": true,
+    "reverse_current_unchanged": true,
+    "tolerance": {
+      "output_atol": 2e-05,
+      "output_rtol": 0.0002,
+      "gradient_atol": 0.0001,
+      "gradient_rtol": 0.0005
+    }
+  },
+  "wall_seconds": 17.01526954397559,
+  "CPU_seconds": 12.559713825000001,
+  "peak_RSS": 14824452096,
+  "fresh_start_ready": true,
+  "resume_allowed": false,
+  "formal_initializers_from_engineering": 0
+}

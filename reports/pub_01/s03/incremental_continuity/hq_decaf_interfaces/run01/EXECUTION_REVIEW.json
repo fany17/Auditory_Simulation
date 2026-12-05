@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "review": "PASS_WITH_LIMITATIONS",
+  "protocol_sha256": "a765b234314ed542cfada690c5b162f3ce50ea9252d646e451bb73b64b6bafc6",
+  "reviewed_at_UTC": "2026-12-02T08:25:36.389684+00:00",
+  "reviewer_source_sha256": "c532a9e01118118a5272fb5632f1415e902f88c3745dab42382b743b3bc8f90a",
+  "runtime_sha256": {
+    "_run": "f335e8f12e3478a828a85e0a7413db7d6ca80349d168484c5b76fedd7e908785",
+    "_model": "d58adefc4d13f839b3cbd5cae6825c63aea270f25189be240b508e40dcc7f55c",
+    "_data": "15c08dfc5ff3ff0ff70dc4ce45292a5c503555d496fa0764b9bff1428e33e7f4",
+    "_eval": "9e24870e45c06f8d332c5afe23b49dc429f9d51c81038a2dddc8621283fcaf1b"
+  },
+  "source_assets_checked": 38,
+  "array_stamps_checked": 521,
+  "raw_array_hashing": false,
+  "scientific_array_reads": 0,
+  "NN": 0,
+  "optimizer_updates": 0,
+  "independent_metadata_budgets": {
+    "update_cap": 272100,
+    "raw_target_presentations_cap": 4011417600,
+    "posttraining_EEG_windows_cap": 4403757,
+    "posttraining_EEG_calls_cap": 78891,
+    "posttraining_forecaster_windows_cap": 753312,
+    "posttraining_forecaster_calls_cap": 13653
+  },
+  "evidence": {
+    "engineering_v01/COMPLETED.json": {
+      "sha256": "1262858e78fb1ce43e7c764d1df0b275126e465465f0da5eded4ce664c39b050",
+      "exit_path": "ENGINEERING_WORKER_EXIT.json",
+      "exit_sha256": "3a805a9994e97ac78dd673ceb5c33d7daced83cf94cf29d43a62db7b6fa4304f"
+    },
+    "loss_correction_v02/COMPLETED.json": {
+      "sha256": "d4d1609bc9a4b44215b1bb5d55c8ea64dd3652ab24babc809ed0aa6887fe7869",
+      "exit_path": "LOSS_CORRECTION_V02_EXIT.json",
+      "exit_sha256": "dd7637627b886b6af9b0513e8eea039e9e500ba3b42006d31c4695df80a5a7bf"
+    },
+    "geometry_check_v01/COMPLETED.json": {
+      "sha256": "f0c9a6d7a6ccec61e1c6d6ee6c3881d07aa9a5f0e12b313cbeb72457f27c1548",
+      "exit_path": "GEOMETRY_CHECK_V01_EXIT.json",
+      "exit_sha256": "4684c73d6b1e6a3562943b2bdcb4524e5a7c5dd4efe008acc19907c60453b817"
+    },
+    "finite_check_v01/COMPLETED.json": {
+      "sha256": "cb46c1ff460e22976746c28f142ae836cb68ba66be6549e6f87a01a0b8560586",
+      "exit_path": "FINITE_CHECK_V01_EXIT.json",
+      "exit_sha256": "b19f297102a13d964f426fe3fbd58825f31065ec157db38248362bd771f34a08"
+    }
+  },
+  "manually_reviewed": [
+    "Original full-model engineering, TRAIN-only normalization and matched current-branch initialization.",
+    "Corrected DECAF smoothed-PCC derivative, including constant prediction/nonconstant target.",
+    "HQ 100 validation checkpoints; DECAF deployment-only selection, maximum10/patience3.",
+    "Cached raw sigmoid previous224 last192; same-current prior0/reverse; selected cache reuse.",
+    "Original752 mask, positive TRAIN-only affine calibration, native and shared no-warmup diagnostics.",
+    "Final finite guards and explicit cost assertions; proc disappearance/VmRSS exit race goes to normal poll/wait.",
+    "Fresh-start-only and two bounded GPU workers; no author training main, old test or external data."
+  ],
+  "limitations": [
+    "Engineering confirms execution, not performance; no formal fit has run at review time.",
+    "Repeated internal development data; no independent SOTA or publication conclusion.",
+    "Different training budgets and checkpoint opportunities remain disclosed.",
+    "Offline window context, lag0 and dense warmup/normalization/calibration are adaptations.",
+    "HQ zero-norm gradient uses a finite-limit guard, not equivalence to original NaN autograd.",
+    "Fresh starts only; no next-step resume equivalence claim.",
+    "Array binding uses exact existing paths and OS size/mtime, not content hashes."
+  ],
+  "authorized_action": "Launch exactly the frozen input_v05 PROTOCOL_V02 nine-fit queue once; no new engineering/pilot/grid."
+}

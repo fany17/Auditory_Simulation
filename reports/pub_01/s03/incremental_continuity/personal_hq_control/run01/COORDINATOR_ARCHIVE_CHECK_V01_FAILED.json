@@ -1,0 +1,13 @@
+{
+  "passed": false,
+  "stage": "ZIP member-count assertion",
+  "cause": "Checker incorrectly equated all ZIP members to source_bundle files; ZIP includes an extra standalone manifest.",
+  "actual_source_files": 3363,
+  "actual_source_bytes": 81556779,
+  "actual_zip_members": 3364,
+  "actual_zip_expanded_bytes": 82386022,
+  "extra_manifest_bytes": 829243,
+  "already_passed": ["HTML SHA/size", "ZIP SHA/size", "64 local links", "7 canonical images", "ZIP CRC"],
+  "artifact_changed": false,
+  "scientific_recomputation": false
+}

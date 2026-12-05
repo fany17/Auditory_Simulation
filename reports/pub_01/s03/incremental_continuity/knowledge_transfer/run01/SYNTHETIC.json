@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "batch": 8,
+      "role": "G",
+      "constant": false,
+      "valid_points": 54,
+      "max_gradient_error": 8.673617379884035e-19
+    },
+    {
+      "batch": 8,
+      "role": "G",
+      "constant": true,
+      "valid_points": 54,
+      "max_gradient_error": 8.673617379884035e-19
+    },
+    {
+      "batch": 8,
+      "role": "D",
+      "constant": false,
+      "valid_points": 54,
+      "max_gradient_error": 1.734723475976807e-18
+    },
+    {
+      "batch": 8,
+      "role": "D",
+      "constant": true,
+      "valid_points": 54,
+      "max_gradient_error": 4.336808689942018e-19
+    },
+    {
+      "batch": 6,
+      "role": "G",
+      "constant": false,
+      "valid_points": 40,
+      "max_gradient_error": 1.734723475976807e-18
+    },
+    {
+      "batch": 6,
+      "role": "G",
+      "constant": true,
+      "valid_points": 40,
+      "max_gradient_error": 8.673617379884035e-19
+    },
+    {
+      "batch": 6,
+      "role": "D",
+      "constant": false,
+      "valid_points": 40,
+      "max_gradient_error": 1.734723475976807e-18
+    },
+    {
+      "batch": 6,
+      "role": "D",
+      "constant": true,
+      "valid_points": 40,
+      "max_gradient_error": 8.673617379884035e-19
+    }
+  ],
+  "max_gradient_error": 1.734723475976807e-18,
+  "initializers": [
+    {
+      "seed": 1024,
+      "common_initial_sha256": "cd80e7fbbf35222271e8e5f57c939517d404482b37f0fab3136d34e08b1f5257",
+      "parameters": 628131
+    },
+    {
+      "seed": 2026,
+      "common_initial_sha256": "ea6684b7429d05c9737e5df72a1a00a4151e7a4a86d1b0d598f35403e0a73f76",
+      "parameters": 628131
+    },
+    {
+      "seed": 31415,
+      "common_initial_sha256": "3aab3a6748a9dfda1e01dfe6c7a5324152a2ca04e0568272c7535c19073a8f98",
+      "parameters": 628131
+    }
+  ],
+  "record_key_join": true,
+  "Hann_and_true_tail": true,
+  "affine_once_rejection": true,
+  "scientific_array_reads": 0,
+  "real_NN_calls": 0,
+  "optimizer_updates": 0,
+  "CUDA_used": false,
+  "loading_not_resume_validation": true
+}

@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "metadata_only": true,
+  "scientific_arrays_read": 0,
+  "NN_calls": 0,
+  "continuation": {
+    "purpose": "Complete original cache/state/OLS/reference and ensemble audit after exact naming fix; no new NN",
+    "original_audit_process": {
+      "PID": 3717345,
+      "UID": 1012,
+      "startticks": 161876877
+    },
+    "original_exit_code": 1,
+    "original_failure": "KeyError G_3SEED at original line342 after teacher and all six student checks",
+    "original_frozen_sha256": "10dfdb9529c19ad9bcc3b0a4da1c1b5c55a36c13e07ca2b90c8a4436c040cf8c",
+    "original_failure_sha256": "6749c377838f0b39c68544744f18907cb4301c23301ebc3019457fe149f4fc48",
+    "original_exit_sha256": "dc66de4339512cfdb8712c77fbb357b1c33410af25e628705340a277b02b8877",
+    "original_bounded_NN_control_flow_evidence": true,
+    "original_NN_max_error_not_serialized": true,
+    "new_NN_calls": 0,
+    "new_optimizer_updates": 0,
+    "new_training_calibrations": 0,
+    "original_NN_calls": {
+      "teacher_W": 6,
+      "student": 6,
+      "student_windows": 48
+    },
+    "new_source_ast_unchanged_functions": [
+      "need",
+      "read",
+      "sha",
+      "stamp",
+      "identity",
+      "write",
+      "close",
+      "prepare",
+      "bindings",
+      "scored",
+      "history_checks",
+      "state_equal",
+      "launch"
+    ],
+    "teacher_pre_NN_body_exactly_unchanged": true,
+    "score_and_moment_gates_unchanged": true,
+    "root_exit_schema_prelaunch_wrapper_error": "Earlier external read-only wrapper wrongly required true_Popen_wait in ROOT/EXIT.json; it stopped before audit launch. Actual ROOT/SUPERVISOR_EXIT and FINALIZE_EXIT separately establish true waits.",
+    "v02_is_postresult_specific_interface_fix_not_prefrozen_original": true
+  },
+  "new_sources": {
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_knowledge_transfer_20261204/coordinator_input_v02/pub_01_s03_ss07_knowledge_transfer_audit_complete_v02.py": "4672b0cb44cfecfaf7136375074da70e981ffbe25ee45da71c3e99d50d5867a1",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_knowledge_transfer_20261204/coordinator_input_v02/pub_01_s03_ss07_knowledge_transfer_audit_teacher_no_nn_v02.py": "ff9163956ab7e3663e41e2d951fd293edd9fde392b3db9d8bb893509b0cf532a"
+  }
+}

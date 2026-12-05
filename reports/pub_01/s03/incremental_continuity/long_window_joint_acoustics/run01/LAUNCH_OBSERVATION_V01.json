@@ -1,0 +1,129 @@
+{
+  "date_UTC": "2026-12-03T15:35:04.579748+00:00",
+  "supervisor": {
+    "PID": 3648589,
+    "UID": 1012,
+    "startticks": 158422109,
+    "state": "S",
+    "CPU_allowed_list": "0-111"
+  },
+  "workers": [
+    {
+      "key": "L_EM_seed1024",
+      "PREIMPORT": {
+        "PID": 3648597,
+        "UID": 1012,
+        "startticks": 158422131,
+        "CPU_affinity": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+        "protocol_sha256": "d28106a1181b946c48205818ce574597d41211134066b3fc928850d794a2e28b"
+      },
+      "STARTED": {
+        "process": {
+          "PID": 3648597,
+          "UID": 1012,
+          "startticks": 158422131
+        },
+        "role": "L_EM",
+        "seed": 1024,
+        "parameters": 632001,
+        "common_initial_sha256": "cd80e7fbbf35222271e8e5f57c939517d404482b37f0fab3136d34e08b1f5257",
+        "model_dtype": "float32",
+        "AMP": false,
+        "TF32_matmul": false,
+        "TF32_cudnn": false,
+        "full_GPU_cache_records": 475,
+        "GPU_cache_bytes": 8169651300,
+        "target_norm_sha256": "fe09c3180c156dbc7c19f08c9128b18c5db8a81cad311ca4717804be90e56085"
+      },
+      "actual": {
+        "PID": 3648597,
+        "UID": 1012,
+        "startticks": 158422131,
+        "state": "R",
+        "CPU_allowed_list": "4-7"
+      },
+      "progress": {
+        "process": {
+          "PID": 3648597,
+          "UID": 1012,
+          "startticks": 158422131
+        },
+        "updates": 7500,
+        "epoch": 2,
+        "next_step": 1328,
+        "last_completed_epoch": 1,
+        "full_GPU_cache_records": 475,
+        "GPU_cache_bytes": 8169651300,
+        "GPU_reserved": 9590276096,
+        "RSS": 1865719808
+      }
+    },
+    {
+      "key": "L_E_seed1024",
+      "PREIMPORT": {
+        "PID": 3648596,
+        "UID": 1012,
+        "startticks": 158422123,
+        "CPU_affinity": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+        "protocol_sha256": "d28106a1181b946c48205818ce574597d41211134066b3fc928850d794a2e28b"
+      },
+      "STARTED": {
+        "process": {
+          "PID": 3648596,
+          "UID": 1012,
+          "startticks": 158422123
+        },
+        "role": "L_E",
+        "seed": 1024,
+        "parameters": 628131,
+        "common_initial_sha256": "cd80e7fbbf35222271e8e5f57c939517d404482b37f0fab3136d34e08b1f5257",
+        "model_dtype": "float32",
+        "AMP": false,
+        "TF32_matmul": false,
+        "TF32_cudnn": false,
+        "full_GPU_cache_records": 475,
+        "GPU_cache_bytes": 7080364460,
+        "target_norm_sha256": "fe09c3180c156dbc7c19f08c9128b18c5db8a81cad311ca4717804be90e56085"
+      },
+      "actual": {
+        "PID": 3648596,
+        "UID": 1012,
+        "startticks": 158422123,
+        "state": "R",
+        "CPU_allowed_list": "0-3"
+      },
+      "progress": {
+        "process": {
+          "PID": 3648596,
+          "UID": 1012,
+          "startticks": 158422123
+        },
+        "updates": 8000,
+        "epoch": 2,
+        "next_step": 1828,
+        "last_completed_epoch": 1,
+        "full_GPU_cache_records": 475,
+        "GPU_cache_bytes": 7080364460,
+        "GPU_reserved": 8623489024,
+        "RSS": 1720074240
+      }
+    }
+  ],
+  "performance_used": false,
+  "source_mutations": 0,
+  "formal_failures": [],
+  "protocol_sha256": "d28106a1181b946c48205818ce574597d41211134066b3fc928850d794a2e28b",
+  "formal_binding_sha256": "60420e21630c59ed262c4caf212060d3ecbe953417030db818407288c24114de"
+}

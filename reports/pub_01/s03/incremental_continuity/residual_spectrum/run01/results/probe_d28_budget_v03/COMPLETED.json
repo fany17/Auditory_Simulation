@@ -1,0 +1,797 @@
+{
+  "passed": true,
+  "status": "RECOMMENDED_EXISTING_D28_FUNCTION_CLASS_CONDITIONAL_BUDGET_NOT_FORMAL_MATRIX",
+  "feature_class": "64ch x original integer lead0..32, x[t+lead], plus TRAIN intercept; no end padding on common legal support",
+  "dimension_with_intercept": 2113,
+  "conditional_alphas": [
+    1e-06,
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "normalization": "D33 fold0 EEG transform only; all probe column/target statistics fit each inner/outer TRAIN anew; no D28 norm/coefficients",
+  "records": 85,
+  "people": 49,
+  "segments": 1153,
+  "usable_target_points": 4427520,
+  "removed_for_future_support": 0,
+  "training_sets": 16,
+  "responses": 4,
+  "linear_response_alpha_solutions": 576,
+  "selected_outer_outputs": 16,
+  "fitted_TRAIN_response_means": 64,
+  "additional_scalar_baselines_reuse_these_means": true,
+  "Gram_bytes_per_record": 35718152,
+  "all85_record_moments_RAM_bytes": 3036042920,
+  "forbidden_all_segment_Grams_RAM_bytes": 41183029256,
+  "materialized_feature_bytes": 74842798080,
+  "XTX_multiply_adds_upper": 19767854042880,
+  "normalized_EEG_RAM_FP64_bytes": 2353127424,
+  "coefficient_all_alpha_response_bytes": 9736704,
+  "outer_OOF4column_FP64_bytes": 141680640,
+  "proposed_CPU_cap": 8,
+  "proposed_RAM_cap": 17179869184,
+  "proposed_wall_cap": 7200,
+  "proposed_persistent_root_cap": 268435456,
+  "implementation": "Per-record/person-family sufficient moments in RAM; shared eigensystems; stream normalized-EEG design again only for validation projection/PCC, no3840block Grams/no disk feature cache",
+  "folds": [
+    {
+      "outer_family": "audiobook_1",
+      "train_records": 41,
+      "train_people": 34,
+      "train_points": 1893120,
+      "test_records": 44,
+      "test_people": 44,
+      "test_points": 2534400,
+      "inner": [
+        {
+          "held_family": "audiobook_10",
+          "train_records": 37,
+          "train_people": 30,
+          "train_points": 1739520,
+          "validation_records": 4,
+          "validation_people": 4,
+          "validation_points": 153600
+        },
+        {
+          "held_family": "audiobook_12",
+          "train_records": 27,
+          "train_people": 27,
+          "train_points": 1301760,
+          "validation_records": 14,
+          "validation_people": 7,
+          "validation_points": 591360
+        },
+        {
+          "held_family": "audiobook_2",
+          "train_records": 18,
+          "train_people": 11,
+          "train_points": 744960,
+          "validation_records": 23,
+          "validation_people": 23,
+          "validation_points": 1148160
+        }
+      ]
+    },
+    {
+      "outer_family": "audiobook_10",
+      "train_records": 81,
+      "train_people": 49,
+      "train_points": 4273920,
+      "test_records": 4,
+      "test_people": 4,
+      "test_points": 153600,
+      "inner": [
+        {
+          "held_family": "audiobook_1",
+          "train_records": 37,
+          "train_people": 30,
+          "train_points": 1739520,
+          "validation_records": 44,
+          "validation_people": 44,
+          "validation_points": 2534400
+        },
+        {
+          "held_family": "audiobook_12",
+          "train_records": 67,
+          "train_people": 49,
+          "train_points": 3682560,
+          "validation_records": 14,
+          "validation_people": 7,
+          "validation_points": 591360
+        },
+        {
+          "held_family": "audiobook_2",
+          "train_records": 58,
+          "train_people": 44,
+          "train_points": 3125760,
+          "validation_records": 23,
+          "validation_people": 23,
+          "validation_points": 1148160
+        }
+      ]
+    },
+    {
+      "outer_family": "audiobook_12",
+      "train_records": 71,
+      "train_people": 49,
+      "train_points": 3836160,
+      "test_records": 14,
+      "test_people": 7,
+      "test_points": 591360,
+      "inner": [
+        {
+          "held_family": "audiobook_1",
+          "train_records": 27,
+          "train_people": 27,
+          "train_points": 1301760,
+          "validation_records": 44,
+          "validation_people": 44,
+          "validation_points": 2534400
+        },
+        {
+          "held_family": "audiobook_10",
+          "train_records": 67,
+          "train_people": 49,
+          "train_points": 3682560,
+          "validation_records": 4,
+          "validation_people": 4,
+          "validation_points": 153600
+        },
+        {
+          "held_family": "audiobook_2",
+          "train_records": 48,
+          "train_people": 44,
+          "train_points": 2688000,
+          "validation_records": 23,
+          "validation_people": 23,
+          "validation_points": 1148160
+        }
+      ]
+    },
+    {
+      "outer_family": "audiobook_2",
+      "train_records": 62,
+      "train_people": 44,
+      "train_points": 3279360,
+      "test_records": 23,
+      "test_people": 23,
+      "test_points": 1148160,
+      "inner": [
+        {
+          "held_family": "audiobook_1",
+          "train_records": 18,
+          "train_people": 11,
+          "train_points": 744960,
+          "validation_records": 44,
+          "validation_people": 44,
+          "validation_points": 2534400
+        },
+        {
+          "held_family": "audiobook_10",
+          "train_records": 58,
+          "train_people": 44,
+          "train_points": 3125760,
+          "validation_records": 4,
+          "validation_people": 4,
+          "validation_points": 153600
+        },
+        {
+          "held_family": "audiobook_12",
+          "train_records": 48,
+          "train_people": 44,
+          "train_points": 2688000,
+          "validation_records": 14,
+          "validation_people": 7,
+          "validation_points": 591360
+        }
+      ]
+    }
+  ],
+  "geometry_rows": [
+    {
+      "subject": "sub-001",
+      "family": "audiobook_1",
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-001",
+      "family": "audiobook_2",
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-002",
+      "family": "audiobook_1",
+      "record": "sub-002_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-002",
+      "family": "audiobook_2",
+      "record": "sub-002_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-003",
+      "family": "audiobook_1",
+      "record": "sub-003_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-003",
+      "family": "audiobook_2",
+      "record": "sub-003_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-005",
+      "family": "audiobook_1",
+      "record": "sub-005_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-005",
+      "family": "audiobook_2",
+      "record": "sub-005_ses-shortstories01_task-listeningActive_run-07_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-007",
+      "family": "audiobook_1",
+      "record": "sub-007_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-007",
+      "family": "audiobook_2",
+      "record": "sub-007_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-008",
+      "family": "audiobook_1",
+      "record": "sub-008_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-008",
+      "family": "audiobook_2",
+      "record": "sub-008_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-009",
+      "family": "audiobook_1",
+      "record": "sub-009_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-009",
+      "family": "audiobook_2",
+      "record": "sub-009_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-010",
+      "family": "audiobook_2",
+      "record": "sub-010_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-010",
+      "family": "audiobook_1",
+      "record": "sub-010_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-011",
+      "family": "audiobook_2",
+      "record": "sub-011_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-011",
+      "family": "audiobook_1",
+      "record": "sub-011_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-012",
+      "family": "audiobook_1",
+      "record": "sub-012_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-012",
+      "family": "audiobook_2",
+      "record": "sub-012_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-013",
+      "family": "audiobook_1",
+      "record": "sub-013_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-013",
+      "family": "audiobook_2",
+      "record": "sub-013_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-014",
+      "family": "audiobook_2",
+      "record": "sub-014_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-015",
+      "family": "audiobook_2",
+      "record": "sub-015_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-015",
+      "family": "audiobook_1",
+      "record": "sub-015_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-016",
+      "family": "audiobook_1",
+      "record": "sub-016_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-016",
+      "family": "audiobook_2",
+      "record": "sub-016_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-018",
+      "family": "audiobook_1",
+      "record": "sub-018_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-018",
+      "family": "audiobook_2",
+      "record": "sub-018_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-019",
+      "family": "audiobook_2",
+      "record": "sub-019_ses-shortstories01_task-listeningActive_run-08_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-019",
+      "family": "audiobook_1",
+      "record": "sub-019_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-020",
+      "family": "audiobook_2",
+      "record": "sub-020_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-021",
+      "family": "audiobook_2",
+      "record": "sub-021_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-022",
+      "family": "audiobook_2",
+      "record": "sub-022_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-023",
+      "family": "audiobook_2",
+      "record": "sub-023_ses-shortstories01_task-listeningActive_run-09_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-024",
+      "family": "audiobook_1",
+      "record": "sub-024_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-024",
+      "family": "audiobook_2",
+      "record": "sub-024_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-025",
+      "family": "audiobook_1",
+      "record": "sub-025_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-025",
+      "family": "audiobook_2",
+      "record": "sub-025_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-026",
+      "family": "audiobook_2",
+      "record": "sub-026_ses-shortstories01_task-listeningActive_run-06_eeg.bdf.gz",
+      "segments": 13,
+      "usable_target_points": 49920
+    },
+    {
+      "subject": "sub-026",
+      "family": "audiobook_1",
+      "record": "sub-026_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-043",
+      "family": "audiobook_1",
+      "record": "sub-043_ses-varyingStories04_task-listeningActive_run-04_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-043",
+      "family": "audiobook_10",
+      "record": "sub-043_ses-varyingStories04_task-listeningActive_run-05_eeg.bdf.gz",
+      "segments": 10,
+      "usable_target_points": 38400
+    },
+    {
+      "subject": "sub-044",
+      "family": "audiobook_1",
+      "record": "sub-044_ses-varyingStories04_task-listeningActive_run-03_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-044",
+      "family": "audiobook_10",
+      "record": "sub-044_ses-varyingStories04_task-listeningActive_run-04_eeg.bdf.gz",
+      "segments": 10,
+      "usable_target_points": 38400
+    },
+    {
+      "subject": "sub-045",
+      "family": "audiobook_10",
+      "record": "sub-045_ses-varyingStories04_task-listeningActive_run-01_eeg.bdf.gz",
+      "segments": 10,
+      "usable_target_points": 38400
+    },
+    {
+      "subject": "sub-045",
+      "family": "audiobook_1",
+      "record": "sub-045_ses-varyingStories04_task-listeningActive_run-07_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-046",
+      "family": "audiobook_10",
+      "record": "sub-046_ses-varyingStories04_task-listeningActive_run-06_eeg.bdf.gz",
+      "segments": 10,
+      "usable_target_points": 38400
+    },
+    {
+      "subject": "sub-046",
+      "family": "audiobook_1",
+      "record": "sub-046_ses-varyingStories04_task-listeningActive_run-08_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-049",
+      "family": "audiobook_12",
+      "record": "sub-049_ses-varyingStories06_task-listeningActive_run-02_eeg.bdf.gz",
+      "segments": 10,
+      "usable_target_points": 38400
+    },
+    {
+      "subject": "sub-049",
+      "family": "audiobook_12",
+      "record": "sub-049_ses-varyingStories06_task-listeningActive_run-03_eeg.bdf.gz",
+      "segments": 12,
+      "usable_target_points": 46080
+    },
+    {
+      "subject": "sub-049",
+      "family": "audiobook_1",
+      "record": "sub-049_ses-varyingStories06_task-listeningActive_run-04_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-051",
+      "family": "audiobook_12",
+      "record": "sub-051_ses-varyingStories06_task-listeningActive_run-05_eeg.bdf.gz",
+      "segments": 10,
+      "usable_target_points": 38400
+    },
+    {
+      "subject": "sub-051",
+      "family": "audiobook_12",
+      "record": "sub-051_ses-varyingStories06_task-listeningActive_run-06_eeg.bdf.gz",
+      "segments": 12,
+      "usable_target_points": 46080
+    },
+    {
+      "subject": "sub-051",
+      "family": "audiobook_1",
+      "record": "sub-051_ses-varyingStories06_task-listeningActive_run-08_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-052",
+      "family": "audiobook_12",
+      "record": "sub-052_ses-varyingStories06_task-listeningActive_run-03_eeg.bdf.gz",
+      "segments": 10,
+      "usable_target_points": 38400
+    },
+    {
+      "subject": "sub-052",
+      "family": "audiobook_12",
+      "record": "sub-052_ses-varyingStories06_task-listeningActive_run-04_eeg.bdf.gz",
+      "segments": 12,
+      "usable_target_points": 46080
+    },
+    {
+      "subject": "sub-052",
+      "family": "audiobook_1",
+      "record": "sub-052_ses-varyingStories06_task-listeningActive_run-08_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-053",
+      "family": "audiobook_12",
+      "record": "sub-053_ses-varyingStories06_task-listeningActive_run-02_eeg.bdf.gz",
+      "segments": 10,
+      "usable_target_points": 38400
+    },
+    {
+      "subject": "sub-053",
+      "family": "audiobook_12",
+      "record": "sub-053_ses-varyingStories06_task-listeningActive_run-03_eeg.bdf.gz",
+      "segments": 12,
+      "usable_target_points": 46080
+    },
+    {
+      "subject": "sub-053",
+      "family": "audiobook_1",
+      "record": "sub-053_ses-varyingStories06_task-listeningActive_run-06_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-054",
+      "family": "audiobook_12",
+      "record": "sub-054_ses-varyingStories06_task-listeningActive_run-02_eeg.bdf.gz",
+      "segments": 10,
+      "usable_target_points": 38400
+    },
+    {
+      "subject": "sub-054",
+      "family": "audiobook_12",
+      "record": "sub-054_ses-varyingStories06_task-listeningActive_run-03_eeg.bdf.gz",
+      "segments": 12,
+      "usable_target_points": 46080
+    },
+    {
+      "subject": "sub-054",
+      "family": "audiobook_1",
+      "record": "sub-054_ses-varyingStories06_task-listeningActive_run-09_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-055",
+      "family": "audiobook_1",
+      "record": "sub-055_ses-varyingStories06_task-listeningActive_run-01_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-055",
+      "family": "audiobook_12",
+      "record": "sub-055_ses-varyingStories06_task-listeningActive_run-03_eeg.bdf.gz",
+      "segments": 10,
+      "usable_target_points": 38400
+    },
+    {
+      "subject": "sub-055",
+      "family": "audiobook_12",
+      "record": "sub-055_ses-varyingStories06_task-listeningActive_run-04_eeg.bdf.gz",
+      "segments": 12,
+      "usable_target_points": 46080
+    },
+    {
+      "subject": "sub-056",
+      "family": "audiobook_1",
+      "record": "sub-056_ses-varyingStories06_task-listeningActive_run-02_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-056",
+      "family": "audiobook_12",
+      "record": "sub-056_ses-varyingStories06_task-listeningActive_run-05_eeg.bdf.gz",
+      "segments": 10,
+      "usable_target_points": 38400
+    },
+    {
+      "subject": "sub-056",
+      "family": "audiobook_12",
+      "record": "sub-056_ses-varyingStories06_task-listeningActive_run-06_eeg.bdf.gz",
+      "segments": 12,
+      "usable_target_points": 46080
+    },
+    {
+      "subject": "sub-057",
+      "family": "audiobook_1",
+      "record": "sub-057_ses-varyingStories07_task-listeningActive_run-02_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-058",
+      "family": "audiobook_1",
+      "record": "sub-058_ses-varyingStories07_task-listeningActive_run-01_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-059",
+      "family": "audiobook_1",
+      "record": "sub-059_ses-varyingStories07_task-listeningActive_run-06_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-060",
+      "family": "audiobook_1",
+      "record": "sub-060_ses-varyingStories07_task-listeningActive_run-05_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-061",
+      "family": "audiobook_1",
+      "record": "sub-061_ses-varyingStories07_task-listeningActive_run-04_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-062",
+      "family": "audiobook_1",
+      "record": "sub-062_ses-varyingStories07_task-listeningActive_run-02_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-063",
+      "family": "audiobook_1",
+      "record": "sub-063_ses-varyingStories08_task-listeningActive_run-05_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-064",
+      "family": "audiobook_1",
+      "record": "sub-064_ses-varyingStories08_task-listeningActive_run-01_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-065",
+      "family": "audiobook_1",
+      "record": "sub-065_ses-varyingStories08_task-listeningActive_run-02_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-066",
+      "family": "audiobook_1",
+      "record": "sub-066_ses-varyingStories08_task-listeningActive_run-02_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-067",
+      "family": "audiobook_1",
+      "record": "sub-067_ses-varyingStories08_task-listeningActive_run-02_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-068",
+      "family": "audiobook_1",
+      "record": "sub-068_ses-varyingStories08_task-listeningActive_run-02_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-069",
+      "family": "audiobook_1",
+      "record": "sub-069_ses-varyingStories08_task-listeningActive_run-09_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-070",
+      "family": "audiobook_1",
+      "record": "sub-070_ses-varyingStories08_task-listeningActive_run-08_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    },
+    {
+      "subject": "sub-071",
+      "family": "audiobook_1",
+      "record": "sub-071_ses-varyingStories08_task-listeningActive_run-01_eeg.bdf.gz",
+      "segments": 15,
+      "usable_target_points": 57600
+    }
+  ],
+  "source_sha256": "3e7d2bfbac00179792a01faeede83bca5904a92ceb5447ae49cb9e88b3535b77",
+  "actual_EEG_or_cache_payload_reads": 0,
+  "new_fits": 0,
+  "NN": 0
+}

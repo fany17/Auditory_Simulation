@@ -1,0 +1,29 @@
+{
+  "captured_UTC": "2026-12-02T07:23:16.716005+00:00",
+  "disk_total": 19919927562240,
+  "disk_free": 110401097728,
+  "required_reserve_bytes": 68719476736,
+  "available_after_reserve": 41681620992,
+  "checkpoint_upper_bound_bytes": 3656521008,
+  "input_full_float32_RAM_bytes": 7080364460,
+  "nine_VAL_float64_predictions_bytes": 211323240,
+  "proposed_new_root_limit_bytes": 8589934592,
+  "proposed_RAM_cap_per_worker_bytes": 17179869184,
+  "proposed_GPU_cap_per_worker_bytes": 17179869184,
+  "proposed_concurrency": 2,
+  "gpus": {
+    "returncode": 0,
+    "stdout": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9, NVIDIA L40, 46068, 14, 0\nGPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba, NVIDIA L40, 46068, 14, 0",
+    "stderr": ""
+  },
+  "compute_clients": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "meminfo": [
+    "MemTotal:       1584387424 kB",
+    "MemAvailable:   1559343228 kB"
+  ],
+  "admission": "CANDIDATE_ONLY; real peak and wall unknown, no NN pilot authorized in this preparation"
+}

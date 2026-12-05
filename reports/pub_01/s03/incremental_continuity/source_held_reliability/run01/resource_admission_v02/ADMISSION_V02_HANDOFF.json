@@ -1,0 +1,143 @@
+{
+  "UTC": "2026-11-30T13:02:15.663830+00:00",
+  "passed": true,
+  "scope": "Runtime admission handoff, not scientific result or final audit",
+  "protocol_sha256": "504c963102480c46e73369b08b62810ac9cf71b8f31b3e95d427d5f684a804c2",
+  "frozen_source_hashes_verified": 16,
+  "amendment_sha256": "ad2b0fd80cd1133e753826be999fcf8d58803ac5a1fde89903cc1225bc563712",
+  "keeper_sha256": "42015e7e4660f7e087bb1bb151c6c6ed5d9eb885ab3d242849f93a4df0421cfc",
+  "old_watch_absent": true,
+  "old_outer_absent": true,
+  "old_exit": {
+    "exit_code": 1,
+    "true_Popen_wait": true,
+    "elapsed_seconds": 2203.8406871389598
+  },
+  "old_exit_interpretation": "Intentional SIGTERM retirement of admission watcher; not a scientific worker failure",
+  "original_supervisor": {
+    "pid": 1742077,
+    "uid": 1012,
+    "startticks": 131229983,
+    "state": "T",
+    "exit_code": 19
+  },
+  "new_outer": {
+    "pid": 1805262,
+    "uid": 1012,
+    "startticks": 131595029,
+    "state": "S",
+    "exit_code": 0
+  },
+  "new_watch": {
+    "pid": 1805264,
+    "uid": 1012,
+    "startticks": 131595045,
+    "state": "S",
+    "exit_code": 0
+  },
+  "old_five_T_reaped": 5,
+  "worker_snapshots": [
+    {
+      "key": "W_INITIAL_seed1024",
+      "process": {
+        "pid": 1742130,
+        "uid": 1012,
+        "startticks": 131230080,
+        "state": "R",
+        "exit_code": 0
+      },
+      "updates": 81000,
+      "epoch": 5
+    },
+    {
+      "key": "W_INITIAL_seed2026",
+      "process": {
+        "pid": 1742131,
+        "uid": 1012,
+        "startticks": 131230089,
+        "state": "R",
+        "exit_code": 0
+      },
+      "updates": 107300,
+      "epoch": 6
+    },
+    {
+      "key": "W_INITIAL_seed31415",
+      "process": {
+        "pid": 1742135,
+        "uid": 1012,
+        "startticks": 131230104,
+        "state": "R",
+        "exit_code": 0
+      },
+      "updates": 80900,
+      "epoch": 5
+    },
+    {
+      "key": "T_PERSONAL_seed1024_sub-008",
+      "process": {
+        "pid": 1804938,
+        "uid": 1012,
+        "startticks": 131592912,
+        "state": "R",
+        "exit_code": 0
+      },
+      "updates": 800,
+      "epoch": 0
+    },
+    {
+      "key": "T_PERSONAL_seed1024_sub-009",
+      "process": {
+        "pid": 1804939,
+        "uid": 1012,
+        "startticks": 131592921,
+        "state": "R",
+        "exit_code": 0
+      },
+      "updates": 800,
+      "epoch": 0
+    },
+    {
+      "key": "T_PERSONAL_seed1024_sub-010",
+      "process": {
+        "pid": 1804943,
+        "uid": 1012,
+        "startticks": 131592939,
+        "state": "R",
+        "exit_code": 0
+      },
+      "updates": 800,
+      "epoch": 0
+    },
+    {
+      "key": "T_PERSONAL_seed1024_sub-011",
+      "process": {
+        "pid": 1804947,
+        "uid": 1012,
+        "startticks": 131592949,
+        "state": "S",
+        "exit_code": 0
+      },
+      "updates": 900,
+      "epoch": 0
+    },
+    {
+      "key": "T_PERSONAL_seed1024_sub-012",
+      "process": {
+        "pid": 1804951,
+        "uid": 1012,
+        "startticks": 131592965,
+        "state": "S",
+        "exit_code": 0
+      },
+      "updates": 900,
+      "epoch": 0
+    }
+  ],
+  "worker_signals_sent": 0,
+  "worker_restarts": 0,
+  "scientific_budget_changed": false,
+  "original_parent_in_memory_timeout_unchanged": true,
+  "current_W_only_hours": 24,
+  "other_fit_hours": 12
+}

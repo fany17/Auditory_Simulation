@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "reviewed_at_UTC": "2026-12-03T00:03:08.106984+00:00",
+  "protocol_sha256": "e509e73a108f2226e21d6530140ab19379aeb60951e6d7f5c538e033b5784aad",
+  "engineering_protocol_sha256": "4075d62120bfc1bf244da81c9af1187709006dcd1102d46a40c631f280205e2f",
+  "actual_source_hashes_verified": 52,
+  "actual_asset_stamps_verified": 264,
+  "immutable_personal_weight_bindings": 294,
+  "local_runtime_bytes_equal_server": true,
+  "reviewed_runtime_hashes": {
+    "": "dcb737e55fefb5fc5aea7ddaeb8fa6549f8ffadcbc7e871e1d94d824db40efc7",
+    "_run": "e614c52f9a8922c7d493570d0fc32e7c63491ef6b326da922f6b16d1226d985d",
+    "_core": "74b63813f6e2bf8dfb51820fec39aadfb31942cb0a5b5b897758451ec99bca6a",
+    "_engineering": "ee93c77223175319c145ed90c49af40aef65d51e45534cd83714bfe81ffbfd7c",
+    "_synthetic": "26c779e1d9c5150bbe2e6544b9025f47f780e14de773aa4dfe7ff023bf652c93"
+  },
+  "scientific_matrix": {
+    "roles": [
+      "P2",
+      "T64",
+      "W32",
+      "TW96"
+    ],
+    "seeds": [
+      1024,
+      2026,
+      31415
+    ],
+    "TRAIN_only_person_weighting": true,
+    "all_inner_shared_lambda_choices_frozen_before_outer": true,
+    "decompositions": 120,
+    "coefficient_vectors": 696,
+    "outer_rules": 18,
+    "outer_segments": 20754,
+    "full_expert_NN_passes": 1
+  },
+  "engineering_four_calls_pass": true,
+  "no_additional_engineering_required": true,
+  "formal_synthetic_36mock_vectors_pass": true,
+  "finite_W_and_98column_guard": true,
+  "original_failure_retained": true,
+  "fresh_only": true,
+  "resource_protection": {
+    "CPUs": 4,
+    "RSS_GiB": 32,
+    "CUDA_GiB": 8,
+    "root_GiB": 1,
+    "wall_seconds": 7200
+  },
+  "scientific_limits": [
+    "Internal exploratory CAL only; not independent confirmation",
+    "Different personal feature bases; HELD readout does not transfer to FULL weights",
+    "Unequal role dimensions; no pure capacity or novel mechanism claim",
+    "Feature prediction beyond output P control and both single branches required for joint-representation claim"
+  ],
+  "authorized_next": "Immediately launch the unique original input_v04 runner after exact owned code commit; no additional human approval, pilot, lambda expansion, or new data"
+}

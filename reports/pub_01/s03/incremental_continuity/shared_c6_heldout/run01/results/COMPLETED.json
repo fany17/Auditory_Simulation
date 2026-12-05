@@ -1,0 +1,176 @@
+{
+  "passed": true,
+  "protocol_sha256": "1ce42d209ec375b54df652b4a8a3827a0d6d4ccdb646fd4fbde94f158971189f",
+  "process": {
+    "PID": 3564998,
+    "UID": 1012,
+    "startticks": 153593166
+  },
+  "status": "POST-HOC INTERNAL EXPLORATORY HELDOUT PEOPLE",
+  "rules": [
+    {
+      "rule": "T1024",
+      "people": 13,
+      "r": 0.15178387183409503,
+      "MSE": 0.28159066491060164
+    },
+    {
+      "rule": "T2026",
+      "people": 13,
+      "r": 0.151747535711938,
+      "MSE": 0.2818286148861971
+    },
+    {
+      "rule": "T31415",
+      "people": 13,
+      "r": 0.14915029579059186,
+      "MSE": 0.2819644668498288
+    },
+    {
+      "rule": "W1024",
+      "people": 13,
+      "r": 0.15473655874916117,
+      "MSE": 0.2835334819613729
+    },
+    {
+      "rule": "W2026",
+      "people": 13,
+      "r": 0.15469151520627736,
+      "MSE": 0.2845069368921166
+    },
+    {
+      "rule": "W31415",
+      "people": 13,
+      "r": 0.15291308541016974,
+      "MSE": 0.2830125858516463
+    },
+    {
+      "rule": "C_1024",
+      "people": 13,
+      "r": 0.16744815961102938,
+      "MSE": 0.2811338746713942
+    },
+    {
+      "rule": "C_2026",
+      "people": 13,
+      "r": 0.16618246821389981,
+      "MSE": 0.28164959341949375
+    },
+    {
+      "rule": "C_31415",
+      "people": 13,
+      "r": 0.16619435823042678,
+      "MSE": 0.28078783532800744
+    },
+    {
+      "rule": "T3",
+      "people": 13,
+      "r": 0.16089443251089228,
+      "MSE": 0.2806892187067361
+    },
+    {
+      "rule": "W3",
+      "people": 13,
+      "r": 0.16297126168034484,
+      "MSE": 0.2828085569641919
+    },
+    {
+      "rule": "C6",
+      "people": 13,
+      "r": 0.17290225646310772,
+      "MSE": 0.28069900881177606
+    }
+  ],
+  "pairs": [
+    {
+      "left": "C6",
+      "right": "C_1024",
+      "people": 13,
+      "delta_r": 0.005454096852078348,
+      "delta_MSE": -0.0004348658596181737,
+      "positive_r": 12,
+      "negative_r": 1,
+      "zero_r": 0
+    },
+    {
+      "left": "C6",
+      "right": "C_2026",
+      "people": 13,
+      "delta_r": 0.006719788249207883,
+      "delta_MSE": -0.0009505846077177288,
+      "positive_r": 12,
+      "negative_r": 1,
+      "zero_r": 0
+    },
+    {
+      "left": "C6",
+      "right": "C_31415",
+      "people": 13,
+      "delta_r": 0.006707898232680918,
+      "delta_MSE": -8.882651623141998e-05,
+      "positive_r": 13,
+      "negative_r": 0,
+      "zero_r": 0
+    },
+    {
+      "left": "C6",
+      "right": "T3",
+      "people": 13,
+      "delta_r": 0.01200782395221542,
+      "delta_MSE": 9.7901050399905e-06,
+      "positive_r": 12,
+      "negative_r": 1,
+      "zero_r": 0
+    },
+    {
+      "left": "C6",
+      "right": "W3",
+      "people": 13,
+      "delta_r": 0.009930994782762855,
+      "delta_MSE": -0.0021095481524158275,
+      "positive_r": 12,
+      "negative_r": 1,
+      "zero_r": 0
+    }
+  ],
+  "counters": {
+    "T_native_windows_reconstructed": 144357,
+    "T_readout_model_records": 225,
+    "T_NN_calls": 0,
+    "T_bridge_blocks": 3516,
+    "W_model_records": 225,
+    "W_forward_calls": 3498,
+    "W_input_sample_times": 14702775,
+    "EEG_record_reads": 75,
+    "target_unique_file_reads": 9,
+    "target_record_views": 75,
+    "optimizer_updates": 0
+  },
+  "table_rows": {
+    "BLOCKS.csv": 14064,
+    "PEOPLE.csv": 156,
+    "RULES.csv": 12,
+    "GROUPS.csv": 108,
+    "PAIR_PEOPLE.csv": 65,
+    "PAIR_SUMMARY.csv": 5,
+    "C_SCORE_MEAN_REFERENCE.csv": 1,
+    "ORIGINAL_T_CHECKS.csv": 3516
+  },
+  "cache_bytes": 263949549,
+  "wall_seconds": 43.876752911135554,
+  "CPU_seconds": 40.268634813,
+  "RSS_peak": 2229321728,
+  "CUDA_peak_reserved": 48234496,
+  "CUDA_peak_allocated": 28359168,
+  "root_bytes_before_receipt": 268925505,
+  "new_T_NN": 0,
+  "optimizer_updates": 0,
+  "new_calibration": 0,
+  "personal_weights_read": 0,
+  "shared_system_not_personal_C6": true,
+  "independent_C6_seed_repeats": 0,
+  "EEG_unique_files": 75,
+  "target_unique_files": 9,
+  "T_bridge_max_r_difference": 2.220446049250313e-16,
+  "T_bridge_max_MSE_difference": 2.220446049250313e-16
+}

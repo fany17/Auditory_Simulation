@@ -1,0 +1,295 @@
+{
+  "passed": true,
+  "scope": "Actual registered startup and resource operation; science result pending",
+  "UTC": "2026-11-19T02:30:24Z",
+  "queue": {
+    "pid": 1536060,
+    "uid": 1012,
+    "startticks": 32731782,
+    "state": "S"
+  },
+  "protocol_sha256": "a3b8147de984afa4b01fd5f87e3ae8549ca882e9f344207d20dc382f5dc6c2c7",
+  "source_commit": "a8d5397",
+  "workers": [
+    {
+      "case": "1024_sub-001",
+      "actual": {
+        "pid": 1536074,
+        "uid": 1012,
+        "startticks": 32731923,
+        "state": "R"
+      },
+      "supervisor": {
+        "pid": 1536073,
+        "uid": 1012,
+        "startticks": 32731920,
+        "state": "S"
+      },
+      "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+      "slot": 0,
+      "CPU_affinity": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "threads": 14,
+      "all_thread_affinity_verified": true,
+      "actual_updates": 8000,
+      "epoch": 0,
+      "original_incumbent_block_max_abs": {
+        "r": 5.551115123125783e-17,
+        "MSE": 2.7755575615628914e-17
+      },
+      "CURRENT_bytes": 54301375
+    },
+    {
+      "case": "1024_sub-002",
+      "actual": {
+        "pid": 1536271,
+        "uid": 1012,
+        "startticks": 32735619,
+        "state": "S"
+      },
+      "supervisor": {
+        "pid": 1536270,
+        "uid": 1012,
+        "startticks": 32735616,
+        "state": "S"
+      },
+      "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+      "slot": 3,
+      "CPU_affinity": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "threads": 14,
+      "all_thread_affinity_verified": true,
+      "actual_updates": 7300,
+      "epoch": 0,
+      "original_incumbent_block_max_abs": {
+        "r": 1.1102230246251565e-16,
+        "MSE": 1.3877787807814457e-17
+      },
+      "CURRENT_bytes": 54301375
+    },
+    {
+      "case": "1024_sub-003",
+      "actual": {
+        "pid": 1536352,
+        "uid": 1012,
+        "startticks": 32737238,
+        "state": "S"
+      },
+      "supervisor": {
+        "pid": 1536351,
+        "uid": 1012,
+        "startticks": 32737236,
+        "state": "S"
+      },
+      "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+      "slot": 6,
+      "CPU_affinity": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "threads": 14,
+      "all_thread_affinity_verified": true,
+      "actual_updates": 6700,
+      "epoch": 0,
+      "original_incumbent_block_max_abs": {
+        "r": 1.1102230246251565e-16,
+        "MSE": 2.7755575615628914e-17
+      },
+      "CURRENT_bytes": 54301375
+    },
+    {
+      "case": "2026_sub-001",
+      "actual": {
+        "pid": 1536106,
+        "uid": 1012,
+        "startticks": 32733127,
+        "state": "R"
+      },
+      "supervisor": {
+        "pid": 1536097,
+        "uid": 1012,
+        "startticks": 32732237,
+        "state": "S"
+      },
+      "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+      "slot": 1,
+      "CPU_affinity": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "threads": 14,
+      "all_thread_affinity_verified": true,
+      "actual_updates": 7700,
+      "epoch": 0,
+      "original_incumbent_block_max_abs": {
+        "r": 5.551115123125783e-17,
+        "MSE": 2.7755575615628914e-17
+      },
+      "CURRENT_bytes": 54301375
+    },
+    {
+      "case": "2026_sub-002",
+      "actual": {
+        "pid": 1536312,
+        "uid": 1012,
+        "startticks": 32736586,
+        "state": "R"
+      },
+      "supervisor": {
+        "pid": 1536311,
+        "uid": 1012,
+        "startticks": 32736583,
+        "state": "S"
+      },
+      "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+      "slot": 4,
+      "CPU_affinity": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "threads": 14,
+      "all_thread_affinity_verified": true,
+      "actual_updates": 6900,
+      "epoch": 0,
+      "original_incumbent_block_max_abs": {
+        "r": 1.1102230246251565e-16,
+        "MSE": 2.7755575615628914e-17
+      },
+      "CURRENT_bytes": 54301375
+    },
+    {
+      "case": "2026_sub-003",
+      "actual": {
+        "pid": 1536373,
+        "uid": 1012,
+        "startticks": 32737569,
+        "state": "R"
+      },
+      "supervisor": {
+        "pid": 1536372,
+        "uid": 1012,
+        "startticks": 32737567,
+        "state": "S"
+      },
+      "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+      "slot": 7,
+      "CPU_affinity": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "threads": 14,
+      "all_thread_affinity_verified": true,
+      "actual_updates": 6700,
+      "epoch": 0,
+      "original_incumbent_block_max_abs": {
+        "r": 1.1102230246251565e-16,
+        "MSE": 1.3877787807814457e-17
+      },
+      "CURRENT_bytes": 54301375
+    },
+    {
+      "case": "31415_sub-001",
+      "actual": {
+        "pid": 1536206,
+        "uid": 1012,
+        "startticks": 32735301,
+        "state": "R"
+      },
+      "supervisor": {
+        "pid": 1536205,
+        "uid": 1012,
+        "startticks": 32735298,
+        "state": "S"
+      },
+      "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+      "slot": 2,
+      "CPU_affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "threads": 14,
+      "all_thread_affinity_verified": true,
+      "actual_updates": 7300,
+      "epoch": 0,
+      "original_incumbent_block_max_abs": {
+        "r": 5.551115123125783e-17,
+        "MSE": 1.3877787807814457e-17
+      },
+      "CURRENT_bytes": 54301439
+    },
+    {
+      "case": "31415_sub-002",
+      "actual": {
+        "pid": 1536332,
+        "uid": 1012,
+        "startticks": 32736903,
+        "state": "S"
+      },
+      "supervisor": {
+        "pid": 1536331,
+        "uid": 1012,
+        "startticks": 32736901,
+        "state": "S"
+      },
+      "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+      "slot": 5,
+      "CPU_affinity": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "threads": 14,
+      "all_thread_affinity_verified": true,
+      "actual_updates": 6800,
+      "epoch": 0,
+      "original_incumbent_block_max_abs": {
+        "r": 5.551115123125783e-17,
+        "MSE": 2.7755575615628914e-17
+      },
+      "CURRENT_bytes": 54301439
+    }
+  ],
+  "sum_actual_updates": 57400,
+  "all_frozen_sources_unchanged": true,
+  "concurrency_stage3_receipt_sha256": "c199ba292a5e93041922e736c705a091b0bab61ab0b1e8e3170158b6e991e9cd",
+  "GPU_snapshot_csv": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9, 4760 MiB, 46068 MiB, 100 %, 191.52 W\nGPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba, 4774 MiB, 46068 MiB, 100 %, 187.35 W\n",
+  "affinity_resource_helper": {
+    "process": {
+      "pid": 1537729,
+      "uid": 1012,
+      "startticks": 32762554
+    },
+    "source_sha256": "f948c98c012dda003d7c63d5ee0b2e706b855e5cf1e68e208a42f952bb574bd9",
+    "protocol_sha256": "a3b8147de984afa4b01fd5f87e3ae8549ca882e9f344207d20dc382f5dc6c2c7",
+    "UTC": "2026-11-19T02:29:07Z",
+    "scope": "Only registered trainer threads, UID/startticks/argv/Tgid checked",
+    "prior_full_thread_affinity_not_claimed": true,
+    "signals_sent": 0,
+    "scientific_source_changes": 0
+  },
+  "affinity_corrected_threads": 24,
+  "affinity_correction_first_UTC": "2026-11-19T02:29:07Z",
+  "affinity_correction_last_UTC": "2026-11-19T02:29:07Z",
+  "before_correction_full_thread_four_CPU_claimed": false,
+  "formal_workers_restarted": 0,
+  "signals_to_workers": 0
+}

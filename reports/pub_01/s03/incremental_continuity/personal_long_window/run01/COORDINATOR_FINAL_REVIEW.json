@@ -1,0 +1,132 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "primary_performance": "NO_GO",
+  "goal": "ACTIVE",
+  "report_sha256": "5b30c4d751a5fc39de4e0cf529e9d1a724861413efd2a00da7e9e82d66edd959",
+  "executor_review_sha256": "35af17ed19db3cf05b49d10c98398d374a0e61e3ad5012d3b2f808755ec0c622",
+  "next_scope_at_review_sha256": "efc3702a1e4f400086f909cb2b1d31d33c00e6b6d56d3c9fae9605fe11730e59",
+  "canonical_figures": [
+    {
+      "path": "report_v01/01_PERFORMANCE.png",
+      "sha256": "f4e41d41579d805853549733164b0621c68975f848897ecc8b966c583b2cc934",
+      "actual_visual_review": true
+    },
+    {
+      "path": "report_v01/02_ALL_TRAJECTORIES.png",
+      "sha256": "671ea2d37fc1a6da51777344607ed584d393b5663b96a07250bc5ffeb5cfbc2f",
+      "actual_visual_review": true
+    },
+    {
+      "path": "report_v01/03_PEOPLE.png",
+      "sha256": "ba5b66e98bafc8ab7058437a6e594ad558ed29f3773fa43ee0d0b376dc885b12",
+      "actual_visual_review": true
+    },
+    {
+      "path": "report_v01/04_STORIES.png",
+      "sha256": "c3d02dc0221bee225ee8a4660b400b68cf06131d2f27770a02ad2461f3d929cd",
+      "actual_visual_review": true
+    },
+    {
+      "path": "report_v01/05_COST_AND_SELECTION.png",
+      "sha256": "77b32a00b99643fb9b46cb8c0bf22106dcd8f7c7c9802f7aee9cc3ff66491888",
+      "actual_visual_review": true
+    }
+  ],
+  "tables": [
+    {
+      "path": "report_v01/BLOCKS.csv",
+      "rows": 27824,
+      "sha256": "4c26072d63b934583fcb4997fdafad14856be4484ea01dab11cd7b323873e000"
+    },
+    {
+      "path": "report_v01/CASES.csv",
+      "rows": 147,
+      "sha256": "71587f883b6d7225ded40082c16c62284b87ff0441a0f56f0a076ce53ff239fe"
+    },
+    {
+      "path": "report_v01/ENSEMBLE_PAIRS.csv",
+      "rows": 98,
+      "sha256": "10e02c3ae95970e53ea700b2da8f366a7712e1691c9d29d05bc7ec13eaaacff6"
+    },
+    {
+      "path": "report_v01/ENSEMBLE_SUMMARY.csv",
+      "rows": 2,
+      "sha256": "8f9788c7487c215c3ea6cf27e6f4934da1d4d08c14412a9432e5040eab2baf34"
+    },
+    {
+      "path": "report_v01/EPOCHS.csv",
+      "rows": 1735,
+      "sha256": "169dffa16f2b6c3f30b9888e7e101f8ad3325b3fa732805f0617d19e46bcc1c9"
+    },
+    {
+      "path": "report_v01/GROUP_PAIRS.csv",
+      "rows": 60,
+      "sha256": "b3e9e78ef842e24669f14079ece383649aa3b28412f7db7069a0eeded3abf67f"
+    },
+    {
+      "path": "report_v01/GROUPS.csv",
+      "rows": 185,
+      "sha256": "c031d0b15120bf573924d134e86f04a9c948905f3595d59c1fb0267b5d51a2cc"
+    },
+    {
+      "path": "report_v01/MACRO.csv",
+      "rows": 37,
+      "sha256": "9256fcf12727d7271e1c505f0ae352fb4ec7ad29d81bf4e0629e5c13f593e17c"
+    },
+    {
+      "path": "report_v01/MEAN.csv",
+      "rows": 17,
+      "sha256": "e01c33abbd43396a20e97d5fff5988d857a771ceb9fc1f224ec75fd295038d43"
+    },
+    {
+      "path": "report_v01/PAIR_PEOPLE.csv",
+      "rows": 441,
+      "sha256": "e99e4452af45609f330abb636f7a77c097efd2d39e46bc57120cb5c54c5e75b3"
+    },
+    {
+      "path": "report_v01/PAIR_PEOPLE_MEAN.csv",
+      "rows": 147,
+      "sha256": "c9ae56682612028a06f52342bfa4fbe9f6d3a1980471bc79c2fb2737f00882a1"
+    },
+    {
+      "path": "report_v01/PAIR_SUMMARY.csv",
+      "rows": 12,
+      "sha256": "fb0c264bbc889985333587d53fa152f6b2c74582db15eda5888a2ff42d364fd1"
+    },
+    {
+      "path": "report_v01/PEOPLE.csv",
+      "rows": 1813,
+      "sha256": "736c83de9d4f9341e954633f2b074dd5c0b4edd700ecbbbdb5d4119818dddc24"
+    },
+    {
+      "path": "report_v01/REFERENCE_PEOPLE.csv",
+      "rows": 441,
+      "sha256": "915eae69c615a94161a72256577e69674c6e850668e9ddff0abb99483821b3f4"
+    }
+  ],
+  "appendix_checks": {
+    "MACRO": [
+      37,
+      185
+    ],
+    "CASES": [
+      147,
+      1764
+    ],
+    "PAIR_PEOPLE_MEAN": [
+      147,
+      735
+    ],
+    "ENSEMBLE_PAIRS": [
+      98,
+      490
+    ],
+    "total_rows": 429,
+    "total_cells": 3174,
+    "numeric_display_tolerance": "1e-11 + 1e-11*abs(source), otherwise literal equality",
+    "local_report_links": 31
+  },
+  "independent_numeric_receipt_sha256": "c39c22b2b19818813d7939aa5cae4379089afc1aa5931521e32e25da166637ce",
+  "new_scientific_computation_for_this_review": 0,
+  "archive_review": "pending executor archive; this receipt is not an archive/browser-rendering claim"
+}

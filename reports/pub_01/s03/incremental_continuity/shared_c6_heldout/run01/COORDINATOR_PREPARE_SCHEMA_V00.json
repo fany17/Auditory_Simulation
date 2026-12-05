@@ -1,0 +1,11 @@
+{
+  "passed": false,
+  "attempts": 2,
+  "source": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_shared_heldout_audit_prepare_schema_v00_20261203.py",
+  "source_sha256": "29547663ed73ed41f54602fa292776e8850c310248b70382da2c9b1413ace144",
+  "error": "Metadata equality incorrectly assumed story==source_family; audiobook_14_1 and _14_2 share one family",
+  "correction": "Compare original row fields individually; aggregate nine target/story labels, retain source_family separately as original metadata",
+  "arrays_read": 0,
+  "NN": 0,
+  "optimizer_updates": 0
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "metadata-only CLI failure",
+  "exit_code": 1,
+  "source_sha256": "c9cf3bc5624743e11fa579dfb0c1f26ae60e19a96e83396cb68cc9c82e2842f9",
+  "error": "FileNotFoundError: original mask was incorrectly addressed under /sata5; actual frozen mask is under /home/fanyu.",
+  "signal_array_reads": 0,
+  "NN": 0,
+  "optimizer_updates": 0,
+  "original_source_preserved": true,
+  "correction": "V02 uses the actual pinned /home mask; formal D34 sources and results unchanged."
+}

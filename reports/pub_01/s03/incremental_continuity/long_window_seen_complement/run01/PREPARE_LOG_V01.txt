@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_seen_complement_20261204/input_v01/pub_01_s03_ss07_long_window_seen_complement.py", line 148, in <module>
+    parser=argparse.ArgumentParser();parser.add_argument('action',choices=['synthetic','prepare','launch','supervise','run']);parser.add_argument('--resume',action='store_true');a=parser.parse_args();need(not a.resume,'Fresh-only refusal before arrays');globals()[a.action]()
+                                                                                                                                                                                                                                                              ~~~~~~~~~~~~~~~~~~~^^
+  File "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_seen_complement_20261204/input_v01/pub_01_s03_ss07_long_window_seen_complement.py", line 66, in prepare
+    ep=r['eeg_path'];need(stamp(ep)==p40['inputs'][ep] and c['input_stamps'][ep]==p40['inputs'][ep],'Original EEG trusted stamp without target reads');inputs[ep]=p40['inputs'][ep]
+                                                           ~~~~~~~~~~~~~~~~~^^^^
+KeyError: '/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-002/ses-shortstories01/sub-002_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_2_2_eeg.npy'

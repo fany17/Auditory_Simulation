@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "initialization": [
+    {
+      "seed": 1024,
+      "common_sha256": "cd80e7fbbf35222271e8e5f57c939517d404482b37f0fab3136d34e08b1f5257",
+      "L_E": 628131,
+      "L_EM": 632001
+    },
+    {
+      "seed": 2026,
+      "common_sha256": "ea6684b7429d05c9737e5df72a1a00a4151e7a4a86d1b0d598f35403e0a73f76",
+      "L_E": 628131,
+      "L_EM": 632001
+    },
+    {
+      "seed": 31415,
+      "common_sha256": "3aab3a6748a9dfda1e01dfe6c7a5324152a2ca04e0568272c7535c19073a8f98",
+      "L_E": 628131,
+      "L_EM": 632001
+    }
+  ],
+  "sentinel_mapping": true,
+  "PCC": [
+    {
+      "case": "random",
+      "gradient_maxabs": 7.806255641895632e-18,
+      "gradient_norm": 0.20973608574515176
+    },
+    {
+      "case": "constant_prediction",
+      "gradient_maxabs": 5.684341886080802e-14,
+      "gradient_norm": 1798.6923213704124
+    },
+    {
+      "case": "constant_target",
+      "gradient_maxabs": 0.0,
+      "gradient_norm": 0.0
+    },
+    {
+      "case": "both_constant",
+      "gradient_maxabs": 0.0,
+      "gradient_norm": 0.0
+    }
+  ],
+  "synthetic_full_network_parameters_connected": true,
+  "native_tail": [
+    {
+      "n": 1920,
+      "native_windows": 1
+    },
+    {
+      "n": 1921,
+      "native_windows": 2
+    },
+    {
+      "n": 4000,
+      "native_windows": 3
+    },
+    {
+      "n": 6000,
+      "native_windows": 4
+    }
+  ],
+  "permutation_sha256": "bc8ecc2eee59499cff15ff290304e87c8f8037aaa6fb6e96a47b0bc9dd8b79b6",
+  "real_EEG_NN": 0,
+  "optimizer_updates": 0
+}

@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "source_sha256": "5a0141f16d4c79fc48a08b279972ed7430347e5ec6b0e143536f66c03998401b",
+  "N": 1121,
+  "full320_prefix": 960,
+  "true_tail_EEG_input": [
+    801,
+    1121
+  ],
+  "original_Hann_target_support": [
+    1,
+    1055
+  ],
+  "supervised_tail": [
+    960,
+    1055
+  ],
+  "masked_tail": [
+    1055,
+    1121
+  ],
+  "corrected_figure_sha256": "7d0c378efc45be6468db22c9e391d710b260fe13bdd17823a7b3726ad7d4a7a0",
+  "original_V01_preserved": true,
+  "V01_limitation": "N1001 positive Hann support ends at959 exclusive; nominal960:1001 tail contains no legal supervision. V02 uses an actual valid synthetic tail.",
+  "real_data_reads": 0,
+  "expert_NN": 0,
+  "optimizer_updates": 0,
+  "other_six_figures_changed": false
+}

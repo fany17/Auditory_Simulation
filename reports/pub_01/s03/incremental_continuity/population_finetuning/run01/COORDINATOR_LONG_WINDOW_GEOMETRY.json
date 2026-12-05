@@ -1,0 +1,60 @@
+{
+  "inventory_sha256": "9f9ccde5d9645213ce88adba6833ccba8ea3a4c685871ab18c7d55dc612f8732",
+  "arrays": 0,
+  "NN": 0,
+  "fit": 0,
+  "phase": {
+    "train": {
+      "records": 426,
+      "common_points": 24297126,
+      "full_tiles": 12475,
+      "tail_tiles": 420,
+      "deployment_tiles": 12895,
+      "deployment_calls_B8_per_record": 1777,
+      "deployment_input_points": 24758400,
+      "saved_prediction_points": 24297126,
+      "tail_retained_points": 345126,
+      "train_windows_1920_hop960": 24686,
+      "max_record_points": 76250
+    },
+    "val": {
+      "records": 49,
+      "common_points": 2935045,
+      "full_tiles": 1511,
+      "tail_tiles": 49,
+      "deployment_tiles": 1560,
+      "deployment_calls_B8_per_record": 212,
+      "deployment_input_points": 2995200,
+      "saved_prediction_points": 2935045,
+      "tail_retained_points": 33925,
+      "train_windows_1920_hop960": 2977,
+      "max_record_points": 67520
+    }
+  },
+  "fits": 6,
+  "seeds": [
+    1024,
+    2026,
+    31415
+  ],
+  "epochs_per_fit": 60,
+  "updates": 1110960,
+  "tail_batch": 6,
+  "TRAIN_windows": 8886960,
+  "EEG_and_envelope_presentations_each": 17062963200,
+  "Mel_scalar_presentations_joint_only": 85314816000,
+  "validation": {
+    "passes": 360,
+    "calls": 76320,
+    "windows": 561600,
+    "input_points": 1078272000
+  },
+  "selected_calibration": {
+    "fits": 6,
+    "calls": 10662,
+    "windows": 77370,
+    "input_points": 148550400,
+    "positive_global_affine_solves": 6
+  },
+  "selected_and_final_env3head_FP64_cache_bytes": 845292960
+}

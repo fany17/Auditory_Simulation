@@ -1,0 +1,168 @@
+{
+  "passed": true,
+  "source_sha256": "8b6a8765d4f601578cc4021b893c3ecd33c187038bcf9e9302a33c2f5bc640e9",
+  "tolerance": 1e-10,
+  "maximum_gradient_difference": 2.220446049250313e-16,
+  "checked_K_initial_rows": 15,
+  "TRAIN_cache_records": 915,
+  "rows": [
+    {
+      "seed": 1024,
+      "method": "BATCH_STEP512",
+      "MSE": 0.1904240234204432,
+      "r": 0.3558002673817685,
+      "dMSE_db": 0.00035834938209055635,
+      "dPearsonLoss_db": -0.0057390317948739205,
+      "hybrid_derivative": -0.000861126853302339,
+      "maximum_gradient_difference": 1.734723475976807e-18
+    },
+    {
+      "seed": 1024,
+      "method": "BATCH_WINDOW512",
+      "MSE": 0.19043029835572986,
+      "r": 0.35582490344967543,
+      "dMSE_db": 0.00035837151892722136,
+      "dPearsonLoss_db": -0.005738242876730168,
+      "hybrid_derivative": -0.0008609513602042566,
+      "maximum_gradient_difference": 1.734723475976807e-18
+    },
+    {
+      "seed": 1024,
+      "method": "PERSON_WINDOW512",
+      "MSE": 0.20533581732623477,
+      "r": 0.3451712356163681,
+      "dMSE_db": 0.0005005200206816093,
+      "dPearsonLoss_db": -0.005851240358484064,
+      "hybrid_derivative": -0.0007698320551515253,
+      "maximum_gradient_difference": 2.220446049250313e-16
+    },
+    {
+      "seed": 1024,
+      "method": "PERSON_BLOCK3840_CLAMP",
+      "MSE": 0.20427184600187678,
+      "r": 0.34513622346356154,
+      "dMSE_db": 0.00048062290786303274,
+      "dPearsonLoss_db": -0.005913544071797597,
+      "hybrid_derivative": -0.0007982104880690933,
+      "maximum_gradient_difference": 1.1102230246251565e-16
+    },
+    {
+      "seed": 1024,
+      "method": "PERSON_BLOCK3840_PHYSICAL_DEFINED",
+      "MSE": 0.20427184600187678,
+      "r": 0.34513622346356154,
+      "dMSE_db": 0.00048062290786303274,
+      "dPearsonLoss_db": -0.005913544071797597,
+      "hybrid_derivative": -0.0007982104880690933,
+      "maximum_gradient_difference": 1.1102230246251565e-16
+    },
+    {
+      "seed": 2026,
+      "method": "BATCH_STEP512",
+      "MSE": 0.18817403274977518,
+      "r": 0.3625915474460695,
+      "dMSE_db": 5.413380077598773e-06,
+      "dPearsonLoss_db": -0.006145713012257607,
+      "hybrid_derivative": -0.0012248118983894424,
+      "maximum_gradient_difference": 8.673617379884035e-19
+    },
+    {
+      "seed": 2026,
+      "method": "BATCH_WINDOW512",
+      "MSE": 0.18817899292221013,
+      "r": 0.36260729302349304,
+      "dMSE_db": 5.538033377759662e-06,
+      "dPearsonLoss_db": -0.006147694075559832,
+      "hybrid_derivative": -0.0012251083884097587,
+      "maximum_gradient_difference": 8.673617379884035e-19
+    },
+    {
+      "seed": 2026,
+      "method": "PERSON_WINDOW512",
+      "MSE": 0.20278980569366747,
+      "r": 0.35209250589321006,
+      "dMSE_db": 7.588320155371791e-05,
+      "dPearsonLoss_db": -0.006241415390238187,
+      "hybrid_derivative": -0.0011875765168046632,
+      "maximum_gradient_difference": 1.1102230246251565e-16
+    },
+    {
+      "seed": 2026,
+      "method": "PERSON_BLOCK3840_CLAMP",
+      "MSE": 0.2016748283414745,
+      "r": 0.3517631402512529,
+      "dMSE_db": 6.526863112336833e-05,
+      "dPearsonLoss_db": -0.006144902691194487,
+      "hybrid_derivative": -0.0011767656333402027,
+      "maximum_gradient_difference": 8.673617379884035e-19
+    },
+    {
+      "seed": 2026,
+      "method": "PERSON_BLOCK3840_PHYSICAL_DEFINED",
+      "MSE": 0.2016748283414745,
+      "r": 0.3517631402512529,
+      "dMSE_db": 6.526863112336833e-05,
+      "dPearsonLoss_db": -0.006144902691194487,
+      "hybrid_derivative": -0.0011767656333402027,
+      "maximum_gradient_difference": 8.673617379884035e-19
+    },
+    {
+      "seed": 31415,
+      "method": "BATCH_STEP512",
+      "MSE": 0.18737639506557988,
+      "r": 0.36752494590162366,
+      "dMSE_db": -0.00015998836928796733,
+      "dPearsonLoss_db": -0.006573402711237021,
+      "hybrid_derivative": -0.0014426712376777783,
+      "maximum_gradient_difference": 8.673617379884035e-19
+    },
+    {
+      "seed": 31415,
+      "method": "BATCH_WINDOW512",
+      "MSE": 0.18738385158566503,
+      "r": 0.3675307166772127,
+      "dMSE_db": -0.00015973372421649508,
+      "dPearsonLoss_db": -0.006573904653850396,
+      "hybrid_derivative": -0.0014425679101432753,
+      "maximum_gradient_difference": 8.673617379884035e-19
+    },
+    {
+      "seed": 31415,
+      "method": "PERSON_WINDOW512",
+      "MSE": 0.20188933711610832,
+      "r": 0.3570870424632383,
+      "dMSE_db": -6.656354435613777e-05,
+      "dPearsonLoss_db": -0.006558333584105368,
+      "hybrid_derivative": -0.0013649175523059837,
+      "maximum_gradient_difference": 1.1102230246251565e-16
+    },
+    {
+      "seed": 31415,
+      "method": "PERSON_BLOCK3840_CLAMP",
+      "MSE": 0.20079108724817255,
+      "r": 0.35714441436881694,
+      "dMSE_db": -7.412227284645561e-05,
+      "dPearsonLoss_db": -0.006505717857498575,
+      "hybrid_derivative": -0.0013604413897768796,
+      "maximum_gradient_difference": 2.220446049250313e-16
+    },
+    {
+      "seed": 31415,
+      "method": "PERSON_BLOCK3840_PHYSICAL_DEFINED",
+      "MSE": 0.20079108724817255,
+      "r": 0.35714441436881694,
+      "dMSE_db": -7.412227284645561e-05,
+      "dPearsonLoss_db": -0.006505717857498575,
+      "hybrid_derivative": -0.0013604413897768796,
+      "maximum_gradient_difference": 2.220446049250313e-16
+    }
+  ],
+  "method": "Independent centered covariance identities; d alpha/db = 1/8 at zero",
+  "CPU_seconds": 10.851942600000001,
+  "elapsed_seconds": 10.71883900417015,
+  "peak_RSS_bytes": 63336448,
+  "real_expert_NN_calls": 0,
+  "optimizer_updates": 0,
+  "VAL_array_reads": 0,
+  "final_gate_file_reads": 0
+}

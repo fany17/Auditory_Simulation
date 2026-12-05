@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "core_sha256": "3b4cb5418eb5c1a59b83d82c2a54ec102b2434cf22b0aca2f50617f7f896d493",
+  "manual_history_max_error": 1.5265566588595902e-15,
+  "future_perturbation_pass": true,
+  "target_invariance_pass": true,
+  "TRAIN_phase_mock_checks": [
+    {
+      "offset": 0,
+      "full_phase_windows": 100,
+      "counts": {
+        "T_calls": 1,
+        "T_input_windows": 64,
+        "T_retained_windows": 3
+      }
+    },
+    {
+      "offset": 62,
+      "full_phase_windows": 65,
+      "counts": {
+        "T_calls": 2,
+        "T_input_windows": 65,
+        "T_retained_windows": 3
+      }
+    },
+    {
+      "offset": 64,
+      "full_phase_windows": 67,
+      "counts": {
+        "T_calls": 1,
+        "T_input_windows": 3,
+        "T_retained_windows": 3
+      }
+    }
+  ],
+  "real_expert_NN_calls": 0,
+  "new_fits": 0,
+  "synthetic_mock_forward_calls": 4,
+  "CPU_seconds": 0.015574691999999946,
+  "elapsed_seconds": 0.01054790080524981
+}

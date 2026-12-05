@@ -1,0 +1,226 @@
+{
+  "scope": "source and existing JSON only; conditional feasibility, not frozen experiment protocol",
+  "source_protocol_sha256": "504c963102480c46e73369b08b62810ac9cf71b8f31b3e95d427d5f684a804c2",
+  "sources": [
+    {
+      "role": "T encoder",
+      "path": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_strong_baselines_20261015/transformer_available01/input/pub_01_s03_method_models.py",
+      "sha256": "201bf542823d4733fe81a7938a9508ada90b37c677dc46097389f893537dbea3",
+      "bytes": 8151,
+      "line_ranges": [
+        [
+          13,
+          44
+        ],
+        [
+          47,
+          64
+        ]
+      ]
+    },
+    {
+      "role": "T native/physical bridge",
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_personal_transformer_control_20261118/input/pub_01_s03_ss07_personal_transformer_core.py",
+      "sha256": "0d07c2fa1c7857aadf4d02f35403032a09e1f1a4770aca1e1c358f17ec1b4be9",
+      "bytes": 16631,
+      "line_ranges": [
+        [
+          152,
+          202
+        ],
+        [
+          306,
+          317
+        ]
+      ]
+    },
+    {
+      "role": "T global64 native calls",
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_reliability_core_20261130.py",
+      "sha256": "3b4cb5418eb5c1a59b83d82c2a54ec102b2434cf22b0aca2f50617f7f896d493",
+      "bytes": 8320,
+      "line_ranges": [
+        [
+          83,
+          106
+        ]
+      ]
+    },
+    {
+      "role": "W author",
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/author/EEGWaveRegressor.py",
+      "sha256": "bac621abfd5c4553d9b4be790da7e5af81d26932ee3e0dede86564503950f0f0",
+      "bytes": 6706,
+      "line_ranges": [
+        [
+          119,
+          160
+        ]
+      ]
+    },
+    {
+      "role": "W original continuous",
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/input_v04/pub_01_s03_ss07_seawave_seen_model.py",
+      "sha256": "0f93102c789c99d7cccb0a956053dff9fc2f7e692a503fbfd20ccd59682ec350",
+      "bytes": 4192,
+      "line_ranges": [
+        [
+          61,
+          78
+        ]
+      ]
+    },
+    {
+      "role": "W geometry",
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/input_v04/pub_01_s03_ss07_seawave_seen_data.py",
+      "sha256": "641d87896e3daf0e5c9b8e9c8d34d200b26d5afd7214a764925f6566a6d0a3d0",
+      "bytes": 6545,
+      "line_ranges": [
+        [
+          23,
+          23
+        ]
+      ]
+    },
+    {
+      "role": "D33 fold and personal starts",
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_source_held_reliability_20261130/input_v03/pub_01_s03_ss07_source_held_core.py",
+      "sha256": "fc6810ea6019fb791060e60d4c229b6748b398121c8cf9a823747a28b2a5b2c3",
+      "bytes": 23654,
+      "line_ranges": [
+        [
+          31,
+          45
+        ],
+        [
+          119,
+          144
+        ]
+      ]
+    },
+    {
+      "role": "D33 fixed bindings and one-pass prediction",
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_source_held_reliability_20261130/input_v03/pub_01_s03_ss07_source_held_evaluate.py",
+      "sha256": "156106fbbed71114e96655b56b187773e23bf0af41ff682b2314d8f5614816e2",
+      "bytes": 18627,
+      "line_ranges": [
+        [
+          27,
+          88
+        ]
+      ]
+    }
+  ],
+  "conditional_geometry": {
+    "T_model_records": 255,
+    "W_model_records": 255,
+    "T_calls": 2478,
+    "T_input_windows": 158592,
+    "T_retained_windows": 143241,
+    "W_calls": 3480,
+    "W_input_sample_times": 14587656
+  },
+  "records": 85,
+  "people": 49,
+  "physical_record_points": 4595952,
+  "Hann_valid_points": 4591702,
+  "segments": 1153,
+  "segment_points": 4427520,
+  "representations": {
+    "T_preprojection_channels": 64,
+    "W_preprojection_channels": 32,
+    "T_native_window": 192,
+    "T_hop": 96,
+    "W_CORE": 4096,
+    "W_halo": 124,
+    "T_effective_physical_radius": 190,
+    "W_effective_physical_radius": 124
+  },
+  "storage": {
+    "full_FP32_all3seed_bytes": 5294536704,
+    "segment_FP32_all3seed_bytes": 5100503040,
+    "full_FP64_all3seed_bytes": 10589073408,
+    "segment_FP64_all3seed_bytes": 10201006080,
+    "native_T_all_retained_FP32_bytes": 7040581632,
+    "T_one_global64_preprojection_FP32_bytes": 3145728,
+    "W_maximum_input_length": 4344,
+    "W_one_preprojection_FP32_bytes": 556032,
+    "maximum_record_points": 59956,
+    "one_record_T_FP64_accumulation_bytes": 30697472,
+    "outer_12role_corrections_FP64_bytes": 425041920
+  },
+  "conditional_readout": {
+    "roles": [
+      "T64",
+      "W32",
+      "TW96",
+      "physical_TW2"
+    ],
+    "feature_dims": [
+      64,
+      32,
+      96,
+      2
+    ],
+    "parameters_including_intercept": [
+      65,
+      33,
+      97,
+      3
+    ],
+    "three_seed_all_roles_parameters": 594,
+    "actual_decompositions": 120,
+    "actual_inner_coefficient_vectors": 648,
+    "actual_outer_vectors": 48,
+    "all_actual_vectors": 696,
+    "all_coefficients_raw_bytes": 275616,
+    "inner_segment_rows": 373572,
+    "inner_person_rows": 19008,
+    "inner_candidate_seed_rows": 432,
+    "outer_rules": 18,
+    "outer_segment_rows": 20754,
+    "outer_person_rows": 882,
+    "outer_family_rows": 72,
+    "shared_inner_lambdas_per_outer_per_role": true,
+    "fit_authorized_now": false
+  },
+  "measured_references": {
+    "D33_full_CAL_VAL_gates_wall": 227.90010759490542,
+    "D33_gate_wall": 40.67421763087623,
+    "D33_non_gate_residual_wall": 187.2258899640292,
+    "D33_CPU_seconds": 241.003510706,
+    "D33_peak_RSS": 2373984256,
+    "D33_peak_CUDA_reserved": 358612992,
+    "D30_VAL_only_full_scalar_wall": 46.008213789900765,
+    "CAL_call_fraction": 0.6088289393010423,
+    "heuristic_CAL_scalar_wall": 113.98853999649356,
+    "feature_hook_transfer_Hann_time_measured": false
+  },
+  "current_resources": {
+    "SATA_free_bytes": 80554098688,
+    "MemAvailable_bytes": 1596921298944,
+    "SATA_reserve_bytes": 68719476736
+  },
+  "fixed_personal_checkpoints": {
+    "count": 294,
+    "each_stage": 147,
+    "each_seed": 98,
+    "receipt_identity_list_sha256": "b1c8a00929f71b9518ee08d95feb26b0629413a545bf12278badd1bd0ce0beb8",
+    "state_bytes_total": 6286699110,
+    "CURRENT_template": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_source_held_reliability_20261130/fits/{T_PERSONAL|W_PERSONAL}_seed{seed}_{subject}/CURRENT.pt",
+    "source_receipts_template": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_source_held_reliability_20261130/fits/{key}/COMPLETED.json",
+    "previously_audited_weight_SHA_referenced": true,
+    "state_rehashed_or_decoded_now": false
+  },
+  "scientific_arrays_read": 0,
+  "checkpoint_tensor_decodes": 0,
+  "new_NN": 0,
+  "new_fits": 0,
+  "wall_seconds": 0.036094438983127475,
+  "metadata_runner": {
+    "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/ss07_internal_readout_feasibility_20261203_v02.py",
+    "sha256": "bc07675794e347727857980a12a032b7f35730c8e26ad821146ad4d0fb7cbdca",
+    "execution": "SSH command actual exit0, stdlib only",
+    "superseded_three_role_source_preserved": "/sata5/fanyu/auditory_simulation_m6a/pub_01/ss07_internal_readout_feasibility_20261203.py"
+  }
+}

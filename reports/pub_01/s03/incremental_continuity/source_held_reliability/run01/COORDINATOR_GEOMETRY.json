@@ -1,0 +1,472 @@
+{
+  "passed": true,
+  "scope": "integer metadata only; no validation of neural outputs",
+  "inputs": [
+    {
+      "path": "E:\\BCI_LFP_EEG\\Project\\0_EEG_Explanation_Auditory\\_worktrees\\Auditory_Simulation_ss06\\reports\\pub_01\\s03\\incremental_continuity\\personal_transformer_control\\run01\\INPUTS.json",
+      "sha256": "f433f21f7652dc4953c2de1950db05b09ae88baa4519f7a4f1238287e801f70c"
+    },
+    {
+      "path": "E:\\BCI_LFP_EEG\\Project\\0_EEG_Explanation_Auditory\\_worktrees\\Auditory_Simulation_ss06\\reports\\pub_01\\s03\\incremental_continuity\\crossfit_output\\run01\\FOLD_AND_BUDGET_CANDIDATE_V2.json",
+      "sha256": "6638a00d673fb6eebbe5353d97d14b21800c19ddf0d9ac4a600cde0440740c83"
+    }
+  ],
+  "source_sha256": "0ef9c5d92ab49b67d1f63e2098884976bb9666b4c09c0c603e3c65711285b2c7",
+  "held_families": [
+    "audiobook_1",
+    "audiobook_10",
+    "audiobook_12",
+    "audiobook_2",
+    "audiobook_8",
+    "podcast_1",
+    "podcast_12",
+    "podcast_16",
+    "podcast_17",
+    "podcast_2",
+    "podcast_6",
+    "podcast_8"
+  ],
+  "shared_records": 282,
+  "personal_records": 220,
+  "calibration_records": 85,
+  "personal_per_seed_epoch": {
+    "sub-001": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 54873,
+      "native192_input_sample_times": 10535616,
+      "native_forward_batches": 7006
+    },
+    "sub-002": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 53678,
+      "native192_input_sample_times": 10306176,
+      "native_forward_batches": 7006
+    },
+    "sub-003": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 54246,
+      "native192_input_sample_times": 10415232,
+      "native_forward_batches": 7006
+    },
+    "sub-005": {
+      "physical512_spans": 47453,
+      "nominal_target_points": 24295936,
+      "valid_target_points": 24294821,
+      "native192_windows": 45063,
+      "native192_input_sample_times": 8652096,
+      "native_forward_batches": 5932
+    },
+    "sub-007": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 54252,
+      "native192_input_sample_times": 10416384,
+      "native_forward_batches": 7006
+    },
+    "sub-008": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 54213,
+      "native192_input_sample_times": 10408896,
+      "native_forward_batches": 7006
+    },
+    "sub-009": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 54213,
+      "native192_input_sample_times": 10408896,
+      "native_forward_batches": 7006
+    },
+    "sub-010": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 53112,
+      "native192_input_sample_times": 10197504,
+      "native_forward_batches": 7006
+    },
+    "sub-011": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 53672,
+      "native192_input_sample_times": 10305024,
+      "native_forward_batches": 7006
+    },
+    "sub-012": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 53653,
+      "native192_input_sample_times": 10301376,
+      "native_forward_batches": 7006
+    },
+    "sub-013": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 53704,
+      "native192_input_sample_times": 10311168,
+      "native_forward_batches": 7006
+    },
+    "sub-014": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 54332,
+      "native192_input_sample_times": 10431744,
+      "native_forward_batches": 7006
+    },
+    "sub-015": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 54299,
+      "native192_input_sample_times": 10425408,
+      "native_forward_batches": 7006
+    },
+    "sub-016": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 54873,
+      "native192_input_sample_times": 10535616,
+      "native_forward_batches": 7006
+    },
+    "sub-018": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 54873,
+      "native192_input_sample_times": 10535616,
+      "native_forward_batches": 7006
+    },
+    "sub-019": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 53764,
+      "native192_input_sample_times": 10322688,
+      "native_forward_batches": 7006
+    },
+    "sub-020": {
+      "physical512_spans": 47453,
+      "nominal_target_points": 24295936,
+      "valid_target_points": 24294821,
+      "native192_windows": 45649,
+      "native192_input_sample_times": 8764608,
+      "native_forward_batches": 5932
+    },
+    "sub-021": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 54246,
+      "native192_input_sample_times": 10415232,
+      "native_forward_batches": 7006
+    },
+    "sub-022": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 53672,
+      "native192_input_sample_times": 10305024,
+      "native_forward_batches": 7006
+    },
+    "sub-023": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 53653,
+      "native192_input_sample_times": 10301376,
+      "native_forward_batches": 7006
+    },
+    "sub-024": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 53678,
+      "native192_input_sample_times": 10306176,
+      "native_forward_batches": 7006
+    },
+    "sub-025": {
+      "physical512_spans": 47453,
+      "nominal_target_points": 24295936,
+      "valid_target_points": 24294821,
+      "native192_windows": 46283,
+      "native192_input_sample_times": 8886336,
+      "native_forward_batches": 5932
+    },
+    "sub-026": {
+      "physical512_spans": 56045,
+      "nominal_target_points": 28695040,
+      "valid_target_points": 28693849,
+      "native192_windows": 54332,
+      "native192_input_sample_times": 10431744,
+      "native_forward_batches": 7006
+    },
+    "sub-043": {
+      "physical512_spans": 26889,
+      "nominal_target_points": 13767168,
+      "valid_target_points": 13765509,
+      "native192_windows": 25856,
+      "native192_input_sample_times": 4964352,
+      "native_forward_batches": 3362
+    },
+    "sub-044": {
+      "physical512_spans": 26889,
+      "nominal_target_points": 13767168,
+      "valid_target_points": 13765509,
+      "native192_windows": 25856,
+      "native192_input_sample_times": 4964352,
+      "native_forward_batches": 3362
+    },
+    "sub-045": {
+      "physical512_spans": 26889,
+      "nominal_target_points": 13767168,
+      "valid_target_points": 13765509,
+      "native192_windows": 26411,
+      "native192_input_sample_times": 5070912,
+      "native_forward_batches": 3362
+    },
+    "sub-046": {
+      "physical512_spans": 26889,
+      "nominal_target_points": 13767168,
+      "valid_target_points": 13765509,
+      "native192_windows": 26411,
+      "native192_input_sample_times": 5070912,
+      "native_forward_batches": 3362
+    },
+    "sub-049": {
+      "physical512_spans": 17352,
+      "nominal_target_points": 8884224,
+      "valid_target_points": 8883640,
+      "native192_windows": 16253,
+      "native192_input_sample_times": 3120576,
+      "native_forward_batches": 2169
+    },
+    "sub-051": {
+      "physical512_spans": 17352,
+      "nominal_target_points": 8884224,
+      "valid_target_points": 8883640,
+      "native192_windows": 16253,
+      "native192_input_sample_times": 3120576,
+      "native_forward_batches": 2169
+    },
+    "sub-052": {
+      "physical512_spans": 17352,
+      "nominal_target_points": 8884224,
+      "valid_target_points": 8883640,
+      "native192_windows": 16253,
+      "native192_input_sample_times": 3120576,
+      "native_forward_batches": 2169
+    },
+    "sub-053": {
+      "physical512_spans": 17352,
+      "nominal_target_points": 8884224,
+      "valid_target_points": 8883640,
+      "native192_windows": 16253,
+      "native192_input_sample_times": 3120576,
+      "native_forward_batches": 2169
+    },
+    "sub-054": {
+      "physical512_spans": 17352,
+      "nominal_target_points": 8884224,
+      "valid_target_points": 8883640,
+      "native192_windows": 16253,
+      "native192_input_sample_times": 3120576,
+      "native_forward_batches": 2169
+    },
+    "sub-055": {
+      "physical512_spans": 17352,
+      "nominal_target_points": 8884224,
+      "valid_target_points": 8883640,
+      "native192_windows": 16253,
+      "native192_input_sample_times": 3120576,
+      "native_forward_batches": 2169
+    },
+    "sub-056": {
+      "physical512_spans": 17352,
+      "nominal_target_points": 8884224,
+      "valid_target_points": 8883640,
+      "native192_windows": 16253,
+      "native192_input_sample_times": 3120576,
+      "native_forward_batches": 2169
+    },
+    "sub-057": {
+      "physical512_spans": 38678,
+      "nominal_target_points": 19803136,
+      "valid_target_points": 19801710,
+      "native192_windows": 36909,
+      "native192_input_sample_times": 7086528,
+      "native_forward_batches": 4835
+    },
+    "sub-058": {
+      "physical512_spans": 38678,
+      "nominal_target_points": 19803136,
+      "valid_target_points": 19801710,
+      "native192_windows": 37422,
+      "native192_input_sample_times": 7185024,
+      "native_forward_batches": 4835
+    },
+    "sub-059": {
+      "physical512_spans": 38678,
+      "nominal_target_points": 19803136,
+      "valid_target_points": 19801710,
+      "native192_windows": 37422,
+      "native192_input_sample_times": 7185024,
+      "native_forward_batches": 4835
+    },
+    "sub-060": {
+      "physical512_spans": 29441,
+      "nominal_target_points": 15073792,
+      "valid_target_points": 15072667,
+      "native192_windows": 28908,
+      "native192_input_sample_times": 5550336,
+      "native_forward_batches": 3681
+    },
+    "sub-061": {
+      "physical512_spans": 38678,
+      "nominal_target_points": 19803136,
+      "valid_target_points": 19801710,
+      "native192_windows": 36824,
+      "native192_input_sample_times": 7070208,
+      "native_forward_batches": 4835
+    },
+    "sub-062": {
+      "physical512_spans": 38678,
+      "nominal_target_points": 19803136,
+      "valid_target_points": 19801710,
+      "native192_windows": 38003,
+      "native192_input_sample_times": 7296576,
+      "native_forward_batches": 4835
+    },
+    "sub-063": {
+      "physical512_spans": 41364,
+      "nominal_target_points": 21178368,
+      "valid_target_points": 21177062,
+      "native192_windows": 40120,
+      "native192_input_sample_times": 7703040,
+      "native_forward_batches": 5171
+    },
+    "sub-064": {
+      "physical512_spans": 41364,
+      "nominal_target_points": 21178368,
+      "valid_target_points": 21177062,
+      "native192_windows": 40120,
+      "native192_input_sample_times": 7703040,
+      "native_forward_batches": 5171
+    },
+    "sub-065": {
+      "physical512_spans": 41364,
+      "nominal_target_points": 21178368,
+      "valid_target_points": 21177062,
+      "native192_windows": 39521,
+      "native192_input_sample_times": 7588032,
+      "native_forward_batches": 5171
+    },
+    "sub-066": {
+      "physical512_spans": 41364,
+      "nominal_target_points": 21178368,
+      "valid_target_points": 21177062,
+      "native192_windows": 39457,
+      "native192_input_sample_times": 7575744,
+      "native_forward_batches": 5171
+    },
+    "sub-067": {
+      "physical512_spans": 41364,
+      "nominal_target_points": 21178368,
+      "valid_target_points": 21177062,
+      "native192_windows": 39521,
+      "native192_input_sample_times": 7588032,
+      "native_forward_batches": 5171
+    },
+    "sub-068": {
+      "physical512_spans": 41364,
+      "nominal_target_points": 21178368,
+      "valid_target_points": 21177062,
+      "native192_windows": 39457,
+      "native192_input_sample_times": 7575744,
+      "native_forward_batches": 5171
+    },
+    "sub-069": {
+      "physical512_spans": 41364,
+      "nominal_target_points": 21178368,
+      "valid_target_points": 21177062,
+      "native192_windows": 39457,
+      "native192_input_sample_times": 7575744,
+      "native_forward_batches": 5171
+    },
+    "sub-070": {
+      "physical512_spans": 41364,
+      "nominal_target_points": 21178368,
+      "valid_target_points": 21177062,
+      "native192_windows": 40056,
+      "native192_input_sample_times": 7690752,
+      "native_forward_batches": 5171
+    },
+    "sub-071": {
+      "physical512_spans": 41364,
+      "nominal_target_points": 21178368,
+      "valid_target_points": 21177062,
+      "native192_windows": 40058,
+      "native192_input_sample_times": 7691136,
+      "native_forward_batches": 5171
+    }
+  },
+  "total_personal_per_seed_epoch": {
+    "physical512_spans": 2087386,
+    "nominal_target_points": 1068741632,
+    "valid_target_points": 1068683734,
+    "native192_windows": 2009893,
+    "native192_input_sample_times": 385899456,
+    "native_forward_batches": 260942
+  },
+  "gate": {
+    "windows": 8938,
+    "supervised_valid_points": 4576127,
+    "I_statistics_points": 4591702,
+    "H_statistics_points": 4591617,
+    "updates": 12600,
+    "valid_presentations": 411851430
+  },
+  "predictions": {
+    "CAL": {
+      "T_retained_windows": 143241,
+      "T_calls": 2478,
+      "T_input_windows": 158592,
+      "W_calls": 3480,
+      "W_input_sample_times": 14587656,
+      "T_model_records": 255,
+      "W_model_records": 255,
+      "T_input_sample_times": 30449664,
+      "EEG_reads": 85,
+      "target_reads": 85
+    },
+    "VAL": {
+      "T_retained_windows": 91500,
+      "T_calls": 1572,
+      "T_input_windows": 100524,
+      "W_calls": 2256,
+      "W_input_sample_times": 9328167,
+      "T_model_records": 147,
+      "W_model_records": 147,
+      "T_input_sample_times": 19300608,
+      "EEG_reads": 49,
+      "target_reads": 49
+    }
+  },
+  "expert_updates": 16936359,
+  "new_NN_calls": 0,
+  "new_optimizer_updates": 0,
+  "signal_or_tensor_decodes": 0
+}

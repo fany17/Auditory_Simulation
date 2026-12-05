@@ -1,0 +1,22 @@
+{
+  "status": "CORRECTION_OF_INPUT_CONTRIBUTOR_SCOPE_ONLY_NO_EXPERIMENT",
+  "original_receipt_sha256": "84413b0163ce7405a554e1b638bedf0b336b6142e47f1689f97441b8ad9573f5",
+  "original_source_sha256": "607c9b12f24628011c51b3b63a0d35b8d2259adb14fcff73213201a837dd7c1b",
+  "reason": "Original968582 counts all nominal512 coordinates; effective loss excludes originalHann undefined endpoints.62 input tiles per pass had no valid supervision.",
+  "corrected_native320_inputs_per_pass": 968520,
+  "corrected_native320_tail_inputs_per_pass": 1195,
+  "max_native_inputs_per_step": 5,
+  "records_with_valid_partial320_tail": 277,
+  "corrected_native320_input_sample_times_per_pass": 309926400,
+  "corrected_63pass_native320_inputs": 61016760,
+  "corrected_63pass_native320_sample_times": 19525363200,
+  "unchanged_records": 305,
+  "unchanged_windows_per_pass": 2846186,
+  "unchanged_updates_per_pass": 355800,
+  "unchanged_valid_targets_per_pass": 1457169056,
+  "unchanged_missing_valid_tail_presentations": 694553,
+  "scientific_array_reads": 0,
+  "NN": 0,
+  "optimizer_updates": 0,
+  "new_fits": 0
+}

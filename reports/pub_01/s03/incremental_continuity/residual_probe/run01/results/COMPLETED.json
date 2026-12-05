@@ -1,0 +1,131 @@
+{
+  "passed": true,
+  "protocol_sha256": "b9db6092608fb4970646e26f122a630b79ace6d94859be533470494716482ecc",
+  "rules": [
+    {
+      "rule": "C1024",
+      "people": 49,
+      "r": 0.22597954690688377,
+      "MSE": 0.22633356941192911
+    },
+    {
+      "rule": "C2026",
+      "people": 49,
+      "r": 0.22828486696604,
+      "MSE": 0.22619110250200736
+    },
+    {
+      "rule": "C31415",
+      "people": 49,
+      "r": 0.2297432465531273,
+      "MSE": 0.22300408554001538
+    },
+    {
+      "rule": "C_MEAN1024",
+      "people": 49,
+      "r": 0.22597954690688377,
+      "MSE": 0.2073254015634165
+    },
+    {
+      "rule": "C_MEAN2026",
+      "people": 49,
+      "r": 0.22828486696604,
+      "MSE": 0.20592536214184448
+    },
+    {
+      "rule": "C_MEAN31415",
+      "people": 49,
+      "r": 0.22974324655312728,
+      "MSE": 0.20414489288211557
+    },
+    {
+      "rule": "C_EEG1024",
+      "people": 49,
+      "r": 0.22580743249466523,
+      "MSE": 0.20728207752147607
+    },
+    {
+      "rule": "C_EEG2026",
+      "people": 49,
+      "r": 0.22812189163394966,
+      "MSE": 0.20588935675236306
+    },
+    {
+      "rule": "C_EEG31415",
+      "people": 49,
+      "r": 0.22959694260115268,
+      "MSE": 0.20410568190795983
+    },
+    {
+      "rule": "EEG_Y",
+      "people": 49,
+      "r": 0.10635454857077546,
+      "MSE": 0.1836172230010952
+    },
+    {
+      "rule": "TRAIN_Y_MEAN",
+      "people": 49,
+      "r": 0.0,
+      "MSE": 0.1852099919603837
+    }
+  ],
+  "records": 85,
+  "people": 49,
+  "segments": 1153,
+  "unique_target_points": 4427520,
+  "counts": {
+    "cache_hash_bytes": 261991024,
+    "EEG_record_opens": 85,
+    "HELD_wave_opens": 85,
+    "HELD_mask_opens": 85,
+    "EEG_common_sample_times_checked": 4595952,
+    "MOMENT_design_calls": 1153,
+    "MOMENT_feature_target_points": 4427520,
+    "MOMENT_feature_scalar_elements": 9350922240,
+    "moment_response_values": 17710080,
+    "Gram_lower_product_terms": 9879249346560,
+    "Gram_full_equivalent_product_terms": 19749147770880,
+    "actual_decompositions": 10,
+    "actual_coefficient_vectors": 232,
+    "INNER_design_calls": 3459,
+    "INNER_feature_target_points": 13282560,
+    "INNER_feature_scalar_elements": 28052766720,
+    "inner_candidate_scalar_predictions": 478172160,
+    "OUTER_design_calls": 1153,
+    "OUTER_feature_target_points": 4427520,
+    "OUTER_feature_scalar_elements": 9350922240,
+    "outer_four_column_scalar_predictions": 17710080,
+    "intercept_r_checks": 3459,
+    "outer_rule_scalar_presentations": 48702720
+  },
+  "table_rows": {
+    "NORMAL_EQUATIONS": 232,
+    "INNER_SEGMENTS": 124524,
+    "INNER_PEOPLE": 6336,
+    "INNER_CANDIDATES": 144,
+    "OUTER_SEGMENTS": 12683,
+    "OUTER_PEOPLE": 539,
+    "RULES": 11,
+    "FAMILY": 44,
+    "PAIR_PEOPLE": 294,
+    "PAIR_SEEDS": 6,
+    "PAIR_FAMILY": 24
+  },
+  "actual_training_sets": 10,
+  "logical_training_sets": 16,
+  "coefficient_vectors_actual": 232,
+  "coefficient_vector_logical_uses": 448,
+  "wall_seconds": 339.3263658529613,
+  "CPU_seconds": 4946.644835399,
+  "RSS_peak": 5299261440,
+  "scalar_CSV_max_row_bytes": 142,
+  "root_bytes_before_receipt": 165786139,
+  "OOF_manifest_sha256": "9f24f86663e7cd764ef092dac45e280ad13deae8132800ae5c486ef88d523b22",
+  "expert_NN": 0,
+  "old_norm_reused": false,
+  "old_VAL_test_external_reads": 0,
+  "upstream_scale_refits": 0,
+  "outer_grid_scored": false,
+  "inner_choices_frozen_sha256": "3882449d036325285e358b3864af89e097cae1344e7726fe60a2bb4cd38be2cf",
+  "coefficients_training_statistics_predictions_server_only": true
+}

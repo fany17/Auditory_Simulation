@@ -1,0 +1,65 @@
+{
+  "role": "DECAF_FULL",
+  "passed": true,
+  "TRAIN_updates": 4,
+  "batch64": true,
+  "input_length": 224,
+  "model_parameters": 11405986,
+  "actual_nonNone_gradient_parameters": [
+    11330466,
+    11330466,
+    11330466,
+    11330466
+  ],
+  "losses": [
+    1.0492031574249268,
+    1.0549123287200928,
+    1.035230040550232,
+    1.0488883256912231
+  ],
+  "learning_rates_used": [
+    0.0003,
+    6.172100813408771e-08,
+    1.2344201626817543e-07,
+    1.8516302440226313e-07
+  ],
+  "timings": [
+    {
+      "step": 1,
+      "data_seconds": 0.012200887082144618,
+      "NN_seconds": 0.12894011288881302,
+      "total_seconds": 0.14118258701637387
+    },
+    {
+      "step": 2,
+      "data_seconds": 0.012359553948044777,
+      "NN_seconds": 0.061006393982097507,
+      "total_seconds": 0.07340074190869927
+    },
+    {
+      "step": 3,
+      "data_seconds": 0.012255706824362278,
+      "NN_seconds": 0.06041171192191541,
+      "total_seconds": 0.07271004980430007
+    },
+    {
+      "step": 4,
+      "data_seconds": 0.011716860113665462,
+      "NN_seconds": 0.06208936288021505,
+      "total_seconds": 0.07383287698030472
+    }
+  ],
+  "worker_role_wall": 0.6955130351707339,
+  "CUDA_peak_allocated": 1950238208,
+  "CUDA_peak_reserved": 2107637760,
+  "peak_RSS": 14730129408,
+  "constant_target_windows": 0,
+  "saved_and_loaded_state_value_exact": true,
+  "resume_allowed": false,
+  "next_step_continuation_not_claimed": true,
+  "state_file": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_strong_20261202/engineering_v01/DECAF_FULL_CURRENT.pt",
+  "state_sha256": "d06d4d05aba390ad85303a706f85701e847854a73c5cb3ec0d9e4ff3a3b5b7de",
+  "actual_record_reads": 426,
+  "read_records_are_TRAIN_only": true,
+  "engineering_state_is_formal_initializer": false
+}

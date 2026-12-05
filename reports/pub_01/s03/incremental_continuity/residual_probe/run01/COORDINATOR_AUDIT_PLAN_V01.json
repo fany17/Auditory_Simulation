@@ -1,0 +1,61 @@
+{
+  "protocol_sha256": "b9db6092608fb4970646e26f122a630b79ace6d94859be533470494716482ecc",
+  "audit_source_sha256": "4fd03f833af604a909c346d458e28f1dd2bed5a51c0d8de2c99d9e987314d015",
+  "audit_core_sha256": "8a88087dc30fe0e6a547d83662dae6c5af5ccee6a6a0a47f18bad64f160aeae5",
+  "atol": 2e-10,
+  "rtol": 2e-08,
+  "scope": [
+    "10 model identities/statistics",
+    "all inner scalar selection and full physical support",
+    "all12683 outer cached segment scores and all published aggregates",
+    "TRAIN-only weighted response means/scales",
+    "4 predetermined raw EEG model predictions"
+  ],
+  "raw_EEG_spots": [
+    {
+      "family": "audiobook_1",
+      "rid": 0,
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+      "start": 1,
+      "stop": 3841,
+      "output_columns": 4
+    },
+    {
+      "family": "audiobook_10",
+      "rid": 42,
+      "record": "sub-043_ses-varyingStories04_task-listeningActive_run-05_eeg.bdf.gz",
+      "start": 1,
+      "stop": 3841,
+      "output_columns": 4
+    },
+    {
+      "family": "audiobook_12",
+      "rid": 49,
+      "record": "sub-049_ses-varyingStories06_task-listeningActive_run-02_eeg.bdf.gz",
+      "start": 1,
+      "stop": 3841,
+      "output_columns": 4
+    },
+    {
+      "family": "audiobook_2",
+      "rid": 1,
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+      "start": 1,
+      "stop": 3841,
+      "output_columns": 4
+    }
+  ],
+  "expert_NN": 0,
+  "probe_refits": 0,
+  "old_VAL_test_external_reads": 0,
+  "audit_executed": false,
+  "requires_complete_and_real_EXIT0": true,
+  "CPUs": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "wall_cap_seconds": 600,
+  "RSS_cap_bytes": 2147483648
+}

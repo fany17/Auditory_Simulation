@@ -1,0 +1,206 @@
+{
+  "passed": true,
+  "observed_UTC": "2026-11-19T02:26:45.781891+00:00",
+  "protocol_sha256": "a3b8147de984afa4b01fd5f87e3ae8549ca882e9f344207d20dc382f5dc6c2c7",
+  "queue": {
+    "pid": 1536060,
+    "uid": 1012,
+    "startticks": 32731782,
+    "state": "S"
+  },
+  "queue_status": {
+    "stage": 3,
+    "worker_limit": 8,
+    "active": [
+      "1024_sub-001",
+      "2026_sub-001",
+      "31415_sub-001",
+      "1024_sub-002",
+      "2026_sub-002",
+      "31415_sub-002",
+      "1024_sub-003",
+      "2026_sub-003"
+    ],
+    "completed": 0,
+    "pending": 139,
+    "errors": [],
+    "time": 1795055203.1062155
+  },
+  "workers": [
+    {
+      "case": "1024_sub-001",
+      "identity": {
+        "pid": 1536074,
+        "uid": 1012,
+        "startticks": 32731923,
+        "state": "R"
+      },
+      "supervisor": {
+        "pid": 1536073,
+        "uid": 1012,
+        "startticks": 32731920,
+        "state": "S"
+      },
+      "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+      "slot": 0,
+      "updates": 3500,
+      "epoch": 0,
+      "elapsed_seconds": 161.8189146189834,
+      "epoch_minus1_passed": true
+    },
+    {
+      "case": "2026_sub-001",
+      "identity": {
+        "pid": 1536106,
+        "uid": 1012,
+        "startticks": 32733127,
+        "state": "R"
+      },
+      "supervisor": {
+        "pid": 1536097,
+        "uid": 1012,
+        "startticks": 32732237,
+        "state": "S"
+      },
+      "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+      "slot": 1,
+      "updates": 3100,
+      "epoch": 0,
+      "elapsed_seconds": 147.78631425002823,
+      "epoch_minus1_passed": true
+    },
+    {
+      "case": "31415_sub-001",
+      "identity": {
+        "pid": 1536206,
+        "uid": 1012,
+        "startticks": 32735301,
+        "state": "R"
+      },
+      "supervisor": {
+        "pid": 1536205,
+        "uid": 1012,
+        "startticks": 32735298,
+        "state": "S"
+      },
+      "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+      "slot": 2,
+      "updates": 2800,
+      "epoch": 0,
+      "elapsed_seconds": 127.88103986997157,
+      "epoch_minus1_passed": true
+    },
+    {
+      "case": "1024_sub-002",
+      "identity": {
+        "pid": 1536271,
+        "uid": 1012,
+        "startticks": 32735619,
+        "state": "R"
+      },
+      "supervisor": {
+        "pid": 1536270,
+        "uid": 1012,
+        "startticks": 32735616,
+        "state": "S"
+      },
+      "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+      "slot": 3,
+      "updates": 2700,
+      "epoch": 0,
+      "elapsed_seconds": 123.10278111300431,
+      "epoch_minus1_passed": true
+    },
+    {
+      "case": "2026_sub-002",
+      "identity": {
+        "pid": 1536312,
+        "uid": 1012,
+        "startticks": 32736586,
+        "state": "R"
+      },
+      "supervisor": {
+        "pid": 1536311,
+        "uid": 1012,
+        "startticks": 32736583,
+        "state": "S"
+      },
+      "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+      "slot": 4,
+      "updates": 2400,
+      "epoch": 0,
+      "elapsed_seconds": 115.66499271104112,
+      "epoch_minus1_passed": true
+    },
+    {
+      "case": "31415_sub-002",
+      "identity": {
+        "pid": 1536332,
+        "uid": 1012,
+        "startticks": 32736903,
+        "state": "R"
+      },
+      "supervisor": {
+        "pid": 1536331,
+        "uid": 1012,
+        "startticks": 32736901,
+        "state": "S"
+      },
+      "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+      "slot": 5,
+      "updates": 2300,
+      "epoch": 0,
+      "elapsed_seconds": 111.96330790204229,
+      "epoch_minus1_passed": true
+    },
+    {
+      "case": "1024_sub-003",
+      "identity": {
+        "pid": 1536352,
+        "uid": 1012,
+        "startticks": 32737238,
+        "state": "R"
+      },
+      "supervisor": {
+        "pid": 1536351,
+        "uid": 1012,
+        "startticks": 32737236,
+        "state": "S"
+      },
+      "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+      "slot": 6,
+      "updates": 2200,
+      "epoch": 0,
+      "elapsed_seconds": 108.5770086129778,
+      "epoch_minus1_passed": true
+    },
+    {
+      "case": "2026_sub-003",
+      "identity": {
+        "pid": 1536373,
+        "uid": 1012,
+        "startticks": 32737569,
+        "state": "R"
+      },
+      "supervisor": {
+        "pid": 1536372,
+        "uid": 1012,
+        "startticks": 32737567,
+        "state": "S"
+      },
+      "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+      "slot": 7,
+      "updates": 2100,
+      "epoch": 0,
+      "elapsed_seconds": 104.32427073200233,
+      "epoch_minus1_passed": true
+    }
+  ],
+  "original_first_workers_continuous": true,
+  "frozen_source_unchanged": true,
+  "worker_failures": [],
+  "total_updates_observed": 21100,
+  "GPU_snapshot": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9, 4534 MiB, 100 %\nGPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba, 4556 MiB, 100 %\n",
+  "scientific_result_available": false,
+  "reviewer_thread": "01a134e4-2036-7e02-81e9-1289a07606f2"
+}

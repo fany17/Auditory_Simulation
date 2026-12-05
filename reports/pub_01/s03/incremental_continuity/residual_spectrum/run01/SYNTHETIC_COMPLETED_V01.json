@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "checks": 238,
+  "max_abs": 2.220446049250313e-16,
+  "max_bound_fraction": 1.8503717077086056e-05,
+  "atol": 2e-12,
+  "rtol": 2e-11,
+  "real_cache_reads": 0,
+  "NN": 0,
+  "optimizer_updates": 0,
+  "cases": [
+    "Parseval",
+    "cross_identity",
+    "same_residual",
+    "opposite_residual",
+    "zero_target_and_residual",
+    "constant_bias_DC_separate",
+    "band_edges_and_Nyquist",
+    "known_sine",
+    "mask_gaps_and_tail",
+    "pooled_ratio_not_mean_of_ratios"
+  ],
+  "source_sha256": "65928acb1078b38c51c9ff65985e1fa9705ebaba7f9cdfb7c6b838fdce9dac02",
+  "wall_seconds": 0.00503464718349278
+}

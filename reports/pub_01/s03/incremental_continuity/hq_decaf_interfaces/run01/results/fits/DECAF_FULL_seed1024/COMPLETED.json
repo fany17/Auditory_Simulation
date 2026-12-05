@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "role": "DECAF_FULL",
+  "seed": 1024,
+  "epochs": 5,
+  "updates": 21175,
+  "selected_epoch": 2,
+  "rules": {
+    "original": {
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "r": 0.08332594002440923,
+      "MSE": 0.24889409493639197,
+      "uncalibrated_numeric_MSE": 0.34199700562613494,
+      "no_warmup_r": 0.08453354288057728,
+      "no_warmup_MSE": 0.24858582668140297,
+      "native_person_macro_r": 0.08387381535222777
+    },
+    "prior0": {
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "r": 0.11737008559458938,
+      "MSE": 0.2614140649885883,
+      "uncalibrated_numeric_MSE": 0.43289937484716245,
+      "no_warmup_r": 0.11771823965301724,
+      "no_warmup_MSE": 0.2611683166319701,
+      "native_person_macro_r": 0.117901345025527
+    },
+    "reverse": {
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "r": 0.07526095501220459,
+      "MSE": 0.24983309769669332,
+      "uncalibrated_numeric_MSE": 0.3473733623110557,
+      "no_warmup_r": 0.07616890067288853,
+      "no_warmup_MSE": 0.24952904259592576,
+      "native_person_macro_r": 0.08001257380391298
+    }
+  },
+  "selected_uncalibrated": {
+    "people": 49,
+    "blocks": 752,
+    "valid_points": 2887631,
+    "r": 0.08332594002440925,
+    "MSE": 0.34199700562613494,
+    "uncalibrated_numeric_MSE": 0.34199700562613494,
+    "no_warmup_r": 0.08453354288057728,
+    "no_warmup_MSE": 0.341264794078045
+  },
+  "last_uncalibrated": {
+    "people": 49,
+    "blocks": 752,
+    "valid_points": 2887631,
+    "r": 0.03649991649205836,
+    "MSE": 0.4103464228450634,
+    "uncalibrated_numeric_MSE": 0.4103464228450634,
+    "no_warmup_r": 0.03757461189170871,
+    "no_warmup_MSE": 0.40903410173104193
+  },
+  "prediction_counts": {
+    "EEG_calls": 3132,
+    "EEG_windows": 173613,
+    "EEG_time_points": 38889312,
+    "forecaster_calls": 3356,
+    "forecaster_windows": 185969,
+    "dynamic_gate_calls": 3356,
+    "dynamic_gate_windows": 185969
+  },
+  "training_counts": {
+    "EEG_calls": 21175,
+    "EEG_windows": 1355200,
+    "EEG_time_points": 303564800,
+    "supervised_current_target_points": 303564800,
+    "teacher_raw_minmax_target_points": 303564800,
+    "teacher_context_target_points": 260198400,
+    "forecaster_calls": 21175,
+    "forecaster_windows": 1355200,
+    "dynamic_gate_calls": 21175,
+    "dynamic_gate_windows": 1355200
+  },
+  "closed_form_calibrations": 1,
+  "wall_seconds": 1626.4332227639388,
+  "CPU_seconds": 1723.438451207,
+  "peak_RSS": 16468586496,
+  "CUDA_peak_allocated": 1952859648,
+  "CUDA_peak_reserved": 2168455168,
+  "TRAIN_read_records": 426,
+  "VAL_read_records": 49,
+  "seen_TRAIN_records": 426,
+  "old_test_or_external_reads": 0,
+  "protocol_sha256": "a765b234314ed542cfada690c5b162f3ce50ea9252d646e451bb73b64b6bafc6",
+  "resume_allowed": false
+}

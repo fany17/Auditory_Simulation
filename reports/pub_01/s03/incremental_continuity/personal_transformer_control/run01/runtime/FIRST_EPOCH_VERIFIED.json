@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "UTC": "2026-11-19T02:32:38Z",
+  "case": "1024_sub-001",
+  "epoch": 0,
+  "complete_pass_accounting": {
+    "physical512_spans": 74305,
+    "nominal_target_points": 38044160,
+    "valid_target_points": 38042649,
+    "native192_windows": 71429,
+    "native192_input_sample_times": 13714368,
+    "native_forward_batches": 9289
+  },
+  "epoch_updates": 9289,
+  "actual_checkpoint_updates": 10240,
+  "actual_checkpoint_epoch": 1,
+  "checkpoint_sha256": "3423dae058ca67477d4cb2485aaf0b7597f9a59d094bae5639d59306fb61bd51",
+  "checkpoint_inode": 222807635,
+  "checkpoint_bytes": 54301567,
+  "actual_optimizer_parameters": 166,
+  "all_Adam_step_counters_match_actual_updates": true,
+  "model_and_best_network_parameter_count": 3372617,
+  "selected_epoch_current": 0,
+  "strict_own_VAL_selection_verified": true,
+  "validation_accounting": {
+    "native_forward_batches": 20,
+    "native192_windows": 1280,
+    "retained_native192_windows": 1210,
+    "padding_native192_windows": 70
+  },
+  "all_frozen_sources_unchanged": true,
+  "actual_new_NN_forwards_in_this_check": 0,
+  "formal_worker_restart": 0,
+  "current_checkpoint_safely_decoded": true,
+  "resume_execution_not_tested": true,
+  "complete_matrix_scientific_result": false,
+  "observer_CPU_seconds": 0.146551047,
+  "observer_wall_seconds": 0.14706063095945865
+}

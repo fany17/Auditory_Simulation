@@ -1,0 +1,65 @@
+{
+  "role": "DECAF_EEG",
+  "passed": true,
+  "TRAIN_updates": 4,
+  "batch64": true,
+  "input_length": 224,
+  "model_parameters": 11094273,
+  "actual_nonNone_gradient_parameters": [
+    11085057,
+    11085057,
+    11085057,
+    11085057
+  ],
+  "losses": [
+    1.0720980167388916,
+    1.0457401275634766,
+    1.0424602031707764,
+    1.064089059829712
+  ],
+  "learning_rates_used": [
+    0.0003,
+    6.172100813408771e-08,
+    1.2344201626817543e-07,
+    1.8516302440226313e-07
+  ],
+  "timings": [
+    {
+      "step": 1,
+      "data_seconds": 0.011345845181494951,
+      "NN_seconds": 0.0690942951478064,
+      "total_seconds": 0.08048009616322815
+    },
+    {
+      "step": 2,
+      "data_seconds": 0.011026320047676563,
+      "NN_seconds": 0.05687689804472029,
+      "total_seconds": 0.06793297291733325
+    },
+    {
+      "step": 3,
+      "data_seconds": 0.011360761942341924,
+      "NN_seconds": 0.0564809360075742,
+      "total_seconds": 0.0678840649779886
+    },
+    {
+      "step": 4,
+      "data_seconds": 0.010787235107272863,
+      "NN_seconds": 0.057082672137767076,
+      "total_seconds": 0.06789555121213198
+    }
+  ],
+  "worker_role_wall": 0.60891297692433,
+  "CUDA_peak_allocated": 1840520192,
+  "CUDA_peak_reserved": 2034237440,
+  "peak_RSS": 14728536064,
+  "constant_target_windows": 0,
+  "saved_and_loaded_state_value_exact": true,
+  "resume_allowed": false,
+  "next_step_continuation_not_claimed": true,
+  "state_file": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_strong_20261202/engineering_v01/DECAF_EEG_CURRENT.pt",
+  "state_sha256": "89846119d79a789d619b5b33829dd37cc30fca6b5204b4d41740ab0f8b20612b",
+  "actual_record_reads": 426,
+  "read_records_are_TRAIN_only": true,
+  "engineering_state_is_formal_initializer": false
+}

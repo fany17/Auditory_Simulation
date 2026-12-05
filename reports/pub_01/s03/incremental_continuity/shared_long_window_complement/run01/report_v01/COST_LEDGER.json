@@ -1,0 +1,116 @@
+{
+  "current_scientific_wall_seconds": 56.37773434096016,
+  "current_CPU_seconds": 17.025775282999998,
+  "current_true_wait_seconds": 57.12009027786553,
+  "current_E_forward_seconds": 8.795105979545042,
+  "weight_loading": [
+    {
+      "seed": 1024,
+      "wall_seconds": 0.12776120705530047
+    },
+    {
+      "seed": 2026,
+      "wall_seconds": 0.019721676828339696
+    },
+    {
+      "seed": 31415,
+      "wall_seconds": 0.018072902923449874
+    }
+  ],
+  "maximum_RSS": 1836187648,
+  "maximum_CUDA_reserved": 207618048,
+  "E_budget": {
+    "model_records": 1365,
+    "calls": 2112,
+    "windows": 14910,
+    "input_points": 28627200,
+    "tail_inputs": 1365,
+    "payload_bytes": 72351392
+  },
+  "EEG_records": 455,
+  "old_TW_cache_containers": 910,
+  "old_cache_bytes": 515620148,
+  "E3": {
+    "EXTERNAL": {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_shared_long_window_complement_20261204/EXTERNAL_E3.npz",
+      "sha256": "22d10f18ed8e38e55b064127a854460511f9ed13b96634df3588d880b335c888",
+      "bytes": 35399758,
+      "payload_bytes": 35308536,
+      "source_old_protocol_sha256": "8ee7700fc24ef4781f024017b8189af1a804c59dac897f62063fd3aeda1cb035",
+      "dtype": "float64",
+      "server_only": true,
+      "support_wall_seconds": 38.80046536610462
+    },
+    "HELDOUT": {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_shared_long_window_complement_20261204/HELDOUT_E3.npz",
+      "sha256": "48dc7ca9e6fce439750675406c280bbcb0af12cc17a768e8d2d19cd48ff99d20",
+      "bytes": 37060878,
+      "payload_bytes": 37042856,
+      "source_old_protocol_sha256": "1ce42d209ec375b54df652b4a8a3827a0d6d4ccdb646fd4fbde94f158971189f",
+      "dtype": "float64",
+      "server_only": true,
+      "support_wall_seconds": 13.26983139407821
+    }
+  },
+  "new_T_W_NN": 0,
+  "new_fits": 0,
+  "new_calibration": 0,
+  "post_arrays_read": 0,
+  "post_NN": 0,
+  "support_costs": {
+    "EXTERNAL": {
+      "calls": 1140.0,
+      "windows": 7524.0,
+      "input_points": 14446080.0,
+      "wall_seconds": 4.792850693222135
+    },
+    "HELDOUT": {
+      "calls": 972.0,
+      "windows": 7386.0,
+      "input_points": 14181120.0,
+      "wall_seconds": 4.002255286322907
+    }
+  },
+  "inherited_TW_shared": {
+    "inherited_stages": [
+      {
+        "stage": "T shared pretrain/head/FT",
+        "fits": 9,
+        "actual_updates": 3081065,
+        "selected_prefix_updates": "see original stage selection",
+        "worker_seconds": 29455.97689461708,
+        "scope": "inherited shared; excludes closed-form Ccap encoding/statistics cost"
+      },
+      {
+        "stage": "W shared initial",
+        "fits": 3,
+        "actual_updates": 14230800,
+        "selected_prefix_updates": 6088800,
+        "worker_seconds": 204459.61085203104,
+        "scope": "committed historical training; original selected epoch retained"
+      }
+    ],
+    "source": "reports\\pub_01\\s03\\incremental_continuity\\personal_c6_seen_transfer\\run01\\COST_LEDGER.json",
+    "sha256": "d477d01c43a7975101f0a1123c7145b8819347fc21f6d1e0a65da6a7a44a74ac",
+    "updates_not_equal_compute": true,
+    "excludes_unmeasured_Ccap_and_preprocessing": true
+  },
+  "inherited_E_shared": {
+    "fits": 3,
+    "updates": 555480,
+    "worker_seconds": 10233.39550167066,
+    "TRAIN_calibration_seconds": 29.69621115224436,
+    "calibration_included": true
+  },
+  "unused_D45_personal_weights": false,
+  "full_D44_campaign": {
+    "fits": 6,
+    "updates": 1110960,
+    "worker_seconds": 20947.717270649,
+    "discarded_engineering_updates": 4
+  },
+  "components_not_equal_compute": true,
+  "supports_pooled": false,
+  "protocol_sha256": "d147f67458e4cf6f1e3e8f07b1bc588919b8205c98dd3737cd5cccbf0ed981eb",
+  "source_sha256": "ed65538306a0f5cbedcd7ca9197e2803a1882dff9d62a1cbf4c3a3e56227fb76"
+}

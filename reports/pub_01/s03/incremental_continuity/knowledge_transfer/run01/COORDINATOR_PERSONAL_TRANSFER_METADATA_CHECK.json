@@ -1,0 +1,146 @@
+{
+  "scope": "D49 next personal-teacher feasibility independent metadata cross-check; not scientific launch authorization",
+  "created_utc": "2026-12-04T01:42:28.786286+00:00",
+  "inputs_sha256": {
+    "reports/pub_01/s03/incremental_continuity/reliability_fusion/run01/PROTOCOL_V01.json": "149c209b5ce6a799730744cbf173e670bc1c95b18a268fcb4cb6e7ccabe644d1",
+    "reports/pub_01/s03/incremental_continuity/reliability_fusion/run01/CACHE_MANIFEST.json": "6472513c8d79987b653f791db4990f1cec921ed5fa4ca9d8fbecd88c609629f7",
+    "reports/pub_01/s03/incremental_continuity/reliability_gradient_diagnostic/run01/PROTOCOL_V01.json": "0d197798f17fd79349daab693d7b4eb3168b2034a94db7a7d20f300a4d9ed426",
+    "reports/pub_01/s03/incremental_continuity/fixed_fusion_diagnostic/run01/CACHE_MANIFEST.json": "411357edefddf7a6731bd5251e895c21e21320f026321df536e145275060ca0d",
+    "reports/pub_01/s03/incremental_continuity/personal_long_window/run01/PROTOCOL_V01.json": "606b72197c99d1b38b322948a5cc6dfd358d982ac154fc48de00f7bb2aaf4e0d",
+    "reports/pub_01/s03/incremental_continuity/long_window_complement/run01/PROTOCOL_V01.json": "fc684f7c21c777a6f77dec5c617134c213f9dc381c90c6695adb5d7bbb6e3b04"
+  },
+  "completed_checks": {
+    "D31_TW_entries_equal_D30": 1830,
+    "unique_TW_weight_identities": 294,
+    "D31_arrays_linked_to_D32_prior_hash_and_stamp_entries": 1830,
+    "D46_VAL_records_linked_to_D30_cache_identity": 49,
+    "D45_selected_cache_matches_completion_weight_and_original_affine": 147,
+    "D45_unique_selected_E_weight_sha256": 139,
+    "D45_selected_minus1": 11
+  },
+  "conditional_geometry": {
+    "subjects": 49,
+    "TRAIN_records": 305,
+    "N": 17232052,
+    "E_teacher_model_records": 915,
+    "E_teacher_windows": 27474,
+    "E_teacher_calls_B8": 3786,
+    "E_teacher_true_tails": 915,
+    "train_windows_per_pass": 17505,
+    "personal_batches_per_pass": 2221,
+    "fits": 294,
+    "epochs_cap": 21,
+    "optimizer_update_cap": 279846,
+    "window_presentations_cap": 2205630,
+    "Hann_valid_presentations_per_pass": 33609271,
+    "Hann_valid_presentations_cap": 4234768146,
+    "VAL_NN_windows_cap": 196560,
+    "VAL_NN_calls_cap": 26712,
+    "VAL_NN_input_points_cap": 377395200,
+    "VAL_record_evaluations_excluding_minus1_cap": 6174,
+    "teacher_q_float64_and_mask_payload": 155088468,
+    "E_teacher_count_scope": "The915/27474/3786/915 fields are logical total, before same-weight selected-minus1 TRAIN cache reuse; not all new NN."
+  },
+  "coordinate_derivation": {
+    "raw_normalized_student": "z",
+    "raw_physical_student": "mu + sigma*z",
+    "fixed_deployed_physical_student": "a_s*(mu + sigma*z) + b_s",
+    "fixed_deployed_normalized_student": "a_s*z + (a_s*mu+b_s-mu)/sigma",
+    "target_normalized": "(y-mu)/sigma",
+    "teacher_normalized": "(q-mu)/sigma",
+    "affine_applications": 1,
+    "new_coefficient_content_reads": 0,
+    "candidate_loss_not_yet_formal": "same original full-window PCC + .1 masked deployed-normalized true MSE for G; .1*(.5 true MSE+.5 teacher MSE) for D; sigma common frozen TRAIN scale"
+  },
+  "disk_readonly_snapshot": {
+    "unix": 1796348085.1570094,
+    "B": {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01",
+      "dev": 2129,
+      "free": 69353664512,
+      "reserve": 68719476736,
+      "headroom": 634187776
+    },
+    "H": {
+      "path": "/home/fanyu/auditory_simulation_m6a/pub_01",
+      "dev": 2051,
+      "free": 80498688
+    },
+    "alternate_mount_only_check": {
+      "mounts_with_free_space": [
+        "/sata1",
+        "/sata2",
+        "/sata3",
+        "/sata4",
+        "/sata6"
+      ],
+      "all_mount_root_write_access": false,
+      "all_exact_fanyu_account_and_research_paths_exist": false,
+      "no_directory_created": true,
+      "no_sudo_attempt": true,
+      "no_permission_change": true
+    }
+  },
+  "limits": {
+    "no_scientific_arrays_read": true,
+    "no_weight_or_affine_payload_decode": true,
+    "no_NN_or_optimizer": true,
+    "no_new_teacher": true,
+    "no_big_array_rehash": true,
+    "local_checks_use_prior_manifest_identity_not_new_numerical_equivalence": true,
+    "full_forecast_pending_PUB": false,
+    "formal_launch_allowed": false,
+    "all_old_evidence_unchanged": true
+  },
+  "conditional_E_same_weight_reuse": {
+    "source": "D44 existing selected unaffined physical TRAIN cache by record; deployment affine exactly once; no teacher-member deletion",
+    "selected_minus1": 11,
+    "existing_cache_reuse_geometry": {
+      "model_records": 58,
+      "N": 3286397,
+      "windows": 1749,
+      "calls": 241,
+      "input_points": 3358080
+    },
+    "new_once_only_deploy_geometry": {
+      "model_records": 857,
+      "N": 48409759,
+      "windows": 25725,
+      "calls": 3545,
+      "input_points": 49392000
+    },
+    "requires_PUB_metadata_full_shared_manifest_identity_checks": false,
+    "PUB_shared_manifest_identity_checks_passed": true
+  },
+  "full_feasibility_review": {
+    "reviewed_UTC": "2026-12-04T14:33:09.822905+00:00",
+    "metadata_json_sha256": "fcd3d931542297b1c87b31c3dcab1e6f3962c955e74d4450e890ceb6bd00d98e",
+    "metadata_MD_sha256": "b2b0301c1c423dcbc8e325ca9af5d2beb397a8c5c8b444e79685f1d8cb237e4d",
+    "metadata_source_sha256": "f201f8c202464ebbe70132f29783570e9b97af65c2399fecb64d3f7c7e561666",
+    "actual_metadata_exit": {
+      "PID": 3721238,
+      "UID": 1012,
+      "startticks": 162056057,
+      "exit_code": 0,
+      "true_Popen_wait": true,
+      "wall_seconds": 0.5647943199146539
+    },
+    "independent_forecast_parts_equal": true,
+    "forecast": {
+      "teacher_FP64_q_and_bool_mask": 155088724,
+      "all294_CURRENT_selected_final": 9865003008,
+      "four_VAL_banks_all294": 1690908144,
+      "concurrent8_CURRENT_model_temporaries": 234881024,
+      "concurrent8_VAL_bank_temporaries": 12966032,
+      "two_fixed_student_E3_ensemble_fused": 46993488,
+      "lightweight_trajectory_source_header_margin": 134217728,
+      "total": 12140058148
+    },
+    "required_free_bytes": 80859534884,
+    "available_free_bytes_at_PUB_snapshot": 69353635840,
+    "shortfall_bytes": 11505899044,
+    "technical_status": "PASS_WITH_LIMITATIONS: metadata identity and arithmetic, no fresh numerical or payload-hash equivalence check",
+    "resource_admission": "NO_GO",
+    "selection_clarification": "Each fit selects by its own person block-mean VAL r; final reporting equal49-person macro. No49-person pooled checkpoint selection for individual fits."
+  }
+}

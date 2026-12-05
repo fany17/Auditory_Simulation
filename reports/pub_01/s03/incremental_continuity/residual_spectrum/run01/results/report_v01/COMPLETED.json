@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "figures": [
+    "01_RESIDUAL_TARGET_POWER.png",
+    "02_SIGNED_RESIDUAL_SPECTRAL_CORRELATION.png",
+    "03_FAMILY_CONTRIBUTIONS.png",
+    "04_RAW_MSE_AND_BIAS.png",
+    "05_PERSON_SOURCE_HETEROGENEITY.png"
+  ],
+  "total_power": [
+    {
+      "source": "HELD",
+      "method": "T",
+      "total_tapered_residual_power": 0.18473763428090229,
+      "total_tapered_target_power": 0.18618003077573922,
+      "residual_target_ratio": 0.9922526788247534
+    },
+    {
+      "source": "HELD",
+      "method": "W",
+      "total_tapered_residual_power": 0.18063647550721412,
+      "total_tapered_target_power": 0.18618003077573922,
+      "residual_target_ratio": 0.9702247590924372
+    },
+    {
+      "source": "HELD",
+      "method": "C",
+      "total_tapered_residual_power": 0.17882155582183162,
+      "total_tapered_target_power": 0.18618003077573922,
+      "residual_target_ratio": 0.9604765617276584
+    },
+    {
+      "source": "IS",
+      "method": "T",
+      "total_tapered_residual_power": 0.1648261830017195,
+      "total_tapered_target_power": 0.18618003077573922,
+      "residual_target_ratio": 0.8853053805768181
+    },
+    {
+      "source": "IS",
+      "method": "W",
+      "total_tapered_residual_power": 0.17148556872402387,
+      "total_tapered_target_power": 0.18618003077573922,
+      "residual_target_ratio": 0.921073908998246
+    },
+    {
+      "source": "IS",
+      "method": "C",
+      "total_tapered_residual_power": 0.16447152141088578,
+      "total_tapered_target_power": 0.18618003077573922,
+      "residual_target_ratio": 0.8834004416348918
+    }
+  ],
+  "elapsed_seconds": 1.4324806411750615,
+  "source_sha256": "29c02532565140013f61d1ccc6197597c77d7bdb5c34f08de397830b3b63ba87",
+  "original_scientific_worker_exit": 1,
+  "finalization_exit": 0,
+  "scientific_arrays_read": 0,
+  "checkpoint_decodes": 0,
+  "NN": 0,
+  "optimizer_updates": 0,
+  "root_bytes": 18547843,
+  "interpretation": "CAL descriptive energy ratios and pooled signed correlation; no VAL score, new output selection, MSC or residual EEG-predictability claim"
+}

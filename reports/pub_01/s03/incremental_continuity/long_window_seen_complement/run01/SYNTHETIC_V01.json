@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "source_sha256": "ca66f14f146c25f7d893a41edbe37d71862a4782baa0a28a3b59564284d1d996",
+  "inherited_D46_math": {
+    "passed": true,
+    "formula_max_abs": 0.0,
+    "mask_column_max_abs": 0.0,
+    "rejected": [
+      "wrong_block_count",
+      "wrong_dtype",
+      "wrong_E3_shape",
+      "nonfinite",
+      "unknown_rule"
+    ],
+    "equalperson_test": {
+      "people": 2,
+      "r": 0.5,
+      "MSE": 4.0
+    },
+    "real_arrays_read": 0,
+    "real_NN": 0,
+    "new_fits": 0,
+    "new_calibration": 0,
+    "weight_search": false,
+    "source_sha256": "8d220fcc364b3b485e61f15b6acf4c4888bbf47b936f7c924b2cbf4a90efad7d"
+  },
+  "normalization_max_abs": 0.0,
+  "true_tail_mapping": [
+    {
+      "n": 1920,
+      "calls": 1,
+      "windows": 1,
+      "maximum_coordinate_difference": 0.0
+    },
+    {
+      "n": 1921,
+      "calls": 1,
+      "windows": 2,
+      "maximum_coordinate_difference": 0.0
+    },
+    {
+      "n": 4000,
+      "calls": 1,
+      "windows": 3,
+      "maximum_coordinate_difference": 0.0
+    },
+    {
+      "n": 15360,
+      "calls": 1,
+      "windows": 8,
+      "maximum_coordinate_difference": 0.0
+    },
+    {
+      "n": 15361,
+      "calls": 2,
+      "windows": 9,
+      "maximum_coordinate_difference": 0.0
+    }
+  ],
+  "physical_scale_max_abs": 0.0,
+  "rejected": [
+    "bad_raw_channels",
+    "short_input",
+    "nonfinite_EEG",
+    "invalid_std",
+    "negative_affine",
+    "nonfinite_physical",
+    "wrong_cache_dtype"
+  ],
+  "real_arrays_read": 0,
+  "real_expert_NN": 0,
+  "optimizer_updates": 0,
+  "new_calibration": 0,
+  "model_weights_decoded": 0
+}

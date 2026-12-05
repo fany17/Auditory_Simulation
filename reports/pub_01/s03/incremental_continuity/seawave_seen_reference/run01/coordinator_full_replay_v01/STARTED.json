@@ -1,0 +1,51 @@
+{
+  "process": {
+    "pid": 1016386,
+    "uid": 1012,
+    "startticks": 28804838
+  },
+  "source_sha256": "4652539110004c50232fcebcf199e45a70f1c795d8103e047011bdf209e8ad3d",
+  "protocol_sha256": "8442767e6fb1a220bab129d2c2163321e760610102fdefb986f43a06079f7476",
+  "formal_completed_sha256": "507acac0f09060d3df2aa11f5c05012e546544e31574085e8e23810f70cf4ad5",
+  "original_absolute_tolerance": 0.0001,
+  "planned_cases": [
+    {
+      "seed": 1024,
+      "stage": "initial"
+    },
+    {
+      "seed": 1024,
+      "stage": "personal"
+    },
+    {
+      "seed": 2026,
+      "stage": "initial"
+    },
+    {
+      "seed": 2026,
+      "stage": "personal"
+    },
+    {
+      "seed": 31415,
+      "stage": "initial"
+    },
+    {
+      "seed": 31415,
+      "stage": "personal"
+    }
+  ],
+  "device": "cpu",
+  "CPUs": [
+    40,
+    41,
+    42,
+    43
+  ],
+  "threads": 4,
+  "torch_version": "2.11.0+cu128",
+  "numpy_version": "1.26.4",
+  "new_fits": 0,
+  "new_optimizer_updates": 0,
+  "old_test_reads": 0,
+  "auto_retry": false
+}
