@@ -1,0 +1,141 @@
+{
+  "protocol_sha256": "e509e73a108f2226e21d6530140ab19379aeb60951e6d7f5c538e033b5784aad",
+  "source_sha256": "9e15dbafaf581ea9e3372c891432969bd31f3acc61c75d683dddb6d5c423b2d3",
+  "core_sha256": "5e2f4bda2fa10ed02485b0ee8b0cb8e8c5e34c27d690eba17ca6e10728f48115",
+  "plan_sha256": "fe04c55d6391bbee458755fb386ddce0431f78c90517f062a64a7adec34417aa",
+  "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+  "CPUs": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "RSS_cap": 4294967296,
+  "CUDA_cap": 4294967296,
+  "wall_cap": 600,
+  "NN_atol": 1e-12,
+  "NN_rtol": 1e-12,
+  "scalar_atol": 2e-10,
+  "scalar_rtol": 2e-08,
+  "normal_equation_atol": 1e-07,
+  "model_refits": 0,
+  "optimizer_updates": 0,
+  "fixed_NN_geometry": [
+    {
+      "family": "audiobook_1",
+      "seed": 1024,
+      "record_id": 0,
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+      "subject": "sub-001",
+      "start": 1,
+      "stop": 3841,
+      "T_positive_weight_native_windows": 40,
+      "T_global_batches": [
+        {
+          "global_base": 0,
+          "batch": 64,
+          "record_native_start": 0,
+          "record_native_stop": 64,
+          "retain_for_spot_start": 0,
+          "retain_for_spot_stop": 40
+        }
+      ],
+      "W_core_start": 0,
+      "W_core_stop": 4096,
+      "W_input_start": 0,
+      "W_input_stop": 4220
+    },
+    {
+      "family": "audiobook_10",
+      "seed": 2026,
+      "record_id": 347,
+      "record": "sub-043_ses-varyingStories04_task-listeningActive_run-05_eeg.bdf.gz",
+      "subject": "sub-043",
+      "start": 1,
+      "stop": 3841,
+      "T_positive_weight_native_windows": 40,
+      "T_global_batches": [
+        {
+          "global_base": 168448,
+          "batch": 64,
+          "record_native_start": 0,
+          "record_native_stop": 48,
+          "retain_for_spot_start": 0,
+          "retain_for_spot_stop": 40
+        }
+      ],
+      "W_core_start": 0,
+      "W_core_stop": 4096,
+      "W_input_start": 0,
+      "W_input_stop": 4220
+    },
+    {
+      "family": "audiobook_12",
+      "seed": 31415,
+      "record_id": 388,
+      "record": "sub-049_ses-varyingStories06_task-listeningActive_run-02_eeg.bdf.gz",
+      "subject": "sub-049",
+      "start": 1,
+      "stop": 3841,
+      "T_positive_weight_native_windows": 40,
+      "T_global_batches": [
+        {
+          "global_base": 185984,
+          "batch": 64,
+          "record_native_start": 0,
+          "record_native_stop": 24,
+          "retain_for_spot_start": 0,
+          "retain_for_spot_stop": 24
+        },
+        {
+          "global_base": 186048,
+          "batch": 64,
+          "record_native_start": 24,
+          "record_native_stop": 88,
+          "retain_for_spot_start": 24,
+          "retain_for_spot_stop": 40
+        }
+      ],
+      "W_core_start": 0,
+      "W_core_stop": 4096,
+      "W_input_start": 0,
+      "W_input_stop": 4220
+    },
+    {
+      "family": "audiobook_2",
+      "seed": 1024,
+      "record_id": 1,
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+      "subject": "sub-001",
+      "start": 1,
+      "stop": 3841,
+      "T_positive_weight_native_windows": 40,
+      "T_global_batches": [
+        {
+          "global_base": 576,
+          "batch": 64,
+          "record_native_start": 0,
+          "record_native_stop": 17,
+          "retain_for_spot_start": 0,
+          "retain_for_spot_stop": 17
+        },
+        {
+          "global_base": 640,
+          "batch": 64,
+          "record_native_start": 17,
+          "record_native_stop": 81,
+          "retain_for_spot_start": 17,
+          "retain_for_spot_stop": 40
+        }
+      ],
+      "W_core_start": 0,
+      "W_core_stop": 4096,
+      "W_input_start": 0,
+      "W_input_stop": 4220
+    }
+  ],
+  "expected_T_calls": 6,
+  "expected_T_windows": 384,
+  "expected_W_calls": 4,
+  "expected_W_samples": 16880
+}

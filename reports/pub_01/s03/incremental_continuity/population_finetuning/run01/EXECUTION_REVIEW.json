@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "status": "PASS_WITH_LIMITATIONS",
+  "protocol_sha256": "7e82aff665e70ab5c83f7ee450652235e76079fea5b08f9fc1290132acbe0ccb",
+  "reviewed_runtime": "input_v04",
+  "source_review": "Actual complete driver/train/synthetic and final driver-only diff read; unchanged numerical trainer and synthetic math",
+  "approved_scope": "Only three complete population fits on original426 TRAIN/49 VAL; no old test/external; no new real pilot or further matrix",
+  "scientific_update_cap": 45151200,
+  "validation_calls_cap": 69936,
+  "origin_minus1": true,
+  "strict_macro_r_selection": true,
+  "synthetic_receipt_sha256": "3794c1484980db0367cca3dbf264ae28b91e7ff6e45bae0bdc65e07448c12c93",
+  "synthetic_true_exit_sha256": "a2374bfb0195f4196cf5384dda9ba10a0a4d39d8af32726b1713da1e287f84d4",
+  "guard_amendment_sha256": "4da06edbcbd7c5da223e18d643d462bb4d6dea27aa27fb4da35483c7285c39c5",
+  "independent_geometry_source_sha256": "37aaf64ee80c94ac3804f6e0a88ac879ed7c42d638541c18a6ffa1dc14bebc95",
+  "independent_audit_source_sha256": "68a8538fb29ebeb7d343a1a74755aaddeecef6987a3422930c3b81e032d5b882",
+  "independent_results_audit": "FROZEN before formal launch; execute only after complete matrix/true exits, all selected+last scores and <=6 finite EEG NN checks; not full replay",
+  "checks": [
+    "Exact original source/input/start byte bindings",
+    "Full record-local geometry and scheduled WD",
+    "Strict -1/30epoch/pat5 budget and no test selection",
+    "Atomic CURRENT and four crash-safe bounded prediction banks",
+    "Own process +100 new attempt updates for third admission",
+    "Completed skip and final aggregate require matching true EXIT0",
+    "Preserved original failed preparation and synthetic receipts; no gate changes"
+  ],
+  "limitations": [
+    "Population adaptation from audited operator, not exact official population implementation",
+    "VAL already exposed and selected; no independent SOTA evidence",
+    "New full-scale timing not measured; historical193.990worker-h is projection",
+    "Resume only explicit, same CURRENT/protocol and all prior processes exited; uncommitted tail costs unknown/bounded"
+  ],
+  "new_NN_before_launch": 0,
+  "new_optimizer_updates_before_launch": 0,
+  "formal_launch_authorized": true
+}

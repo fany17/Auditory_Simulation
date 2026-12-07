@@ -1,0 +1,143 @@
+{
+  "descriptive_only": true,
+  "new_NN_windows": 0,
+  "new_weight_or_signal_reads": 0,
+  "new_fits": 0,
+  "source_sha256": "d1c6b212071ca9c81a6da022722b8e4f2ac8595a59dfd7fb1428855fab256176",
+  "source_audit_sha256": "8dbe792c0dd3b6e9199f8cdcc96c19077ad8cb8412a10a4869f1feac2bec329e",
+  "selected_epoch_histogram": {
+    "1": 38,
+    "2": 29,
+    "9": 16,
+    "3": 16,
+    "5": 4,
+    "-1": 8,
+    "0": 25,
+    "4": 5,
+    "7": 2,
+    "8": 2,
+    "11": 1,
+    "10": 1
+  },
+  "complete_epoch_range": [
+    5,
+    17
+  ],
+  "mean_selected_epoch": 2.5238095238095237,
+  "median_selected_epoch": 2.0,
+  "actual_updates": 9240069,
+  "selected_prefix_updates": 3903069,
+  "updates_after_selected": 5337000,
+  "fraction_updates_after_selected": 0.5775930894022545,
+  "train_objective_decreased_cases": 147,
+  "last_r_lower_than_shared_cases": 34,
+  "mean_selected_minus_last_r": 0.012409642371743957,
+  "seed_summary": [
+    {
+      "seed": 1024,
+      "r_improved_vs_shared": 45,
+      "fallback": 4,
+      "r_better_than_SeaWave": 17,
+      "MSE_lower_than_shared": 16,
+      "MSE_lower_than_SeaWave": 14,
+      "mean_last_r": 0.19992676141021784,
+      "mean_selected_minus_last_r": 0.01262996695402801,
+      "mean_first_epoch_r": 0.205249440885238,
+      "mean_train_objective_change": -0.04951251125442129
+    },
+    {
+      "seed": 2026,
+      "r_improved_vs_shared": 46,
+      "fallback": 3,
+      "r_better_than_SeaWave": 22,
+      "MSE_lower_than_shared": 20,
+      "MSE_lower_than_SeaWave": 18,
+      "mean_last_r": 0.20320450480668212,
+      "mean_selected_minus_last_r": 0.012301259773650037,
+      "mean_first_epoch_r": 0.20596590269625,
+      "mean_train_objective_change": -0.049545353485984274
+    },
+    {
+      "seed": 31415,
+      "r_improved_vs_shared": 48,
+      "fallback": 1,
+      "r_better_than_SeaWave": 24,
+      "MSE_lower_than_shared": 19,
+      "MSE_lower_than_SeaWave": 14,
+      "mean_last_r": 0.20206159085754058,
+      "mean_selected_minus_last_r": 0.012297700387553824,
+      "mean_first_epoch_r": 0.20484449280857248,
+      "mean_train_objective_change": -0.054375327528447884
+    }
+  ],
+  "source_family_groups": [
+    {
+      "source_family_seen_in_TRAIN": true,
+      "unique_people": 29,
+      "cases": 87,
+      "personal_minus_shared_r": 0.03704694992698304,
+      "Transformer_minus_SeaWave_r": -0.00872536164651203,
+      "Transformer_minus_SeaWave_MSE": 0.0072474702518456205
+    },
+    {
+      "source_family_seen_in_TRAIN": false,
+      "unique_people": 20,
+      "cases": 60,
+      "personal_minus_shared_r": 0.02419352767569786,
+      "Transformer_minus_SeaWave_r": 0.0066606578533470245,
+      "Transformer_minus_SeaWave_MSE": 0.0024217244178733567
+    }
+  ],
+  "story_counts": {
+    "audiobook_13_2": 6,
+    "audiobook_5_2": 23,
+    "podcast_15": 4,
+    "podcast_21": 7,
+    "podcast_30": 9
+  },
+  "story_mean3seed": [
+    {
+      "story": "audiobook_13_2",
+      "people": 6,
+      "delta_r": -0.006970443660251559,
+      "delta_MSE": 0.0008376751265677787
+    },
+    {
+      "story": "audiobook_5_2",
+      "people": 23,
+      "delta_r": -0.009183166338579978,
+      "delta_MSE": 0.008919590719309407
+    },
+    {
+      "story": "podcast_15",
+      "people": 4,
+      "delta_r": -0.004517403750011989,
+      "delta_MSE": 0.004174511028625624
+    },
+    {
+      "story": "podcast_21",
+      "people": 7,
+      "delta_r": 0.00946825316327063,
+      "delta_MSE": 0.01613812173440709
+    },
+    {
+      "story": "podcast_30",
+      "people": 9,
+      "delta_r": 0.009444999991566005,
+      "delta_MSE": -0.009025600877542775
+    }
+  ],
+  "person_mean3seed_better_r": 20,
+  "person_mean3seed_lower_MSE": 14,
+  "first_formal_launch_China": "2026-11-19T10:24:00.123604+08:00",
+  "all147_training_status_China": "2026-11-20T02:13:20.179220+08:00",
+  "training_calendar_wall_seconds": 56960.055616140366,
+  "fixed_cohort_display_rule": "Carry forward last observation only for display after actual stop; no virtual training or scoring.",
+  "limitations": [
+    "Personal own-VAL best-minus-current is affected by selection itself, not an independent overfitting test.",
+    "Story and person are confounded here; five stories and shared recordings do not provide independent replication.",
+    "Scalar r/MSE heterogeneity does not prove complementary errors or useful ensembling."
+  ],
+  "CPU_seconds": 0.83664114,
+  "wall_seconds": 0.8661289750598371
+}

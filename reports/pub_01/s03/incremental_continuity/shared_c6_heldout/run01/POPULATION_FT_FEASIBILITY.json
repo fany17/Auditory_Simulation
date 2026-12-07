@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-03T02:25:57.901341+00:00",
+  "mode": "PREPARATION_ONLY",
+  "computation_host": "server2203",
+  "source_sha256": "6007e71e6318b3ffd047dc9cca19637283a947738f9b5a52beac3e1f22c7100e",
+  "scientific_arrays_read": 0,
+  "new_NN_calls": 0,
+  "optimizer_updates": 0,
+  "weights_decoded": 0,
+  "new_fits": 0,
+  "inputs": {
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/INVENTORY.json": "9f9ccde5d9645213ce88adba6833ccba8ea3a4c685871ab18c7d55dc612f8732",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/report01/FIT_COSTS.json": "5d3ce1a1e08d819a1f0b8db353ca030eaaa50decde64d2eb6c6adfa88ed26f5c",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/PROTOCOL_V04.json": "8442767e6fb1a220bab129d2c2163321e760610102fdefb986f43a06079f7476"
+  },
+  "cohort": {
+    "TRAIN_records": 426,
+    "TRAIN_people": 70,
+    "VAL_records": 49,
+    "VAL_people": 49,
+    "TRAIN_common_points": 24297126,
+    "VAL_common_points": 2935045
+  },
+  "geometry": {
+    "frame": 512,
+    "hop": 6,
+    "batch": 8,
+    "windows_per_epoch": 4013433,
+    "updates_per_epoch": 501680,
+    "tail": 1,
+    "unique_target_coordinates_per_epoch": 24296154,
+    "target_presentations_per_epoch": 2054877696,
+    "unique_TRAIN_points_excluded_by_window_tails": 972,
+    "three_seed_30epoch_update_cap": 45151200,
+    "minimum_five_epochs_all_seeds_updates": 7525200,
+    "VAL_calls_per_pass": 752,
+    "VAL_input_points_per_pass": 3109389,
+    "VAL_max_passes_including_minus1": 93,
+    "VAL_call_cap": 69936,
+    "VAL_input_points_cap": 289173177
+  },
+  "initial_assets": [
+    {
+      "seed": 1024,
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed1024/initial/SELECTED.pt",
+      "original_selected_sha256": "171623f3833a1957d930114ad9387cf9ed75edc9ebc4bba92e0e1967a258b406",
+      "selected_epoch": 76,
+      "COMPLETED_sha256": "d9f7b7ee3d55e23effbc08a784f10bd95522c83da46f4696d894fe7a2d97c380",
+      "files": {
+        "CURRENT.pt": 2916665,
+        "FINAL.pt": 644031,
+        "SELECTED.pt": 644031
+      }
+    },
+    {
+      "seed": 2026,
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed2026/initial/SELECTED.pt",
+      "original_selected_sha256": "05665bb30afd3edb76b3c46f3b3d426bb330ddbb3b2c5bcf4f20569b2ae8dc84",
+      "selected_epoch": 76,
+      "COMPLETED_sha256": "6541f8ab580844f7284464a661f09d233d1bfdfe563a0f72ffe905c33921f7ff",
+      "files": {
+        "CURRENT.pt": 2916665,
+        "FINAL.pt": 644031,
+        "SELECTED.pt": 644031
+      }
+    },
+    {
+      "seed": 31415,
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed31415/initial/SELECTED.pt",
+      "original_selected_sha256": "86b594815dd1dbcc9f832f0891179c45aa7e21cdfa7fc156779709ae95e119a1",
+      "selected_epoch": 103,
+      "COMPLETED_sha256": "39eb4be35d417665be800da4d5bb2296de39e980e6efad2c66077cac18367e46",
+      "files": {
+        "CURRENT.pt": 2916729,
+        "FINAL.pt": 644031,
+        "SELECTED.pt": 644031
+      }
+    }
+  ],
+  "historical_matched_personal": {
+    "fits": 147,
+    "actual_updates": 18290061,
+    "wall_seconds": 282897.00471628364,
+    "CPU_seconds": 278796.852719969,
+    "weighted_seconds_per_update": 0.015467253210160625,
+    "fit_ratio_min": 0.014593736355055814,
+    "fit_ratio_median": 0.015409825860886668,
+    "fit_ratio_max": 0.01651873486051853,
+    "peak_cuda_reserved_min": 140509184,
+    "peak_cuda_reserved_max": 199229440
+  },
+  "historical_matched_personal_per_seed": {
+    "1024": {
+      "fits": 49,
+      "actual_updates": 5957902,
+      "wall_seconds": 92091.11924025789,
+      "CPU_seconds": 90769.203173569,
+      "weighted_seconds_per_update": 0.015456971135184482,
+      "fit_ratio_min": 0.014816166526006898,
+      "fit_ratio_median": 0.015453314053345208,
+      "fit_ratio_max": 0.016198154844248414,
+      "peak_cuda_reserved_min": 140509184,
+      "peak_cuda_reserved_max": 199229440
+    },
+    "2026": {
+      "fits": 49,
+      "actual_updates": 6237148,
+      "wall_seconds": 95670.77417367604,
+      "CPU_seconds": 94281.814850335,
+      "weighted_seconds_per_update": 0.015338865483659524,
+      "fit_ratio_min": 0.014593736355055814,
+      "fit_ratio_median": 0.015213357676688128,
+      "fit_ratio_max": 0.01626673127092025,
+      "peak_cuda_reserved_min": 140509184,
+      "peak_cuda_reserved_max": 199229440
+    },
+    "31415": {
+      "fits": 49,
+      "actual_updates": 6095011,
+      "wall_seconds": 95135.11130234972,
+      "CPU_seconds": 93745.834696065,
+      "weighted_seconds_per_update": 0.015608685743528554,
+      "fit_ratio_min": 0.0148491130392575,
+      "fit_ratio_median": 0.015509241903313372,
+      "fit_ratio_max": 0.01651873486051853,
+      "peak_cuda_reserved_min": 140509184,
+      "peak_cuda_reserved_max": 199229440
+    }
+  },
+  "historical_initial_different_operator": {
+    "fits": 3,
+    "actual_updates": 14230800,
+    "wall_seconds": 204459.61085203104,
+    "CPU_seconds": 201164.748231886,
+    "weighted_seconds_per_update": 0.014367401049275587,
+    "fit_ratio_min": 0.0140600881892821,
+    "fit_ratio_median": 0.014500994776797982,
+    "fit_ratio_max": 0.014541120181746681,
+    "peak_cuda_reserved_min": 7874805760,
+    "peak_cuda_reserved_max": 7874805760
+  },
+  "estimation": {
+    "method": "Historical matched personal FT total worker wall/update times new scientific updates; includes old overhead, not new measured pure GPU throughput or calendar ETA.",
+    "cap_updates": 45151200,
+    "three_seed_30epoch_worker_hours": 193.99028976183456,
+    "per_seed_30epoch_worker_hours": {
+      "1024": 64.62044399249459,
+      "2026": 64.12668363201925,
+      "31415": 65.25471219844505
+    },
+    "weighted_reference_seconds_per_epoch": 7759.611590473382,
+    "historical_fit_ratio_median_cap_hours": 193.27003594724056,
+    "historical_fit_ratio_range_cap_hours": [
+      183.03464136511002,
+      207.17797262062342
+    ],
+    "not_a_wall_limit_or_runtime_commitment": true,
+    "initial_different_B32_L320_not_used_for_matched_FT_estimate": true
+  },
+  "memory": {
+    "TRAIN_FP32_EEG_and_target_bytes": 6317252760,
+    "VAL_FP32_EEG_and_target_bytes": 763111700,
+    "combined_device_payload_bytes": 7080364460,
+    "combined_device_payload_GiB": 6.594103258103132,
+    "rejected_full_materialized_TRAIN_X_bytes": 526048690176,
+    "unfold_is_view": true,
+    "peak_cuda_reserved_old_initial": 7874805760,
+    "old_initial_reservation_above_combined_payload": 794441300,
+    "proposed_per_worker_CUDA_cap_GiB": 12,
+    "proposed_RSS_cap_GiB": 8,
+    "proposed_two_workers_on_one_GPU_cap_GiB": 24,
+    "actual_new_population_peak_measured": false
+  },
+  "persistent_budget": {
+    "scheduler_increment_floats": 501681,
+    "scheduler_float_pickle_payload_bytes_lower": 4515129,
+    "old_initial_increment_floats": 23601,
+    "estimated_CURRENT_bytes_from_old_plus_increment_delta": 7219449,
+    "estimation_excludes_new_history_and_metadata_growth": true,
+    "proposed_CURRENT_cap_bytes": 16777216,
+    "three_CURRENT_plus_three_atomic_temporary_cap_bytes": 100663296,
+    "SELECTED_and_FINAL_three_seed_bytes": 3864186,
+    "optional_three_selected_FP64_VAL_wave_bytes": 70441080,
+    "proposed_root_cap_bytes": 536870912,
+    "new_persistent_normalized_EEG_or_windows": false
+  },
+  "resources": {
+    "SATA_free_bytes": 79317340160,
+    "SATA_after_64GiB_reserve": 10597863424,
+    "MemAvailable": [
+      "MemAvailable:   1559433628 kB"
+    ],
+    "GPUs": [
+      "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9, NVIDIA L40, 46068 MiB, 14 MiB, 0 %",
+      "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba, NVIDIA L40, 46068 MiB, 14 MiB, 0 %"
+    ]
+  },
+  "notes": [
+    "No new population performance estimated.",
+    "Original TRAIN/VAL only; no old test/external payloads opened.",
+    "No paper-exact population entry exists; proposed operator inherits explicitly documented D27 FT adaptation."
+  ]
+}

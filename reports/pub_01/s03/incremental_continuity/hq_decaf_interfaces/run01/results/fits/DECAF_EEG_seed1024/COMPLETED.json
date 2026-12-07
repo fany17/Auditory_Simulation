@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "role": "DECAF_EEG",
+  "seed": 1024,
+  "epochs": 8,
+  "updates": 33880,
+  "selected_epoch": 5,
+  "rules": {
+    "original": {
+      "people": 49,
+      "blocks": 752,
+      "valid_points": 2887631,
+      "r": 0.1480059586092622,
+      "MSE": 0.24661975152817944,
+      "uncalibrated_numeric_MSE": 0.332649551171671,
+      "no_warmup_r": 0.14834435254138734,
+      "no_warmup_MSE": 0.24639330593522143,
+      "native_person_macro_r": 0.14593599449856834
+    }
+  },
+  "selected_uncalibrated": {
+    "people": 49,
+    "blocks": 752,
+    "valid_points": 2887631,
+    "r": 0.1480059586092622,
+    "MSE": 0.332649551171671,
+    "uncalibrated_numeric_MSE": 0.332649551171671,
+    "no_warmup_r": 0.1483443525413873,
+    "no_warmup_MSE": 0.33234512188272114
+  },
+  "last_uncalibrated": {
+    "people": 49,
+    "blocks": 752,
+    "valid_points": 2887631,
+    "r": 0.1426266971272094,
+    "MSE": 0.3414438972716659,
+    "uncalibrated_numeric_MSE": 0.3414438972716659,
+    "no_warmup_r": 0.14300090699361867,
+    "no_warmup_MSE": 0.34108306045529135
+  },
+  "prediction_counts": {
+    "EEG_calls": 3849,
+    "EEG_windows": 212841,
+    "EEG_time_points": 47676384,
+    "forecaster_calls": 0,
+    "forecaster_windows": 0,
+    "dynamic_gate_calls": 0,
+    "dynamic_gate_windows": 0
+  },
+  "training_counts": {
+    "EEG_calls": 33880,
+    "EEG_windows": 2168320,
+    "EEG_time_points": 485703680,
+    "supervised_current_target_points": 485703680,
+    "teacher_raw_minmax_target_points": 0,
+    "teacher_context_target_points": 0,
+    "forecaster_calls": 0,
+    "forecaster_windows": 0,
+    "dynamic_gate_calls": 0,
+    "dynamic_gate_windows": 0
+  },
+  "closed_form_calibrations": 1,
+  "wall_seconds": 2472.814303447958,
+  "CPU_seconds": 2517.685858156,
+  "peak_RSS": 16069468160,
+  "CUDA_peak_allocated": 1841437696,
+  "CUDA_peak_reserved": 2009071616,
+  "TRAIN_read_records": 426,
+  "VAL_read_records": 49,
+  "seen_TRAIN_records": 426,
+  "old_test_or_external_reads": 0,
+  "protocol_sha256": "a765b234314ed542cfada690c5b162f3ce50ea9252d646e451bb73b64b6bafc6",
+  "resume_allowed": false
+}

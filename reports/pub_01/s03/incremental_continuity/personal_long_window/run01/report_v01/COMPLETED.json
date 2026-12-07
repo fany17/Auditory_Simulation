@@ -1,0 +1,329 @@
+{
+  "passed": true,
+  "rows": {
+    "MACRO": 37,
+    "MEAN": 17,
+    "PEOPLE": 1813,
+    "BLOCKS": 27824,
+    "GROUPS": 185,
+    "EPOCHS": 1735,
+    "CASES": 147,
+    "REFERENCE_PEOPLE": 441,
+    "PAIR_PEOPLE": 441,
+    "PAIR_PEOPLE_MEAN": 147,
+    "PAIR_SUMMARY": 12,
+    "GROUP_PAIRS": 60,
+    "ENSEMBLE_PAIRS": 98,
+    "ENSEMBLE_SUMMARY": 2
+  },
+  "means": [
+    {
+      "method": "MINUS1_fused",
+      "seed_rows": 3,
+      "r": 0.19192121618328914,
+      "MSE": 2.256425944151444
+    },
+    {
+      "method": "MINUS1_local",
+      "seed_rows": 3,
+      "r": 0.1551291885882727,
+      "MSE": 0.33687743288904803
+    },
+    {
+      "method": "MINUS1_context",
+      "seed_rows": 3,
+      "r": 0.19176790945082733,
+      "MSE": 2.315460293192451
+    },
+    {
+      "method": "MINUS1_fixed_fused",
+      "seed_rows": 3,
+      "r": 0.19192121618328914,
+      "MSE": 0.24714589507187548
+    },
+    {
+      "method": "SELECTED_fused",
+      "seed_rows": 3,
+      "r": 0.21004473732508222,
+      "MSE": 2.364629242033009
+    },
+    {
+      "method": "SELECTED_local",
+      "seed_rows": 3,
+      "r": 0.17654581294891133,
+      "MSE": 0.3288011837409799
+    },
+    {
+      "method": "SELECTED_context",
+      "seed_rows": 3,
+      "r": 0.20983320199090524,
+      "MSE": 2.450645076216815
+    },
+    {
+      "method": "SELECTED_fixed_fused",
+      "seed_rows": 3,
+      "r": 0.21004473732508225,
+      "MSE": 0.24637621154543551
+    },
+    {
+      "method": "FINAL_fused",
+      "seed_rows": 3,
+      "r": 0.20749820013658268,
+      "MSE": 2.2439335077406684
+    },
+    {
+      "method": "FINAL_local",
+      "seed_rows": 3,
+      "r": 0.18033742314719678,
+      "MSE": 0.3277529228186454
+    },
+    {
+      "method": "FINAL_context",
+      "seed_rows": 3,
+      "r": 0.20720742690106017,
+      "MSE": 2.327950042844249
+    },
+    {
+      "method": "FINAL_fixed_fused",
+      "seed_rows": 3,
+      "r": 0.20749820013658268,
+      "MSE": 0.24712162436962246
+    },
+    {
+      "method": "T_PERSONAL",
+      "seed_rows": 3,
+      "r": 0.2141405947298908,
+      "MSE": 0.243423110154357
+    },
+    {
+      "method": "W_PERSONAL",
+      "seed_rows": 3,
+      "r": 0.21658594841727669,
+      "MSE": 0.2381453320796429
+    },
+    {
+      "method": "SHARED_E3",
+      "seed_rows": 1,
+      "r": 0.21027651714457782,
+      "MSE": 0.24455337902048516
+    },
+    {
+      "method": "PERSONAL_E3",
+      "seed_rows": 1,
+      "r": 0.22973539305796567,
+      "MSE": 0.24375291340647218
+    },
+    {
+      "method": "C6",
+      "seed_rows": 1,
+      "r": 0.239610235007767,
+      "MSE": 0.23392153583648903
+    }
+  ],
+  "pairs": [
+    {
+      "reference": "SHARED_E",
+      "seed": 1024,
+      "people": 49,
+      "delta_r": 0.020982790761687166,
+      "delta_MSE": -0.00070851204426458,
+      "positive_r": 46,
+      "negative_r": 0,
+      "lower_MSE": 33,
+      "higher_MSE": 13
+    },
+    {
+      "reference": "SHARED_E",
+      "seed": 2026,
+      "people": 49,
+      "delta_r": 0.015165218854616169,
+      "delta_MSE": 0.0005726112368801612,
+      "positive_r": 45,
+      "negative_r": 0,
+      "lower_MSE": 31,
+      "higher_MSE": 14
+    },
+    {
+      "reference": "SHARED_E",
+      "seed": 31415,
+      "people": 49,
+      "delta_r": 0.018222553809076045,
+      "delta_MSE": -0.002173149771935436,
+      "positive_r": 45,
+      "negative_r": 0,
+      "lower_MSE": 31,
+      "higher_MSE": 14
+    },
+    {
+      "reference": "SHARED_E",
+      "seed": "seed_mean",
+      "people": 49,
+      "delta_r": 0.018123521141793126,
+      "delta_MSE": -0.0007696835264399516,
+      "positive_r": 48,
+      "negative_r": 0,
+      "lower_MSE": 37,
+      "higher_MSE": 11
+    },
+    {
+      "reference": "T_PERSONAL",
+      "seed": 1024,
+      "people": 49,
+      "delta_r": 0.0006482973442071991,
+      "delta_MSE": 0.0008344423836110385,
+      "positive_r": 27,
+      "negative_r": 22,
+      "lower_MSE": 32,
+      "higher_MSE": 17
+    },
+    {
+      "reference": "T_PERSONAL",
+      "seed": 2026,
+      "people": 49,
+      "delta_r": -0.008571163522743981,
+      "delta_MSE": 0.006261685556791522,
+      "positive_r": 17,
+      "negative_r": 32,
+      "lower_MSE": 29,
+      "higher_MSE": 20
+    },
+    {
+      "reference": "T_PERSONAL",
+      "seed": 31415,
+      "people": 49,
+      "delta_r": -0.004364706035888865,
+      "delta_MSE": 0.0017631762328330879,
+      "positive_r": 21,
+      "negative_r": 28,
+      "lower_MSE": 30,
+      "higher_MSE": 19
+    },
+    {
+      "reference": "T_PERSONAL",
+      "seed": "seed_mean",
+      "people": 49,
+      "delta_r": -0.00409585740480855,
+      "delta_MSE": 0.00295310139107855,
+      "positive_r": 23,
+      "negative_r": 26,
+      "lower_MSE": 32,
+      "higher_MSE": 17
+    },
+    {
+      "reference": "W_PERSONAL",
+      "seed": 1024,
+      "people": 49,
+      "delta_r": -0.004236485225668426,
+      "delta_MSE": 0.003775774574398598,
+      "positive_r": 20,
+      "negative_r": 29,
+      "lower_MSE": 20,
+      "higher_MSE": 29
+    },
+    {
+      "reference": "W_PERSONAL",
+      "seed": 2026,
+      "people": 49,
+      "delta_r": -0.01068236259696341,
+      "delta_MSE": 0.012444581547144798,
+      "positive_r": 16,
+      "negative_r": 33,
+      "lower_MSE": 20,
+      "higher_MSE": 29
+    },
+    {
+      "reference": "W_PERSONAL",
+      "seed": 31415,
+      "people": 49,
+      "delta_r": -0.004704785453951478,
+      "delta_MSE": 0.008472282275834506,
+      "positive_r": 20,
+      "negative_r": 29,
+      "lower_MSE": 20,
+      "higher_MSE": 29
+    },
+    {
+      "reference": "W_PERSONAL",
+      "seed": "seed_mean",
+      "people": 49,
+      "delta_r": -0.0065412110921944395,
+      "delta_MSE": 0.008230879465792634,
+      "positive_r": 19,
+      "negative_r": 30,
+      "lower_MSE": 19,
+      "higher_MSE": 30
+    }
+  ],
+  "ensemble_pairs": [
+    {
+      "reference": "SHARED_E3",
+      "people": 49,
+      "delta_r": 0.01945887591338785,
+      "delta_MSE": -0.0008004656140130099,
+      "positive_r": 47,
+      "negative_r": 1,
+      "lower_MSE": 36,
+      "higher_MSE": 12
+    },
+    {
+      "reference": "C6",
+      "people": 49,
+      "delta_r": -0.009874841949801276,
+      "delta_MSE": 0.009831377569983136,
+      "positive_r": 14,
+      "negative_r": 35,
+      "lower_MSE": 23,
+      "higher_MSE": 26
+    }
+  ],
+  "ledger": {
+    "new_updates": 80729,
+    "new_epochs": 1735,
+    "new_train_windows": 636433,
+    "new_train_points": 1221951360,
+    "selected_minus1": 11,
+    "new_worker_seconds": 8321.239795215195,
+    "new_CPU_seconds": 2745.8242272289995,
+    "Popen_wait_seconds": 8790.457468240056,
+    "queue_seconds": 1146.2007909000386,
+    "validation": {
+      "records": 1735,
+      "calls": 7379,
+      "windows": 54815,
+      "input_points": 105244800
+    },
+    "checkpoint_bytes": 20025122021,
+    "checkpoint_seconds": 951.0145196276717,
+    "root_bytes_before_report": 3127839336,
+    "maximum_RSS": 1672826880,
+    "maximum_CUDA_reserved": 1155530752,
+    "inherited_used_shared_updates": 555480,
+    "inherited_used_shared_worker_seconds": 10233.39550167066,
+    "inherited_used_shared_CPU_seconds": 8592.044594031999,
+    "inherited_used_shared_TRAIN_calibration_seconds": 29.69621115224436,
+    "whole_D44_campaign_updates": 1110960,
+    "whole_D44_campaign_worker_seconds": 20947.71727064904,
+    "whole_D44_engineering_discarded_updates": 4,
+    "inherited_shared_cost_includes_calibration": true,
+    "new_calibrations": 0,
+    "new_real_engineering_updates": 0,
+    "new_baseline_NN": 0,
+    "postprocessor_NN": 0,
+    "postprocessor_optimizer": 0,
+    "postprocessor_signal_or_tensor_decodes": 0,
+    "old_test_reads": 0,
+    "external_reads": 0,
+    "reference_sources": {
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_fixed_fusion_diagnostic_20261130/PEOPLE.csv": "94a5b8ca3108acacc6fc7ad7b91f690fd0c80a77c4f94a25543b96d835423739",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_fixed_multiseed_waveform_20261203/PEOPLE.csv": "0e5ae481430fb45eb1af310711dcc3d4c442ed637990dcf0dac71b974e062123",
+      "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_joint_acoustics_20261203/L_E_3SEED_METRICS.json": "b9079d5557bd41ae2ba05d1aaadb25293efe11c138675b1de65ca000fafc985c"
+    }
+  },
+  "source_sha256": "07aeec0fc55f8f9462c0a98f85eb64e4589099e6915a0fb62e701349d4939412",
+  "protocol_sha256": "606b72197c99d1b38b322948a5cc6dfd358d982ac154fc48de00f7bb2aaf4e0d",
+  "new_NN": 0,
+  "new_optimizer": 0,
+  "arrays_decoded": 0,
+  "wall_seconds": 2.6059642711188644,
+  "CPU_seconds": 4.549442395
+}

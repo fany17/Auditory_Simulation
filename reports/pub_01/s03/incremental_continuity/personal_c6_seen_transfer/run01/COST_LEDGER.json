@@ -1,0 +1,240 @@
+{
+  "inherited_stages": [
+    {
+      "stage": "T shared pretrain/head/FT",
+      "fits": 9,
+      "actual_updates": 3081065,
+      "selected_prefix_updates": "see original stage selection",
+      "worker_seconds": 29455.97689461708,
+      "scope": "inherited shared; excludes closed-form Ccap encoding/statistics cost"
+    },
+    {
+      "stage": "W shared initial",
+      "fits": 3,
+      "actual_updates": 14230800,
+      "selected_prefix_updates": 6088800,
+      "worker_seconds": 204459.61085203104,
+      "scope": "committed historical training; original selected epoch retained"
+    },
+    {
+      "stage": "T personal48 x3",
+      "fits": 144,
+      "actual_updates": 9045000,
+      "selected_prefix_updates": 3847335,
+      "worker_seconds": 435588.1598701707,
+      "scope": "all attempted updates including patience after selected epoch"
+    },
+    {
+      "stage": "W personal48 x3",
+      "fits": 144,
+      "actual_updates": 17872056,
+      "selected_prefix_updates": 14407869,
+      "worker_seconds": 276563.4357727505,
+      "scope": "committed full historical personal attempts; no new fit"
+    }
+  ],
+  "actual_updates_sum": 44228921,
+  "historical_worker_seconds_sum": 946067.1833895694,
+  "stage_updates_not_equal_compute": true,
+  "excludes_unmeasured_preprocessing_and_closed_form_encoding": true,
+  "sources": [
+    {
+      "path": "reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/report01/FIT_COSTS.csv",
+      "sha256": "9471ff51fac4f83f49093b36293a5e70cb664cefdaae34064e1e960aea8fc156"
+    },
+    {
+      "path": "reports/pub_01/s03/incremental_continuity/seawave_seen_reference/run01/report01/FIT_COSTS.json",
+      "sha256": "5d3ce1a1e08d819a1f0b8db353ca030eaaa50decde64d2eb6c6adfa88ed26f5c"
+    },
+    {
+      "path": "reports/pub_01/s03/incremental_continuity/personal_transformer_control/run01/saved_audit_v01/INHERITED_COSTS.csv",
+      "sha256": "c689d703442385f2e7235700ecc2e47c3690f972a1eea2b7a708a6b685dc8656"
+    }
+  ],
+  "new_inference": {
+    "T": {
+      "model_records": 144,
+      "wall_seconds": 18.03706743987277,
+      "CPU_seconds": 17.991075974000005
+    },
+    "W": {
+      "model_records": 144,
+      "wall_seconds": 9.641924325376749,
+      "CPU_seconds": 9.61072892400002
+    }
+  },
+  "new_inference_receipt": {
+    "passed": true,
+    "protocol_sha256": "38446980cf8bd25f53087671d1b2ddef4d0681050fe973cb79775c097b136a49",
+    "process": {
+      "PID": 3554024,
+      "UID": 1012,
+      "startticks": 153184994
+    },
+    "status": "POST-HOC INTERNAL EXPLORATORY",
+    "rules": [
+      {
+        "rule": "T1024",
+        "people": 48,
+        "r": 0.19556540904635966,
+        "MSE": 0.2758387605459331
+      },
+      {
+        "rule": "T2026",
+        "people": 48,
+        "r": 0.1989336784273977,
+        "MSE": 0.27396143764530906
+      },
+      {
+        "rule": "T31415",
+        "people": 48,
+        "r": 0.19507120269354059,
+        "MSE": 0.27531143295690486
+      },
+      {
+        "rule": "W1024",
+        "people": 48,
+        "r": 0.19334702906095905,
+        "MSE": 0.27311109412067386
+      },
+      {
+        "rule": "W2026",
+        "people": 48,
+        "r": 0.19538288670145917,
+        "MSE": 0.27051397769557195
+      },
+      {
+        "rule": "W31415",
+        "people": 48,
+        "r": 0.1905836546530013,
+        "MSE": 0.27155264046950384
+      },
+      {
+        "rule": "C_1024",
+        "people": 48,
+        "r": 0.20892128536690735,
+        "MSE": 0.26994808287047856
+      },
+      {
+        "rule": "C_2026",
+        "people": 48,
+        "r": 0.2122753418335559,
+        "MSE": 0.2673340837320982
+      },
+      {
+        "rule": "C_31415",
+        "people": 48,
+        "r": 0.20849278028434295,
+        "MSE": 0.2678731233512113
+      },
+      {
+        "rule": "T3",
+        "people": 48,
+        "r": 0.2097396691307937,
+        "MSE": 0.27069302114151567
+      },
+      {
+        "rule": "W3",
+        "people": 48,
+        "r": 0.2015948711511343,
+        "MSE": 0.26867994528805367
+      },
+      {
+        "rule": "C6",
+        "people": 48,
+        "r": 0.21726938452812825,
+        "MSE": 0.2664008971736472
+      }
+    ],
+    "pairs": [
+      {
+        "left": "C6",
+        "right": "C_1024",
+        "people": 48,
+        "delta_r": 0.008348099161220887,
+        "delta_MSE": -0.003547185696831323,
+        "positive_r": 47,
+        "negative_r": 1,
+        "zero_r": 0
+      },
+      {
+        "left": "C6",
+        "right": "C_2026",
+        "people": 48,
+        "delta_r": 0.004994042694572344,
+        "delta_MSE": -0.0009331865584509717,
+        "positive_r": 39,
+        "negative_r": 9,
+        "zero_r": 0
+      },
+      {
+        "left": "C6",
+        "right": "C_31415",
+        "people": 48,
+        "delta_r": 0.008776604243785261,
+        "delta_MSE": -0.0014722261775640276,
+        "positive_r": 45,
+        "negative_r": 3,
+        "zero_r": 0
+      },
+      {
+        "left": "C6",
+        "right": "T3",
+        "people": 48,
+        "delta_r": 0.007529715397334525,
+        "delta_MSE": -0.004292123967868382,
+        "positive_r": 40,
+        "negative_r": 8,
+        "zero_r": 0
+      },
+      {
+        "left": "C6",
+        "right": "W3",
+        "people": 48,
+        "delta_r": 0.015674513376993906,
+        "delta_MSE": -0.002279048114406443,
+        "positive_r": 48,
+        "negative_r": 0,
+        "zero_r": 0
+      }
+    ],
+    "counters": {
+      "T_model_records": 144,
+      "W_model_records": 144,
+      "T_forward_calls": 1314,
+      "T_input_windows": 83991,
+      "T_retained_windows": 74889,
+      "W_forward_calls": 1800,
+      "W_input_sample_times": 7623909,
+      "EEG_record_reads": 48,
+      "target_record_reads": 48,
+      "optimizer_updates": 0
+    },
+    "table_rows": {
+      "BLOCKS.csv": 7152,
+      "PEOPLE.csv": 576,
+      "RULES.csv": 12,
+      "STORIES.csv": 60,
+      "PAIR_PEOPLE.csv": 240,
+      "PAIR_SUMMARY.csv": 5,
+      "C_SCORE_MEAN_REFERENCE.csv": 1
+    },
+    "cache_bytes": 137063487,
+    "wall_seconds": 37.57945807301439,
+    "CPU_seconds": 31.057620876999998,
+    "RSS_peak": 1471676416,
+    "CUDA_peak_reserved": 281018368,
+    "CUDA_peak_allocated": 255176192,
+    "root_bytes_before_receipt": 139596932,
+    "optimizer_updates": 0,
+    "new_calibration": 0,
+    "other21_seen_reads": 0,
+    "heldout_external_reads": 0,
+    "independent_C6_seed_repeats": 0,
+    "unique_EEG_files": 48,
+    "unique_target_files": 5,
+    "original_full69_phase_coordinates_preserved": true
+  },
+  "model_checkpoint_bytes": 2042659872,
+  "scientific_arrays_read": 0
+}

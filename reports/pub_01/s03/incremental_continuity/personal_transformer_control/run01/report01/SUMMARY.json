@@ -1,0 +1,139 @@
+{
+  "scientific_status": "REPEATED_DEVELOPMENT_VAL_ONLY",
+  "task": "PUB-01-S03_SS07",
+  "protocol_sha256": "a3b8147de984afa4b01fd5f87e3ae8549ca882e9f344207d20dc382f5dc6c2c7",
+  "fits": 147,
+  "seeds": [
+    1024,
+    2026,
+    31415
+  ],
+  "seed_scores": [
+    {
+      "seed": 1024,
+      "role": "Transformer_shared",
+      "people": 49,
+      "blocks": 752,
+      "r": 0.18188879428826338,
+      "MSE": 0.24227645987623703
+    },
+    {
+      "seed": 1024,
+      "role": "Transformer_personal",
+      "people": 49,
+      "blocks": 752,
+      "r": 0.21255672836424586,
+      "MSE": 0.2465712818137137
+    },
+    {
+      "seed": 1024,
+      "role": "SeaWave_personal",
+      "people": 49,
+      "blocks": 752,
+      "r": 0.2174415109341215,
+      "MSE": 0.24362994962292614
+    },
+    {
+      "seed": 2026,
+      "role": "Transformer_shared",
+      "people": 49,
+      "blocks": 752,
+      "r": 0.1817561196902157,
+      "MSE": 0.2422361111581663
+    },
+    {
+      "seed": 2026,
+      "role": "Transformer_personal",
+      "people": 49,
+      "blocks": 752,
+      "r": 0.21550576458033216,
+      "MSE": 0.2410759249785061
+    },
+    {
+      "seed": 2026,
+      "role": "SeaWave_personal",
+      "people": 49,
+      "blocks": 752,
+      "r": 0.21761696365455158,
+      "MSE": 0.23489302898815284
+    },
+    {
+      "seed": 31415,
+      "role": "Transformer_shared",
+      "people": 49,
+      "blocks": 752,
+      "r": 0.18337490481957303,
+      "MSE": 0.242624095931501
+    },
+    {
+      "seed": 31415,
+      "role": "Transformer_personal",
+      "people": 49,
+      "blocks": 752,
+      "r": 0.2143592912450944,
+      "MSE": 0.2426221236708511
+    },
+    {
+      "seed": 31415,
+      "role": "SeaWave_personal",
+      "people": 49,
+      "blocks": 752,
+      "r": 0.21469937066315703,
+      "MSE": 0.2359130176278497
+    }
+  ],
+  "role_means": {
+    "Transformer_shared": {
+      "r": 0.18233993959935071,
+      "MSE": 0.24237888898863477
+    },
+    "Transformer_personal": {
+      "r": 0.2141405947298908,
+      "MSE": 0.243423110154357
+    },
+    "SeaWave_personal": {
+      "r": 0.2165859484172767,
+      "MSE": 0.23814533207964286
+    }
+  },
+  "totals": {
+    "epochs": 1253,
+    "updates": 9240069,
+    "physical512_spans": 73914882,
+    "nominal_target_points": 37844419584,
+    "valid_target_points": 37842449906,
+    "training_native192_windows": 71302987,
+    "training_native192_input_sample_times": 13690173504,
+    "training_native_forward_batches": 9240069,
+    "validation_native192_windows": 953760,
+    "validation_padding_windows": 86602,
+    "validation_forward_batches": 14913,
+    "CPU_seconds": 438258.12530273816,
+    "worker_elapsed_seconds": 444992.5396640667,
+    "supervisor_observed_worker_wall_seconds": 445278.84123071906,
+    "CURRENT_bytes": 5989276753,
+    "SELECTED_bytes": 1990542729
+  },
+  "selected_epoch_minus1_cases": 8,
+  "reported_validation_blocks": 2256,
+  "inherited_shared_FT_and_Ccap_cost_not_zero": true,
+  "inherited_training_source": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_incremental_continuity_20261101",
+  "inherited_D27_costs": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/report01/FIT_COSTS.json",
+  "new_engineering_cost": {
+    "native192_windows": 92155,
+    "native_forward_batches": 1449,
+    "optimizer_updates": 12
+  },
+  "formal_resource_pilot_updates_included": true,
+  "independent_selected_weight_replay_performed": false,
+  "scientific_goal_achieved": false,
+  "limitations": [
+    "Seen-person, repeatedly used development VAL; no independent test or external reopening.",
+    "Original Transformer192 global context/Hann max\u00b1190 vs SeaWave\u00b1124; no pure architecture attribution.",
+    "Hann undefined training endpoints masked; nominal512 targets and actual valid targets separately counted.",
+    "Original Transformer dropout and fixed global Ccap differ from SeaWave personal dropout.",
+    "Native windows share dropout within optimizer batch; repeated target presentations are not independent data.",
+    "Checkpoint material saved; no automatic retry or tested resume capability."
+  ],
+  "report_scalar_render_wall_seconds": 9.511503599991556
+}

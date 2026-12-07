@@ -1,0 +1,144 @@
+{
+  "scope": "Independent all saved statistics/selection/outer scores plus four predeclared EEG representation spots; no ridge refits",
+  "protocol_to_bind_at_freeze": true,
+  "selections": [
+    {
+      "family": "audiobook_1",
+      "seed": 1024,
+      "record_id": 0,
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-04_eeg.bdf.gz",
+      "subject": "sub-001",
+      "start": 1,
+      "stop": 3841,
+      "T_positive_weight_native_windows": 40,
+      "T_global_batches": [
+        {
+          "global_base": 0,
+          "batch": 64,
+          "record_native_start": 0,
+          "record_native_stop": 64,
+          "retain_for_spot_start": 0,
+          "retain_for_spot_stop": 40
+        }
+      ],
+      "W_core_start": 0,
+      "W_core_stop": 4096,
+      "W_input_start": 0,
+      "W_input_stop": 4220
+    },
+    {
+      "family": "audiobook_10",
+      "seed": 2026,
+      "record_id": 347,
+      "record": "sub-043_ses-varyingStories04_task-listeningActive_run-05_eeg.bdf.gz",
+      "subject": "sub-043",
+      "start": 1,
+      "stop": 3841,
+      "T_positive_weight_native_windows": 40,
+      "T_global_batches": [
+        {
+          "global_base": 168448,
+          "batch": 64,
+          "record_native_start": 0,
+          "record_native_stop": 48,
+          "retain_for_spot_start": 0,
+          "retain_for_spot_stop": 40
+        }
+      ],
+      "W_core_start": 0,
+      "W_core_stop": 4096,
+      "W_input_start": 0,
+      "W_input_stop": 4220
+    },
+    {
+      "family": "audiobook_12",
+      "seed": 31415,
+      "record_id": 388,
+      "record": "sub-049_ses-varyingStories06_task-listeningActive_run-02_eeg.bdf.gz",
+      "subject": "sub-049",
+      "start": 1,
+      "stop": 3841,
+      "T_positive_weight_native_windows": 40,
+      "T_global_batches": [
+        {
+          "global_base": 185984,
+          "batch": 64,
+          "record_native_start": 0,
+          "record_native_stop": 24,
+          "retain_for_spot_start": 0,
+          "retain_for_spot_stop": 24
+        },
+        {
+          "global_base": 186048,
+          "batch": 64,
+          "record_native_start": 24,
+          "record_native_stop": 88,
+          "retain_for_spot_start": 24,
+          "retain_for_spot_stop": 40
+        }
+      ],
+      "W_core_start": 0,
+      "W_core_stop": 4096,
+      "W_input_start": 0,
+      "W_input_stop": 4220
+    },
+    {
+      "family": "audiobook_2",
+      "seed": 1024,
+      "record_id": 1,
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-05_eeg.bdf.gz",
+      "subject": "sub-001",
+      "start": 1,
+      "stop": 3841,
+      "T_positive_weight_native_windows": 40,
+      "T_global_batches": [
+        {
+          "global_base": 576,
+          "batch": 64,
+          "record_native_start": 0,
+          "record_native_stop": 17,
+          "retain_for_spot_start": 0,
+          "retain_for_spot_stop": 17
+        },
+        {
+          "global_base": 640,
+          "batch": 64,
+          "record_native_start": 17,
+          "record_native_stop": 81,
+          "retain_for_spot_start": 17,
+          "retain_for_spot_stop": 40
+        }
+      ],
+      "W_core_start": 0,
+      "W_core_stop": 4096,
+      "W_input_start": 0,
+      "W_input_stop": 4220
+    }
+  ],
+  "EEG_spot_points": 15360,
+  "feature_spot_values": 1474560,
+  "expert_T_encoder_calls": 6,
+  "expert_T_input_native_windows": 384,
+  "expert_W_calls": 4,
+  "expert_W_input_sample_times": 16880,
+  "all_outer_rules": 18,
+  "all_outer_segment_rows": 20754,
+  "all_outer_people_rows": 882,
+  "all_inner_scalar_rows": 373572,
+  "all_vectors_normal_equations": 696,
+  "all_per_record_moments": 255,
+  "all_TRAIN_statistics": 120,
+  "no_model_refits": true,
+  "no_optimizer": true,
+  "raw_EEG_spot_only": true,
+  "not_all_EEG_NN_replay": true,
+  "CPUs": 4,
+  "RSS_cap": 4294967296,
+  "GPU_reserved_cap": 4294967296,
+  "wall_cap_seconds": 600,
+  "scalar_atol": 2e-10,
+  "scalar_rtol": 2e-08,
+  "NN_tolerances": "Use actual engineering-fixed frozen precision gates; cannot select after new results",
+  "source_decision_sha256": "fb1b5683415b0c6b49d49d3ab06c4c9d65e3f4a20454a899ab091d7fa7a5501d",
+  "executed": false
+}

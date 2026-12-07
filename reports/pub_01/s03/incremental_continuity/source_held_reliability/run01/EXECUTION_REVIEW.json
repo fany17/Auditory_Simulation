@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "acceptance": "AUTHORIZED_FRESH_START_WITH_T_RESUME_FORBIDDEN",
+  "protocol_sha256": "504c963102480c46e73369b08b62810ac9cf71b8f31b3e95d427d5f684a804c2",
+  "engineering_sha256": "d1746fa40df2b11db05483f57c95a767423dda966c651322398bfe2b7cc6eb2b",
+  "reviewed_local_sources": {
+    "scripts/pub_01_s03_ss07_source_held.py": "937d08cfec676188faf6965079c5b1cc3a47732832e4b0791d13ee4994272bd9",
+    "scripts/pub_01_s03_ss07_source_held_core.py": "fc6810ea6019fb791060e60d4c229b6748b398121c8cf9a823747a28b2a5b2c3",
+    "scripts/pub_01_s03_ss07_source_held_evaluate.py": "156106fbbed71114e96655b56b187773e23bf0af41ff682b2314d8f5614816e2",
+    "scripts/pub_01_s03_ss07_source_held_launch.py": "3e184f0fa05339a650a0a38f8efa124fa039ededa891ffabe7259619f5b5ca10"
+  },
+  "actual_server_frozen_source_hashes_verified": 16,
+  "protocol_scientific_fields_unchanged_from_V02": true,
+  "independent_geometry_sha256": "b449fd7ced3421fb550ad5625017c447376e58c8ac3c0b2f3da1e317cc78dfc3",
+  "independent_saved_moments_sha256": "ff4b478e7e703a52cf0bb683464e43aecf665d09273a032c2957c96acee5c5f4",
+  "T_continuation_criterion_passed": false,
+  "T_resume_allowed": false,
+  "expert_fits": 297,
+  "gate_fits": 18,
+  "formal_updates": 16948959,
+  "seed_score_rows": 90,
+  "engineering_updates": 13,
+  "engineering_updates_added_by_this_review": 0,
+  "conditions": [
+    "Only unique frozen V03 launch; no automatic retries",
+    "T interruption must stop/report before any restart or recovery",
+    "CAL predictions then all18 fixed gates then VAL predictions/scores",
+    "No changes to data/target/architecture/optimizer/precision/endpoints based on performance",
+    "Full90 rules and costs; developmental comparison, no SOTA claim"
+  ],
+  "source_review": "Actual core/driver/evaluate/launch read; T resume disabled at driver and first fit operation; filesystem race handled; raw V01/V02 failures preserved"
+}

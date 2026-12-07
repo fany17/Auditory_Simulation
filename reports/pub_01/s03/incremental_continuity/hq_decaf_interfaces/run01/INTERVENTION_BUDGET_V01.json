@@ -1,0 +1,25 @@
+{
+  "status": "CANDIDATE_INTERVENTIONS_ONLY_NOT_EXECUTED",
+  "source_sha256": "8692de9faed67f283aa221f10690005db33d1b95196bf3a1fb1a9fff6708f49c",
+  "original_geometry_receipt_sha256": "198b711f187a4c453f0f0666b266cd1dfd7c0dd9e9cf1e73acb733715b83d803",
+  "selected_model_deployments": [
+    "ORIGINAL_PAST",
+    "PRIOR_WEIGHT_ZERO_FROZEN_CURRENT",
+    "REVERSE_PAST192"
+  ],
+  "epoch_selection_uses": "ORIGINAL_PAST only; never interventions",
+  "fallback_points": 10927,
+  "expert_EEG_windows_total_cap": 1688583,
+  "expert_EEG_record_local_B64_calls_total_cap": 30480,
+  "extra_reverse_forecaster_windows": 39081,
+  "extra_reverse_forecaster_B64_calls": 717,
+  "original_posttraining_forecaster_windows_cap": 714231,
+  "posttraining_forecaster_windows_with_reverse_cap": 753312,
+  "extra_expert_EEG_forwards_for_interventions": 0,
+  "extra_neural_fits_for_interventions": 0,
+  "intervention_scale": "same original selected model TRAIN affine, no intervention-specific recalibration",
+  "selected_cache_upper_bound_bytes": 281764320,
+  "actual_NN": 0,
+  "actual_optimizer_updates": 0,
+  "actual_scientific_array_reads": 0
+}

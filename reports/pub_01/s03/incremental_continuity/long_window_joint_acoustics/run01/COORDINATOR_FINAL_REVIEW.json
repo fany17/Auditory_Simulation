@@ -1,0 +1,109 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "primary_correlation_result": "NO_GO",
+  "goal": "ACTIVE",
+  "report_sha256": "ac5268ecd5dfbcd523b9672420f474220c22fa0a893db51cc70e31886898d4d8",
+  "executor_review_sha256": "558e9ed2304c46d8fd7d21e06c361eb1477a80d146fff2337938abec53ae0541",
+  "next_scope_at_review_sha256": "e6c8343360beb184458dd1a9685146ef6a8a716d06ff24be5871f7ca3b812df9",
+  "canonical_figures": [
+    {
+      "path": "report_v01/01_PRIMARY_AND_SCALE.png",
+      "sha256": "e2341f863bc426a4da25e646bac02262c2b3992f420287b1abec96372e580910",
+      "actual_visual_review": true
+    },
+    {
+      "path": "report_v01/02_FULL_TRAJECTORIES.png",
+      "sha256": "4a164681314ffaf836d39ecec680513ebf737fbd9e85322505e18728d7e9e764",
+      "actual_visual_review": true
+    },
+    {
+      "path": "report_v01/03_PEOPLE_AND_STORIES.png",
+      "sha256": "ae5384c57c1e8f88ef03d31679794301b392bc602c7aea6274f82cce7d07bd7d",
+      "actual_visual_review": true
+    },
+    {
+      "path": "report_v01/04_BRANCH_AND_MEL.png",
+      "sha256": "c6fdc32c9b8cb5aa33284ac500ca0e7c7503a65e9b7eecc35193fa0a03ed0878",
+      "actual_visual_review": true
+    },
+    {
+      "path": "report_v01/05_ENSEMBLES_AND_REFERENCES_V02.png",
+      "sha256": "1cffc6a54a740d8963ed6ccd751d69808e0d26682b6a5eae6d6599cdca604110",
+      "actual_visual_review": true
+    },
+    {
+      "path": "report_v01/06_COSTS_V02.png",
+      "sha256": "0a50712e8467970fe9b8c964e948f2866da96a83041537b99e539d49cf6d1013",
+      "actual_visual_review": true
+    }
+  ],
+  "tables": [
+    {
+      "path": "report_v01/BLOCKS.csv",
+      "sha256": "387f09ea3030a96815fb748f55c1103ad1823d1dc8af6ec078fa3fc978e4f339"
+    },
+    {
+      "path": "report_v01/EPOCHS.csv",
+      "sha256": "f4fdb9eeff097f420f6da88c1b36d4852b5092bb83dfb203b8188a88474c755e"
+    },
+    {
+      "path": "report_v01/FIT_SUMMARY.csv",
+      "sha256": "39518a3b6f00429ae5e41ae31616b61976637333d822721eb923279addf70556"
+    },
+    {
+      "path": "report_v01/GROUP_PAIRS.csv",
+      "sha256": "705440f0289b2cd23c8dfccf02323ca14caa399e34c2652b809ec0c02106e87e"
+    },
+    {
+      "path": "report_v01/GROUPS.csv",
+      "sha256": "16be8e55a9917c3666d5b82dae547873584c835ae074a8d95b9356ec619ed943"
+    },
+    {
+      "path": "report_v01/MACRO.csv",
+      "sha256": "3947c8fd98a14e2ab7bfe34cfa18aba9ae70b18548e79d20a256af1f18dadf61"
+    },
+    {
+      "path": "report_v01/MEAN.csv",
+      "sha256": "2dfcfb61db745e39bc8678fb965c80b5100cc647e53c59d9548a573db0bf1867"
+    },
+    {
+      "path": "report_v01/MEL_BANDS.csv",
+      "sha256": "dab0efad9f3ef9845edbc230f5d45815b7692173033e079f60a9064b9c7de0d9"
+    },
+    {
+      "path": "report_v01/MEL_BLOCKS.csv",
+      "sha256": "06d3664f4621a12c5dae4a8afc13c792b45e60b88e3f5b83674af7e9dc2ed941"
+    },
+    {
+      "path": "report_v01/MEL_PEOPLE.csv",
+      "sha256": "244a51bbed91d3d7d26053dbe7fc1365b67d0ce819249560539b55a4b59a1d62"
+    },
+    {
+      "path": "report_v01/PAIR_PEOPLE.csv",
+      "sha256": "f1874799a36fbe8f8c4cfbe5391f8736a505aac795e150e815eac708a73b6c83"
+    },
+    {
+      "path": "report_v01/PAIR_PEOPLE_MEAN.csv",
+      "sha256": "c7c70a5b2d3c621441bd2f9771dc26f594337c9992d9cbfebfd01c449de586a3"
+    },
+    {
+      "path": "report_v01/PAIR_SUMMARY.csv",
+      "sha256": "ba3bd0c52fb3482e4666f31db8b89cf16468ee82fd65a607be10a1d35ec94930"
+    },
+    {
+      "path": "report_v01/PEOPLE.csv",
+      "sha256": "f4f02f2666377a7f5ef04e5f497e957c2c6fb79d968793b7ffe415bd87264553"
+    },
+    {
+      "path": "report_v01/REFERENCE.csv",
+      "sha256": "7cfa7fd39e6cd866eb1765d5a265e52e65b084902f9497b2ad2f79fa6c865da7"
+    }
+  ],
+  "appendix_scalar_cells_checked": 5476,
+  "new_NN": 0,
+  "new_array_reads": 0,
+  "new_optimizer": 0,
+  "numeric_review_sha256": "ee233eb758802a6eb8244525c13c26fef61b720a60bc311fbd7355b68c574f82",
+  "archive_status": "not_yet_checked",
+  "scope": "Actual scientific prose and six canonical images; copied scalar tables checked against original CSV; no rerun of prior numeric audit."
+}

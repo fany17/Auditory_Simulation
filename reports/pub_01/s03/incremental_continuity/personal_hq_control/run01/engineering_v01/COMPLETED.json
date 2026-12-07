@@ -1,0 +1,188 @@
+{
+  "passed": true,
+  "subject": "sub-001",
+  "seed": 1024,
+  "real_TRAIN_optimizer_updates": 4,
+  "VAL_array_reads": 0,
+  "old_test_external_reads": 0,
+  "engineering_steps_nonsequential_and_discarded": true,
+  "initial_D34_epoch": 1000,
+  "targeted_source_steps": [
+    0,
+    1197,
+    1196,
+    9288
+  ],
+  "timings": [
+    {
+      "optimizer_update": 1,
+      "source_ordered_step": 0,
+      "loss": 0.02922440693989073,
+      "wall_seconds": 0.468186171958223,
+      "account": {
+        "physical512_spans": 8,
+        "nominal_target_points": 4096,
+        "valid_target_points": 4095,
+        "native320_windows": 2,
+        "native320_input_sample_times": 640,
+        "native_forward_calls": 1,
+        "tail320_windows": 0
+      }
+    },
+    {
+      "optimizer_update": 2,
+      "source_ordered_step": 1197,
+      "loss": 0.01822947298543602,
+      "wall_seconds": 0.06973792403005064,
+      "account": {
+        "physical512_spans": 8,
+        "nominal_target_points": 4096,
+        "valid_target_points": 4092,
+        "native320_windows": 5,
+        "native320_input_sample_times": 1600,
+        "native_forward_calls": 1,
+        "tail320_windows": 1
+      }
+    },
+    {
+      "optimizer_update": 3,
+      "source_ordered_step": 1196,
+      "loss": -0.0016000812368187206,
+      "wall_seconds": 0.03189546288922429,
+      "account": {
+        "physical512_spans": 8,
+        "nominal_target_points": 4096,
+        "valid_target_points": 4096,
+        "native320_windows": 3,
+        "native320_input_sample_times": 960,
+        "native_forward_calls": 1,
+        "tail320_windows": 1
+      }
+    },
+    {
+      "optimizer_update": 4,
+      "source_ordered_step": 9288,
+      "loss": 0.07772471925440903,
+      "wall_seconds": 0.04118083184584975,
+      "account": {
+        "physical512_spans": 1,
+        "nominal_target_points": 512,
+        "valid_target_points": 455,
+        "native320_windows": 2,
+        "native320_input_sample_times": 640,
+        "native_forward_calls": 1,
+        "tail320_windows": 1
+      }
+    }
+  ],
+  "training_counts": {
+    "physical512_spans": 25,
+    "nominal_target_points": 12800,
+    "valid_target_points": 12738,
+    "native320_windows": 12,
+    "native320_input_sample_times": 3840,
+    "native_forward_calls": 4,
+    "tail320_windows": 3
+  },
+  "synthetic": {
+    "passed": true,
+    "cases": [
+      {
+        "step": 0,
+        "output_max_abs": 4.440892098500626e-16,
+        "gradient_max_abs": 1.27675647831893e-15,
+        "physical512_spans": 8,
+        "nominal_target_points": 4096,
+        "valid_target_points": 4095,
+        "native320_windows": 2,
+        "native320_input_sample_times": 640,
+        "native_forward_calls": 1,
+        "tail320_windows": 0
+      },
+      {
+        "step": 10,
+        "output_max_abs": 2.220446049250313e-16,
+        "gradient_max_abs": 6.938893903907228e-16,
+        "physical512_spans": 8,
+        "nominal_target_points": 4096,
+        "valid_target_points": 4023,
+        "native320_windows": 4,
+        "native320_input_sample_times": 1280,
+        "native_forward_calls": 1,
+        "tail320_windows": 0
+      },
+      {
+        "step": 19,
+        "output_max_abs": 3.3306690738754696e-16,
+        "gradient_max_abs": 1.3877787807814457e-15,
+        "physical512_spans": 8,
+        "nominal_target_points": 4096,
+        "valid_target_points": 4096,
+        "native320_windows": 3,
+        "native320_input_sample_times": 960,
+        "native_forward_calls": 1,
+        "tail320_windows": 1
+      },
+      {
+        "step": 25,
+        "output_max_abs": 3.3306690738754696e-16,
+        "gradient_max_abs": 5.551115123125783e-16,
+        "physical512_spans": 5,
+        "nominal_target_points": 2560,
+        "valid_target_points": 2560,
+        "native320_windows": 2,
+        "native320_input_sample_times": 640,
+        "native_forward_calls": 1,
+        "tail320_windows": 1
+      }
+    ],
+    "coordinate_atol": 2e-12,
+    "gradient_atol": 2e-10,
+    "real_expert_NN": 0,
+    "real_optimizer_updates": 0,
+    "real_array_reads": 0
+  },
+  "synthetic_B64_eval_calls": 1,
+  "model_parameters": 11094273,
+  "saved_loaded_value_equal": true,
+  "next_step_resume_not_claimed": true,
+  "resume_allowed": false,
+  "CURRENT_bytes": 133392585,
+  "CURRENT_sha256": "51b9c2cf5301983dba419737b8b800cae6ff5f06e60d5bd44c2513baeb6510cf",
+  "atomic_CURRENT": {
+    "bytes": 133392585,
+    "temporary_state_bytes": 133392585,
+    "root_bytes_before_atomic_replace": 133665123
+  },
+  "atomic_model_only_example": {
+    "bytes": 44426995,
+    "temporary_state_bytes": 44426995,
+    "root_bytes_before_atomic_replace": 178092118
+  },
+  "model_only_bytes_lower_bound": 44377092,
+  "CUDA_peak_allocated": 447263232,
+  "CUDA_peak_reserved": 815792128,
+  "RSS_peak": 1902866432,
+  "wall_seconds": 4.510543143143877,
+  "CPU_seconds": 3.2632043280000005,
+  "source_dtypes": {
+    "sub-001_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz": {
+      "EEG": "float64",
+      "target": "float64"
+    },
+    "sub-001_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz": {
+      "EEG": "float64",
+      "target": "float64"
+    },
+    "sub-001_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz": {
+      "EEG": "float64",
+      "target": "float64"
+    }
+  },
+  "TRAIN_records_actually_read": [
+    "sub-001_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+    "sub-001_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+    "sub-001_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz"
+  ],
+  "formal_initializers_from_engineering": 0
+}

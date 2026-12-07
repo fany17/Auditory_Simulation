@@ -1,0 +1,104 @@
+{
+  "passed": true,
+  "source_sha256": "c2c8592d3d7da9acb4c8a1e83c34d20b436f9d7c1398710ccd71a985d8b0a613",
+  "prior_geometry_sha256": "51f5413537d612c1d22adfac7fbe5d030b9c5335f5590ef38734cf05c806324a",
+  "scientific_arrays_opened": 0,
+  "NN": 0,
+  "optimizer_updates": 0,
+  "real_audio_preprocessing_executed": false,
+  "stage": "SPEC_BUDGET_ONLY_NOT_TRAINING",
+  "architecture_parameter_formula": {
+    "adapter": 37440,
+    "temporal8": 314112,
+    "concatenate_projection": 46368,
+    "context2": 229824,
+    "backbone": 627744,
+    "scalar_outputs_all3heads_per_target": 387,
+    "L_E": 628131,
+    "L_EM": 632001,
+    "delta": 3870,
+    "paper_reported_64ch_parameters": 631425,
+    "explicit_adaptation_difference_to_paper": 576
+  },
+  "TRAIN_per_epoch": {
+    "windows": 24686,
+    "global_B8_steps": 3086,
+    "tail": 6,
+    "point_presentations": 47397120
+  },
+  "deployment": {
+    "train": {
+      "records": 426,
+      "full_plus_true_tail_windows": 12895,
+      "true_tail_windows": 420,
+      "record_B8_calls": 1777,
+      "input_sample_times": 24758400,
+      "physical_output_points": 24297126,
+      "repeated_input_due_to_true_tail": 461274,
+      "original_Hann_positive_target_points": 24275628
+    },
+    "val": {
+      "records": 49,
+      "full_plus_true_tail_windows": 1560,
+      "true_tail_windows": 49,
+      "record_B8_calls": 212,
+      "input_sample_times": 2995200,
+      "physical_output_points": 2935045,
+      "repeated_input_due_to_true_tail": 60155,
+      "original_Hann_positive_target_points": 2932606
+    }
+  },
+  "fixed60epochs_two_roles_three_seeds": {
+    "fits": 6,
+    "optimizer_updates": 1110960,
+    "window_presentations": 8886960,
+    "EEG_and_envelope_points_each": 17062963200,
+    "Mel_scalar_targets_joint3seeds": 85314816000,
+    "VAL_passes": 360,
+    "VAL_record_B8_calls": 76320,
+    "VAL_windows": 561600,
+    "VAL_input_points": 1078272000,
+    "VAL_true_tail_windows": 17640
+  },
+  "six_selected_global_TRAIN_positive_affine": {
+    "fits": 6,
+    "extra_optimizer_updates": 0,
+    "passes": 6,
+    "model_records": 2556,
+    "record_B8_calls": 10662,
+    "native30s_windows": 77370,
+    "input_sample_times": 148550400,
+    "raw_common_target_points": 145782756,
+    "proposed_original_Hann_valid_target_points": 145653768,
+    "support_policy": "Proposed old Hann positive support, otherwise allN count given explicitly; formal protocol must choose once",
+    "coefficients": "One global positive slope/intercept per selected model, TRAIN-only sufficient moments, no person/story/VAL fits",
+    "nonpositive_slope_or_degenerate_variance_policy": "Not yet frozen; raw prediction/MSE must remain available, no silent valid calibration"
+  },
+  "frozen_three_seed_mean_rules": {
+    "rules": 2,
+    "new_NN": 0,
+    "new_optimization": 0,
+    "expert_members_each": 3,
+    "selected_full_wave_outputs_per_rule": 2935045,
+    "raw_and_affine_metrics_use_same_selected_cache": true
+  },
+  "proposed_persistent_bytes": {
+    "unique_FP32_Mel": 105922880,
+    "original_GPU_EEG_envelope": 7080364460,
+    "all_record_GPU_Mel_if_copied": 1089286840,
+    "all_record_GPU_EEG_env_Mel_if_copied": 8169651300,
+    "fused_all_outputs_FP32_selected_plus_last": 845292960,
+    "all_envelope_FP32_selected_plus_last": 140882160,
+    "two_physical_ensemble_FP64_VAL_waves": 46960720,
+    "six_current_model_Adam_best_raw_FP32_lower_estimate": 60486336,
+    "recommended_writer_root_with_rolling_predictions_and_unique_Mel": 4294967296,
+    "no_persistent_fullTRAIN_predictions_for_affine": true,
+    "actual_new_model_CPU_GPU_peak_or_runtime_measured": false
+  },
+  "notes": [
+    "V01 full30s-prefix-only geometry preserved; V02 accounts for tail suffix deployment required by later coordinator SPEC.",
+    "VAL real tail does not add or remove original752 score blocks; complete record output is now reconstructed.",
+    "TRAIN global shuffled batch count3086 differs from per-record deployment batches; do not confuse counters.",
+    "No extraction, engineering or training launch is authorized by this metadata execution."
+  ]
+}

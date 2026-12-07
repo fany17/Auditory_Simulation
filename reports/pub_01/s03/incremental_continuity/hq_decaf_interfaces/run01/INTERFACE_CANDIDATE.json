@@ -1,0 +1,73 @@
+{
+  "status": "CANDIDATE_ONLY_NOT_FROZEN_OR_LAUNCHED",
+  "task": "PUB-01-S03_SS07",
+  "patient_data": "FORBIDDEN",
+  "seeds": [1024, 2026, 31415],
+  "roles": ["HQ_OFFICIAL_SPEC", "DECAF_MATCHED_EEG", "DECAF_FULL_FIXED_CODE"],
+  "primary_recommendation": "B_UNIFIED_PHYSICAL_WITH_NATIVE_SECONDARY_FROM_SAME_CHECKPOINT",
+  "alternative_not_additional_training": "A_CODE_NATIVE_HQ640_DECAF448_STEP448",
+  "HQ": {
+    "input": "float32[B,320,64] plus true_subject_one_hot[B,71]",
+    "output": "float32[B,320,1] linear",
+    "TRAIN": "one random aligned crop per original record per epoch; shuffle426; B64/drop_last;1000fixedepochs",
+    "normalization_proposal": "TRAIN-only channel mean/std plus scalar TRAIN target mean/std, frozen for VAL",
+    "selection_proposal": "final epoch1000 only, no newly introduced VAL checkpoint search",
+    "updates_per_seed": 6000
+  },
+  "DECAF": {
+    "current_EEG": "float32[B,224,64], independently standardized per channel over224",
+    "past_EEG": "float32[B,224,64], independently standardized, legal same-record past",
+    "TRAIN_teacher": "past true envelope independently minmax over224, take last192; TRAIN-only; ratio1",
+    "VAL_or_deployment_history": "past EEG network raw sigmoid output before current-window minmax, last192",
+    "predicted_prior": "2layer128 GRU then full224 projection and sigmoid; fresh hidden state each call",
+    "current_output": "sigmoid EEG prediction then window minmax denominator+1e-6",
+    "full_output": "dynamic_conv_gate(prior,current)*prior + (1-gate)*current",
+    "matched_control": "identical current branch, initialization/current sampling/optimizer/loss; no prior or gate",
+    "TRAIN_grid": "record-local whole448 span/hop89, current starts224; lag0",
+    "VAL_grid": "full224 tiles; first tile EEG-only; later raw previous EEG predictions reused",
+    "selection_proposal": "max10epochs/patience3 strict greater 49person macro r on original752 blocks, actual deployment only",
+    "updates_cap_per_seed_per_role": 42350,
+    "paper_500ms_delay_reproduced": false,
+    "previous_fused_prediction_feedback": false
+  },
+  "physical_scale_proposal": {
+    "method": "one positive global affine per selected model fit by TRAIN-only sufficient statistics",
+    "a": "max(Cov(p,y)/Var(p),1e-6), with Var<=1e-12 fallback a=1",
+    "b": "mean(y)-a*mean(p)",
+    "weighting": "point-equal on original TRAIN Hann-valid support intersect full native tiles",
+    "neural_fit_count": 9,
+    "additional_closed_form_calibrations_cap": 9,
+    "VAL_target_used_for_transform_or_model_input": false,
+    "report": "raw and calibrated physical MSE; same r for positive global scale"
+  },
+  "evaluation": {
+    "primary": "original752blocks, 2887631valid points,49person macro then3seed",
+    "secondary": "native window PCC from same selected checkpoint and same predictions",
+    "first224_warmup_valid_points": 10927,
+    "warmup_sensitivity": "same-prediction common-support diagnostic, primary mask unchanged",
+    "selected_full_model_interventions": ["original predicted past", "prior weight0: same cached current branch", "reverse same predicted past192 then frozen forecaster and gate"],
+    "intervention_epoch_selection": false,
+    "intervention_affine_refit": false,
+    "intervention_extra_expert_EEG_forwards": 0,
+    "intervention_extra_forecaster_windows": 39081,
+    "intervention_extra_forecaster_B64_calls": 717,
+    "old_test_or_external": "FORBIDDEN"
+  },
+  "resources_proposal": {
+    "max_workers": 2,
+    "CPU_per_worker": 4,
+    "RAM_GiB_per_worker": 16,
+    "GPU_GiB_per_worker": 32,
+    "new_root_GiB": 8,
+    "SATA_reserve_GiB": 64,
+    "wall_limit": "UNMEASURED; freeze after authorized bounded engineering, no training here"
+  },
+  "current_execution": {
+    "author_imports": 0,
+    "scientific_array_reads": 0,
+    "NN": 0,
+    "optimizer_updates": 0,
+    "fits": 0,
+    "new_dataset_or_weight_downloads": 0
+  }
+}

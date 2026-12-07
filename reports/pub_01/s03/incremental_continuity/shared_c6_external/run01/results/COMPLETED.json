@@ -1,0 +1,176 @@
+{
+  "passed": true,
+  "protocol_sha256": "8ee7700fc24ef4781f024017b8189af1a804c59dac897f62063fd3aeda1cb035",
+  "process": {
+    "PID": 3558915,
+    "UID": 1012,
+    "startticks": 153365033
+  },
+  "status": "EXPLORATORY TRANSFER ON PREVIOUSLY EXAMINED EXTERNAL DATA",
+  "rules": [
+    {
+      "rule": "T1024",
+      "people": 19,
+      "r": 0.16029380454775088,
+      "MSE": 0.17560611660471448
+    },
+    {
+      "rule": "T2026",
+      "people": 19,
+      "r": 0.16856203213438456,
+      "MSE": 0.17372546090995045
+    },
+    {
+      "rule": "T31415",
+      "people": 19,
+      "r": 0.16469694519495706,
+      "MSE": 0.17366204472292815
+    },
+    {
+      "rule": "W1024",
+      "people": 19,
+      "r": 0.180341821411938,
+      "MSE": 0.17026793769180024
+    },
+    {
+      "rule": "W2026",
+      "people": 19,
+      "r": 0.18909665703996062,
+      "MSE": 0.16959493246811733
+    },
+    {
+      "rule": "W31415",
+      "people": 19,
+      "r": 0.18392698859949763,
+      "MSE": 0.17050417273923027
+    },
+    {
+      "rule": "C_1024",
+      "people": 19,
+      "r": 0.18794834567641688,
+      "MSE": 0.17114130087811208
+    },
+    {
+      "rule": "C_2026",
+      "people": 19,
+      "r": 0.193464166457361,
+      "MSE": 0.17012100621274606
+    },
+    {
+      "rule": "C_31415",
+      "people": 19,
+      "r": 0.1901018439164105,
+      "MSE": 0.17053156859950966
+    },
+    {
+      "rule": "T3",
+      "people": 19,
+      "r": 0.17581291592452336,
+      "MSE": 0.17310929150505416
+    },
+    {
+      "rule": "W3",
+      "people": 19,
+      "r": 0.19469155685258796,
+      "MSE": 0.16926306260947546
+    },
+    {
+      "rule": "C6",
+      "people": 19,
+      "r": 0.19708699882075106,
+      "MSE": 0.1701166934776962
+    }
+  ],
+  "pairs": [
+    {
+      "left": "C6",
+      "right": "C_1024",
+      "people": 19,
+      "delta_r": 0.009138653144334178,
+      "delta_MSE": -0.0010246074004158735,
+      "positive_r": 18,
+      "negative_r": 1,
+      "zero_r": 0
+    },
+    {
+      "left": "C6",
+      "right": "C_2026",
+      "people": 19,
+      "delta_r": 0.0036228323633900297,
+      "delta_MSE": -4.3127350498591665e-06,
+      "positive_r": 16,
+      "negative_r": 3,
+      "zero_r": 0
+    },
+    {
+      "left": "C6",
+      "right": "C_31415",
+      "people": 19,
+      "delta_r": 0.006985154904340557,
+      "delta_MSE": -0.000414875121813466,
+      "positive_r": 16,
+      "negative_r": 3,
+      "zero_r": 0
+    },
+    {
+      "left": "C6",
+      "right": "T3",
+      "people": 19,
+      "delta_r": 0.021274082896227665,
+      "delta_MSE": -0.002992598027357942,
+      "positive_r": 18,
+      "negative_r": 1,
+      "zero_r": 0
+    },
+    {
+      "left": "C6",
+      "right": "W3",
+      "people": 19,
+      "delta_r": 0.002395441968163099,
+      "delta_MSE": 0.0008536308682207306,
+      "positive_r": 9,
+      "negative_r": 10,
+      "zero_r": 0
+    }
+  ],
+  "counters": {
+    "T_native_windows_reconstructed": 136287,
+    "T_readout_model_records": 1140,
+    "T_NN_calls": 0,
+    "T_bridge_blocks": 2964,
+    "W_model_records": 1140,
+    "W_forward_calls": 3534,
+    "W_input_sample_times": 13830879,
+    "EEG_record_reads": 380,
+    "target_unique_file_reads": 20,
+    "target_record_views": 380,
+    "optimizer_updates": 0
+  },
+  "table_rows": {
+    "BLOCKS.csv": 11856,
+    "PEOPLE.csv": 228,
+    "RULES.csv": 12,
+    "CLIPS.csv": 240,
+    "PAIR_PEOPLE.csv": 95,
+    "PAIR_SUMMARY.csv": 5,
+    "C_SCORE_MEAN_REFERENCE.csv": 1,
+    "ORIGINAL_T_CHECKS.csv": 2964
+  },
+  "cache_bytes": 251670599,
+  "wall_seconds": 75.42310358490795,
+  "CPU_seconds": 42.554732011000006,
+  "RSS_peak": 2027204608,
+  "CUDA_peak_reserved": 33554432,
+  "CUDA_peak_allocated": 12553216,
+  "root_bytes_before_receipt": 259495541,
+  "new_T_NN": 0,
+  "optimizer_updates": 0,
+  "new_calibration": 0,
+  "personal_weights_read": 0,
+  "shared_system_not_personal_C6": true,
+  "independent_C6_seed_repeats": 0,
+  "EEG_unique_files": 380,
+  "target_unique_files": 20,
+  "T_bridge_max_r_difference": 1.1102230246251565e-16,
+  "T_bridge_max_MSE_difference": 0.0
+}

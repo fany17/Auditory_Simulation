@@ -1,0 +1,38 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "date": "2026-12-04",
+  "goal_status": "ACTIVE",
+  "bound_files": {
+    "REPORT.md": "dd14f2b11999960495246c7832c65ae18c4d4fcdf7980a1ad2f26bd5c37f3ae3",
+    "REVIEW.md": "b209459e251a684822d3b39a39851ba69147b0e7e92b299432f7ff67ed82a49b",
+    "NEXT_SCOPE.md": "42ba5c815a245fc6b30a74b5d4a60b0f0ff1d296a33013cf014ae681baaed3fc",
+    "report_v01/01_SEVEN_SYSTEMS.png": "e07f558f8e6ecc7da86b2a2003535e8601814feaea33911fdff890e75ab61d0b",
+    "report_v01/02_PEOPLE_AND_STORIES.png": "12938400c081a38986ed75613e3e445823a11cd0123f54dceba257ca564bdbaa",
+    "report_v01/03_MSE_ALGEBRA.png": "0cf51ff778ff2cb812fa744932f96356e3b8f7c897951096bbc5c1c23cde2c4f",
+    "report_v01/04_DEPLOYMENT_COST.png": "f1f2632628ce4badf928604b3a76147d7d17c345eedd19ceba8e5f3935c0694f"
+  },
+  "actual_review": {
+    "full_prose": true,
+    "four_figures_visually_inspected": true,
+    "appendix_rows": 252,
+    "appendix_cells_against_original_csv": 1477,
+    "local_references": 27,
+    "source_parameter_counts": "D30 final review and D29 saved-state/plan/report agree: T3372617+Ccap626880, W150433; D44/D45 E628131",
+    "initial_checker_error": "Coordinator first local table check assumed lowercase mse; original CSV field MSE retained, checker corrected and all three appendices passed. No scientific rerun."
+  },
+  "independent_numeric_audit": {
+    "checks": 256661,
+    "completed_sha256": "24cd00407c7d48d70c9f108545c4d64f018337acb7f62b0ffd916dfcecb88262",
+    "scope": "all saved physical waves/scores/moments; 0 EEG-to-NN replay",
+    "score_max_abs": 3.3306690738754696e-16,
+    "moment_max_abs": 1.9099388737231493e-11
+  },
+  "interpretation": "All three fixed blends improve aggregate r/MSE versus C6 on old development VAL; ordinary ensembles and unequal contexts/costs, no independent SOTA/innovation claim.",
+  "counterexamples": [
+    "ETW9-C6:3/49 r lower and16/49 MSE higher",
+    "All3 new formulas podcast21/30 MSE higher",
+    "EW6 r lower on all3 podcast groups",
+    "ETW9-EW6:27/49 MSE higher despite aggregate lower"
+  ],
+  "next": "D47 exact frozen7-system cross-record evaluation only as COORDINATOR_NEXT_DECISION; no retuning D46."
+}

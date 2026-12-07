@@ -1,0 +1,44 @@
+{
+  "status": "CANDIDATE_ONLY_NO_REAL_INFERENCE",
+  "source_sha256": "ecbf29c364bbe7569f8d04b1558cad2908f27b7452ae912931b75a5238783091",
+  "input_sha256": "f433f21f7652dc4953c2de1950db05b09ae88baa4519f7a4f1238287e801f70c",
+  "block_sha256": "c655eda48e136de39c686bcedd04049d4bfc4414bfd201d38119aea36f869c22",
+  "all_752_blocks_full_tiles_sufficient": true,
+  "geometry": {
+    "TRAIN": {
+      "HQ_current_320": 75733,
+      "DECAF_current_224": 108233,
+      "DECAF_forecaster_calls": 107807,
+      "DECAF_first_tile_EEG_only": 426,
+      "DECAF_raw_EEG_prediction_reuse": 107807,
+      "DECAF_native_scored_windows": 54027,
+      "HQ_batch64_calls": 1343,
+      "DECAF_batch64_calls": 1937
+    },
+    "VAL": {
+      "HQ_current_320": 9142,
+      "DECAF_current_224": 13076,
+      "DECAF_forecaster_calls": 13027,
+      "DECAF_first_tile_EEG_only": 49,
+      "DECAF_raw_EEG_prediction_reuse": 13027,
+      "DECAF_native_scored_windows": 6518,
+      "HQ_batch64_calls": 163,
+      "DECAF_batch64_calls": 239
+    }
+  },
+  "selected_checkpoint_passes": {
+    "HQ_VAL_one_per_seed": 1,
+    "DECAF_VAL_at_most_per_seed_per_role": 10,
+    "TRAIN_scale_calibration_one_per_selected_checkpoint": 1,
+    "native_and_physical_share_same_raw_predictions": true,
+    "HQ_validation_selection_proposal": "fixed final1000, no new VAL search",
+    "DECAF_validation_selection_proposal": "max10/patience3, actual predicted past, physical49-person mean r"
+  },
+  "reuse_contract": "eval/dropout-off only; previous raw sigmoid EEG tile before minmax; no previous fused feedback; current/past EEG standardized separately",
+  "first_tile_policy": "EEG-only current prediction, no available past; include in primary physical score; explicitly an adaptation",
+  "excluded_unscored_record_tails": "Incomplete224/320 tails omitted; all original752 blocks remain fully supported",
+  "author_imports": 0,
+  "scientific_array_reads": 0,
+  "NN": 0,
+  "optimizer_updates": 0
+}

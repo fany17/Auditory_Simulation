@@ -1,0 +1,281 @@
+{
+  "protocol_sha256": "7e82aff665e70ab5c83f7ee450652235e76079fea5b08f9fc1290132acbe0ccb",
+  "observation_unix": 1796266436.4499745,
+  "supervisor": {
+    "PID": 3571817,
+    "UID": 1012,
+    "startticks": 153863149,
+    "state": "S"
+  },
+  "workers": [
+    {
+      "seed": 1024,
+      "actual_process": {
+        "PID": 3571822,
+        "UID": 1012,
+        "startticks": 153863159,
+        "state": "D"
+      },
+      "registration": {
+        "PID": 3571822,
+        "UID": 1012,
+        "startticks": 153863159,
+        "seed": 1024,
+        "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+        "CPUs": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "PREIMPORT.json": {
+        "PID": 3571822,
+        "UID": 1012,
+        "startticks": 153863159,
+        "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+        "CPU_affinity": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "protocol_sha256": "7e82aff665e70ab5c83f7ee450652235e76079fea5b08f9fc1290132acbe0ccb"
+      },
+      "STARTED.json": {
+        "process": {
+          "PID": 3571822,
+          "UID": 1012,
+          "startticks": 153863159
+        },
+        "protocol_sha256": "7e82aff665e70ab5c83f7ee450652235e76079fea5b08f9fc1290132acbe0ccb",
+        "seed": 1024,
+        "resume": false,
+        "complete_GPU_cache_records": 475,
+        "GPU_cache_bytes": 7080364460,
+        "parameters": 150433,
+        "TF32": {
+          "matmul": false,
+          "cudnn": true
+        },
+        "current_updates": 0
+      },
+      "progress": {
+        "process": {
+          "PID": 3571822,
+          "UID": 1012,
+          "startticks": 153863159
+        },
+        "complete_GPU_cache_records": 475,
+        "cache_bytes": 7080364460,
+        "updates": 3600,
+        "epoch": 0,
+        "next_step": 3600,
+        "last_completed_epoch": -1,
+        "CUDA_reserved": 7721713664,
+        "RSS": 1643597824
+      },
+      "baseline_bridge": {
+        "passed": true,
+        "blocks": 752,
+        "maximum_r_difference": 0.0,
+        "maximum_MSE_difference": 0.0
+      },
+      "failure": false
+    },
+    {
+      "seed": 2026,
+      "actual_process": {
+        "PID": 3571823,
+        "UID": 1012,
+        "startticks": 153863175,
+        "state": "S"
+      },
+      "registration": {
+        "PID": 3571823,
+        "UID": 1012,
+        "startticks": 153863175,
+        "seed": 2026,
+        "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+        "CPUs": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "PREIMPORT.json": {
+        "PID": 3571823,
+        "UID": 1012,
+        "startticks": 153863175,
+        "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+        "CPU_affinity": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "protocol_sha256": "7e82aff665e70ab5c83f7ee450652235e76079fea5b08f9fc1290132acbe0ccb"
+      },
+      "STARTED.json": {
+        "process": {
+          "PID": 3571823,
+          "UID": 1012,
+          "startticks": 153863175
+        },
+        "protocol_sha256": "7e82aff665e70ab5c83f7ee450652235e76079fea5b08f9fc1290132acbe0ccb",
+        "seed": 2026,
+        "resume": false,
+        "complete_GPU_cache_records": 475,
+        "GPU_cache_bytes": 7080364460,
+        "parameters": 150433,
+        "TF32": {
+          "matmul": false,
+          "cudnn": true
+        },
+        "current_updates": 0
+      },
+      "progress": {
+        "process": {
+          "PID": 3571823,
+          "UID": 1012,
+          "startticks": 153863175
+        },
+        "complete_GPU_cache_records": 475,
+        "cache_bytes": 7080364460,
+        "updates": 3600,
+        "epoch": 0,
+        "next_step": 3600,
+        "last_completed_epoch": -1,
+        "CUDA_reserved": 7721713664,
+        "RSS": 1641758720
+      },
+      "baseline_bridge": {
+        "passed": true,
+        "blocks": 752,
+        "maximum_r_difference": 0.0,
+        "maximum_MSE_difference": 0.0
+      },
+      "failure": false
+    },
+    {
+      "seed": 31415,
+      "actual_process": {
+        "PID": 3572028,
+        "UID": 1012,
+        "startticks": 153865787,
+        "state": "S"
+      },
+      "registration": {
+        "PID": 3572028,
+        "UID": 1012,
+        "startticks": 153865787,
+        "seed": 31415,
+        "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+        "CPUs": [
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "PREIMPORT.json": {
+        "PID": 3572028,
+        "UID": 1012,
+        "startticks": 153865787,
+        "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+        "CPU_affinity": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "protocol_sha256": "7e82aff665e70ab5c83f7ee450652235e76079fea5b08f9fc1290132acbe0ccb"
+      },
+      "STARTED.json": {
+        "process": {
+          "PID": 3572028,
+          "UID": 1012,
+          "startticks": 153865787
+        },
+        "protocol_sha256": "7e82aff665e70ab5c83f7ee450652235e76079fea5b08f9fc1290132acbe0ccb",
+        "seed": 31415,
+        "resume": false,
+        "complete_GPU_cache_records": 475,
+        "GPU_cache_bytes": 7080364460,
+        "parameters": 150433,
+        "TF32": {
+          "matmul": false,
+          "cudnn": true
+        },
+        "current_updates": 0
+      },
+      "progress": {
+        "process": {
+          "PID": 3572028,
+          "UID": 1012,
+          "startticks": 153865787
+        },
+        "complete_GPU_cache_records": 475,
+        "cache_bytes": 7080364460,
+        "updates": 2100,
+        "epoch": 0,
+        "next_step": 2100,
+        "last_completed_epoch": -1,
+        "CUDA_reserved": 7721713664,
+        "RSS": 1640517632
+      },
+      "baseline_bridge": {
+        "passed": true,
+        "blocks": 752,
+        "maximum_r_difference": 0.0,
+        "maximum_MSE_difference": 0.0
+      },
+      "failure": false
+    }
+  ],
+  "queue": {
+    "completed": 0,
+    "pending": [],
+    "active": [
+      {
+        "seed": 1024,
+        "slot": 0,
+        "PID": 3571822,
+        "UID": 1012,
+        "startticks": 153863159
+      },
+      {
+        "seed": 2026,
+        "slot": 1,
+        "PID": 3571823,
+        "UID": 1012,
+        "startticks": 153863175
+      },
+      {
+        "seed": 31415,
+        "slot": 2,
+        "PID": 3572028,
+        "UID": 1012,
+        "startticks": 153865787
+      }
+    ],
+    "resources": {
+      "GPU_free": {
+        "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9": 31139561472,
+        "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba": 39395000320
+      },
+      "worker_GPU": {
+        "3571822": 8250195968,
+        "3572028": 8250195968,
+        "3571823": 8250195968
+      },
+      "MemAvailable": 1593292566528,
+      "root_bytes": 167963777
+    },
+    "elapsed_seconds": 78.17604889394715
+  },
+  "GPU_snapshot": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9, 15763, 29697, 92\nGPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba, 7890, 37570, 24\n",
+  "performance_scores_read": false,
+  "root_failures": []
+}

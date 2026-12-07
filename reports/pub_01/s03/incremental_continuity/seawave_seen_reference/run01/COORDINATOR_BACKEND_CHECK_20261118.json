@@ -1,0 +1,303 @@
+{
+  "execution_completed": true,
+  "source_sha256": "36eaf0e247ac3a7f249a3d6a12cf0764e947db0086354836cbe316e60508319f",
+  "protocol_sha256": "8442767e6fb1a220bab129d2c2163321e760610102fdefb986f43a06079f7476",
+  "full_replay_sha256": "4067cbdd36dfa71b130b39a0b8fab561d5067b1a2fb9c93183c832a33ea02c76",
+  "rows": [
+    {
+      "seed": 1024,
+      "stage": "personal",
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+      "checkpoint_sha256": "066a0617d0df04746bf3b1bcc92e86c97e609e5d4bb26737b9a765eb9c068ddf",
+      "modes": {
+        "native_cpu": [
+          {
+            "start": 0,
+            "metrics": {
+              "r": 0.37391546435945633,
+              "MSE": 0.10470143255777939
+            },
+            "delta_from_saved": {
+              "r": -0.00010881867032047632,
+              "MSE": 7.749137789725413e-06
+            },
+            "delta_from_independent_CPU": {
+              "r": 2.530988940652179e-08,
+              "MSE": -2.9503555293297623e-09
+            }
+          },
+          {
+            "start": 49920,
+            "metrics": {
+              "r": 0.1088638185281126,
+              "MSE": 0.1597813952213225
+            },
+            "delta_from_saved": {
+              "r": 0.00011151079559663934,
+              "MSE": -1.1215105629874822e-05
+            },
+            "delta_from_independent_CPU": {
+              "r": 1.2494487194869563e-08,
+              "MSE": -6.604948532551447e-10
+            }
+          }
+        ],
+        "native_cuda_tf32": [
+          {
+            "start": 0,
+            "metrics": {
+              "r": 0.374024283029777,
+              "MSE": 0.10469368341998965
+            },
+            "delta_from_saved": {
+              "r": 2.220446049250313e-16,
+              "MSE": -1.3877787807814457e-17
+            },
+            "delta_from_independent_CPU": {
+              "r": 0.00010884398021010488,
+              "MSE": -7.75208814526862e-06
+            }
+          },
+          {
+            "start": 49920,
+            "metrics": {
+              "r": 0.10875230773251598,
+              "MSE": 0.15979261032695238
+            },
+            "delta_from_saved": {
+              "r": 2.7755575615628914e-17,
+              "MSE": 0.0
+            },
+            "delta_from_independent_CPU": {
+              "r": -0.00011149830110941672,
+              "MSE": 1.1214445135021567e-05
+            }
+          }
+        ],
+        "native_cuda_fp32": [
+          {
+            "start": 0,
+            "metrics": {
+              "r": 0.37391544465887466,
+              "MSE": 0.10470143495234985
+            },
+            "delta_from_saved": {
+              "r": -0.00010883837090214232,
+              "MSE": 7.751532360184e-06
+            },
+            "delta_from_independent_CPU": {
+              "r": 5.6093077405172664e-09,
+              "MSE": -5.557850707438305e-10
+            }
+          },
+          {
+            "start": 49920,
+            "metrics": {
+              "r": 0.10886381136391891,
+              "MSE": 0.1597813945910753
+            },
+            "delta_from_saved": {
+              "r": 0.0001115036314029566,
+              "MSE": -1.121573587709035e-05
+            },
+            "delta_from_independent_CPU": {
+              "r": 5.330293512129103e-09,
+              "MSE": -1.2907420687824356e-09
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed": 31415,
+      "stage": "initial",
+      "record": "sub-022_ses-shortstories01_task-listeningActive_run-10_eeg.bdf.gz",
+      "checkpoint_sha256": "86b594815dd1dbcc9f832f0891179c45aa7e21cdfa7fc156779709ae95e119a1",
+      "modes": {
+        "native_cpu": [
+          {
+            "start": 38400,
+            "metrics": {
+              "r": 0.16526629004190477,
+              "MSE": 0.13151970956474204
+            },
+            "delta_from_saved": {
+              "r": -0.00010235300096222977,
+              "MSE": 4.690317580713366e-06
+            },
+            "delta_from_independent_CPU": {
+              "r": 2.4838790441128467e-08,
+              "MSE": -1.9587645394558706e-09
+            }
+          }
+        ],
+        "native_cuda_tf32": [
+          {
+            "start": 38400,
+            "metrics": {
+              "r": 0.165368643042867,
+              "MSE": 0.13151501924716133
+            },
+            "delta_from_saved": {
+              "r": 0.0,
+              "MSE": 0.0
+            },
+            "delta_from_independent_CPU": {
+              "r": 0.0001023778397526709,
+              "MSE": -4.6922763452528216e-06
+            }
+          }
+        ],
+        "native_cuda_fp32": [
+          {
+            "start": 38400,
+            "metrics": {
+              "r": 0.1652662427835295,
+              "MSE": 0.1315197126485793
+            },
+            "delta_from_saved": {
+              "r": -0.00010240025933749841,
+              "MSE": 4.693401417982246e-06
+            },
+            "delta_from_independent_CPU": {
+              "r": -2.2419584827515493e-08,
+              "MSE": 1.1250727294243035e-09
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed": 31415,
+      "stage": "personal",
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-02_eeg.bdf.gz",
+      "checkpoint_sha256": "1babe8fb31bf2836c7eb0be5341bc99bec463593a1f123764b9eb07a43be4a87",
+      "modes": {
+        "native_cpu": [
+          {
+            "start": 26880,
+            "metrics": {
+              "r": 0.2968505144727896,
+              "MSE": 0.1133593709601705
+            },
+            "delta_from_saved": {
+              "r": -0.00011464239245212449,
+              "MSE": 1.4299118580973769e-05
+            },
+            "delta_from_independent_CPU": {
+              "r": -1.377685410197671e-09,
+              "MSE": 1.4251153868105604e-09
+            }
+          }
+        ],
+        "native_cuda_tf32": [
+          {
+            "start": 26880,
+            "metrics": {
+              "r": 0.29696515686524166,
+              "MSE": 0.11334507184158954
+            },
+            "delta_from_saved": {
+              "r": -5.551115123125783e-17,
+              "MSE": 1.3877787807814457e-17
+            },
+            "delta_from_independent_CPU": {
+              "r": 0.00011464101476665878,
+              "MSE": -1.429769346557308e-05
+            }
+          }
+        ],
+        "native_cuda_fp32": [
+          {
+            "start": 26880,
+            "metrics": {
+              "r": 0.2968504904450607,
+              "MSE": 0.11335937192721206
+            },
+            "delta_from_saved": {
+              "r": -0.00011466642018104212,
+              "MSE": 1.430008562253171e-05
+            },
+            "delta_from_independent_CPU": {
+              "r": -2.540541432782817e-08,
+              "MSE": 2.392156944752699e-09
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed": 31415,
+      "stage": "personal",
+      "record": "sub-064_ses-varyingStories08_task-listeningActive_run-03_eeg.bdf.gz",
+      "checkpoint_sha256": "49d5b87e15a3054755be549a90acc3ad17fcc6977863b8ca89c453015f70d75a",
+      "modes": {
+        "native_cpu": [
+          {
+            "start": 0,
+            "metrics": {
+              "r": 0.10625765863162635,
+              "MSE": 0.5024538739100664
+            },
+            "delta_from_saved": {
+              "r": -7.682786661337981e-05,
+              "MSE": 0.00012270769621913757
+            },
+            "delta_from_independent_CPU": {
+              "r": -9.536114883856861e-09,
+              "MSE": -4.290958699471048e-10
+            }
+          }
+        ],
+        "native_cuda_tf32": [
+          {
+            "start": 0,
+            "metrics": {
+              "r": 0.10633448649823968,
+              "MSE": 0.5023311662138472
+            },
+            "delta_from_saved": {
+              "r": -5.551115123125783e-17,
+              "MSE": 0.0
+            },
+            "delta_from_independent_CPU": {
+              "r": 7.681833049844045e-05,
+              "MSE": -0.00012270812531500752
+            }
+          }
+        ],
+        "native_cuda_fp32": [
+          {
+            "start": 0,
+            "metrics": {
+              "r": 0.10625761918269469,
+              "MSE": 0.5024538957109993
+            },
+            "delta_from_saved": {
+              "r": -7.686731554504278e-05,
+              "MSE": 0.00012272949715208537
+            },
+            "delta_from_independent_CPU": {
+              "r": -4.898504654682334e-08,
+              "MSE": 2.1371837077843736e-08
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "selected_models": 4,
+  "full_record_backend_passes": 12,
+  "model_calls": 183,
+  "EEG_sample_time_presentations": 753195,
+  "new_fits": 0,
+  "new_updates": 0,
+  "new_test_reads": 0,
+  "changed_tolerance": false,
+  "original_full_replay_strict_pass": false,
+  "GPU": "NVIDIA L40",
+  "torch_version": "2.11.0+cu128",
+  "CPU_seconds": 4.7943651019999995,
+  "wall_seconds": 2.5737893449841067,
+  "scope": "Only the four pairs containing the five original failed blocks; not a new full-matrix replay."
+}

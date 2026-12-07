@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "protocol_sha256": "2b61c991bf4048ef168354e8fa2429a96088a7510cb217f20c98b49e4cfd47be",
+  "rules": [
+    {
+      "rule": "T3",
+      "expert_members": 3,
+      "people": 48,
+      "r": 0.2097396691307937,
+      "MSE": 0.27069302114151567
+    },
+    {
+      "rule": "W3",
+      "expert_members": 3,
+      "people": 48,
+      "r": 0.2015948711511343,
+      "MSE": 0.26867994528805367
+    },
+    {
+      "rule": "E3",
+      "expert_members": 3,
+      "people": 48,
+      "r": 0.20777410271519106,
+      "MSE": 0.3007159997735748
+    },
+    {
+      "rule": "C6",
+      "expert_members": 6,
+      "people": 48,
+      "r": 0.21726938452812825,
+      "MSE": 0.2664008971736472
+    },
+    {
+      "rule": "ET6",
+      "expert_members": 6,
+      "people": 48,
+      "r": 0.22268025523144028,
+      "MSE": 0.2757277638687538
+    },
+    {
+      "rule": "EW6",
+      "expert_members": 6,
+      "people": 48,
+      "r": 0.21764643215062573,
+      "MSE": 0.27716138079683894
+    },
+    {
+      "rule": "ETW9",
+      "expert_members": 9,
+      "people": 48,
+      "r": 0.22419162821769464,
+      "MSE": 0.2707856890170906
+    }
+  ],
+  "table_rows": {
+    "BLOCKS.csv": 4172,
+    "PEOPLE.csv": 336,
+    "RULES.csv": 7,
+    "STORIES.csv": 35,
+    "PAIR_PEOPLE.csv": 672,
+    "PAIR_SUMMARY.csv": 14,
+    "PAIR_STORIES.csv": 70,
+    "BRIDGE_CHECKS.csv": 1788
+  },
+  "bridge_max_r": 1.6653345369377348e-16,
+  "bridge_max_MSE": 1.6653345369377348e-16,
+  "bridge_before_E_weights_or_forward": true,
+  "bridge_elapsed_seconds": 0.43438285891897976,
+  "new_E_model_records": 144,
+  "calls": 561,
+  "windows": 3825,
+  "input_points": 7344000,
+  "E3": {
+    "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_long_window_seen_complement_20261204/E3.npz",
+    "sha256": "bb0e0c4939ab64fc75ee61c7d87aef1cfd5781d3faf7b1d5d8498e1fcb495a92",
+    "bytes": 19246798,
+    "payload_bytes": 19235256
+  },
+  "EEG_record_reads": 48,
+  "old_cache_containers": 96,
+  "new_T_W_NN": 0,
+  "new_fits": 0,
+  "new_calibration": 0,
+  "weight_search": false,
+  "original_target_file_reads": 0,
+  "TRAIN_CAL_VAL_reads": 0,
+  "other21_seen_reads": 0,
+  "heldout_external_reads": 0,
+  "wall_seconds": 12.307193552842364,
+  "CPU_seconds": 7.388956018,
+  "E_forward_wall_seconds": 2.48522942350246,
+  "weight_loading_seconds": 1.5590193609241396,
+  "maximum_RSS": 1392250880,
+  "maximum_CUDA_reserved": 182452224,
+  "root_bytes_before_receipt": 21550540,
+  "seed_independent_repeats": false,
+  "support": "POST-HOC INTERNAL EXPLORATORY old exposed test_seen; same48 people, not new independent blind test"
+}

@@ -1,0 +1,152 @@
+{
+  "observed_UTC": "2026-12-02T08:28:02.383036+00:00",
+  "supervisor_registered": {
+    "PID": 3433090,
+    "UID": 1012,
+    "startticks": 147227595
+  },
+  "supervisor_actual": {
+    "PID": 3433090,
+    "UID": 1012,
+    "startticks": 147227595,
+    "state": "D",
+    "argv": "/opt/miniconda3/bin/python3 /sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_strong_20261202/input_v05/pub_01_s03_ss07_hq_decaf_run.py supervise ",
+    "exists": true
+  },
+  "queue": {
+    "completed": [],
+    "pending": [
+      "HQ_seed31415",
+      "DECAF_EEG_seed1024",
+      "DECAF_EEG_seed2026",
+      "DECAF_EEG_seed31415",
+      "DECAF_FULL_seed1024",
+      "DECAF_FULL_seed2026",
+      "DECAF_FULL_seed31415"
+    ],
+    "active": {
+      "0": {
+        "PID": 3433094,
+        "UID": 1012,
+        "startticks": 147227600,
+        "key": "HQ_seed1024"
+      },
+      "1": {
+        "PID": 3433097,
+        "UID": 1012,
+        "startticks": 147227612,
+        "key": "HQ_seed2026"
+      }
+    }
+  },
+  "failure": null,
+  "fits": [
+    {
+      "key": "HQ_seed1024",
+      "preimport": {
+        "PID": 3433094,
+        "UID": 1012,
+        "startticks": 147227600,
+        "CPU_affinity": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+        "protocol_sha256": "a765b234314ed542cfada690c5b162f3ce50ea9252d646e451bb73b64b6bafc6"
+      },
+      "started": {
+        "PID": 3433094,
+        "UID": 1012,
+        "startticks": 147227600,
+        "role": "HQ",
+        "seed": 1024,
+        "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+        "CPU_affinity": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "protocol_sha256": "a765b234314ed542cfada690c5b162f3ce50ea9252d646e451bb73b64b6bafc6",
+        "model_parameters": 11094273,
+        "resume_allowed": false
+      },
+      "actual": {
+        "PID": 3433094,
+        "UID": 1012,
+        "startticks": 147227600,
+        "state": "D",
+        "argv": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_strong_baselines_20261013/env01/bin/python /sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_strong_20261202/input_v05/pub_01_s03_ss07_hq_decaf_run.py fit --role HQ --seed 1024 --slot 0 ",
+        "exists": true
+      },
+      "progress": {
+        "role": "HQ",
+        "seed": 1024,
+        "epoch": 50,
+        "step": 6,
+        "updates": 300,
+        "wall_seconds": 70.88710992108099
+      },
+      "history_epoch_count": 49,
+      "latest_epoch_updates": 294,
+      "exit": null,
+      "completed": false
+    },
+    {
+      "key": "HQ_seed2026",
+      "preimport": {
+        "PID": 3433097,
+        "UID": 1012,
+        "startticks": 147227612,
+        "CPU_affinity": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+        "protocol_sha256": "a765b234314ed542cfada690c5b162f3ce50ea9252d646e451bb73b64b6bafc6"
+      },
+      "started": {
+        "PID": 3433097,
+        "UID": 1012,
+        "startticks": 147227612,
+        "role": "HQ",
+        "seed": 2026,
+        "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+        "CPU_affinity": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "protocol_sha256": "a765b234314ed542cfada690c5b162f3ce50ea9252d646e451bb73b64b6bafc6",
+        "model_parameters": 11094273,
+        "resume_allowed": false
+      },
+      "actual": {
+        "PID": 3433097,
+        "UID": 1012,
+        "startticks": 147227612,
+        "state": "D",
+        "argv": "/home/fanyu/auditory_simulation_m6a/pub_01/s03_strong_baselines_20261013/env01/bin/python /sata5/fanyu/auditory_simulation_m6a/pub_01/s03_hq_decaf_strong_20261202/input_v05/pub_01_s03_ss07_hq_decaf_run.py fit --role HQ --seed 2026 --slot 1 ",
+        "exists": true
+      },
+      "progress": {
+        "role": "HQ",
+        "seed": 2026,
+        "epoch": 50,
+        "step": 6,
+        "updates": 300,
+        "wall_seconds": 71.53260359214619
+      },
+      "history_epoch_count": 49,
+      "latest_epoch_updates": 294,
+      "exit": null,
+      "completed": false
+    }
+  ],
+  "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9, 0 %, 3376 MiB, 42084 MiB\nGPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba, 0 %, 3376 MiB, 42084 MiB\n"
+}

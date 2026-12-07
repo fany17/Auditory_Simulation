@@ -1,0 +1,176 @@
+{
+  "observed_UTC": "2026-12-03T22:02:41Z",
+  "parent": {
+    "PID": 3696989,
+    "UID": 1012,
+    "startticks": 160744087,
+    "state": "S",
+    "CPU_affinity": "Cpus_allowed_list:\t0-111"
+  },
+  "teacher_complete": {
+    "passed": true,
+    "process": {
+      "PID": 3696990,
+      "UID": 1012,
+      "startticks": 160744094
+    },
+    "protocol_sha256": "1466c5512aa4cf58036b87b0d73a2065e93d282347c90bb391fa6a8f4161b8b3",
+    "manifest_sha256": "310002095e242d0fec65a4a4dd01e39f010d89509cd2e0b4f5a155a90bef9714",
+    "counters": {
+      "records": 426,
+      "points": 24297126,
+      "valid_points": 24275628,
+      "T_model_records": 1278,
+      "T_native_windows": 757362,
+      "W_model_records": 1278,
+      "W_calls": 18528,
+      "W_input_points": 77165193,
+      "E_model_records": 1278
+    },
+    "wall_seconds": 122.55788112408482,
+    "CPU_seconds": 310.348450606,
+    "maximum_RSS": 7254700032,
+    "maximum_CUDA_reserved": 50331648,
+    "new_T_NN": 0,
+    "new_E_NN": 0,
+    "optimizer_updates": 0,
+    "new_calibration": 0,
+    "original_reference_bridge_blocks": 7520
+  },
+  "teacher_true_exit": {
+    "PID": 3696990,
+    "UID": 1012,
+    "startticks": 160744094,
+    "true_Popen_wait": true,
+    "exit_code": 0,
+    "wall_seconds": 126.35353982402012
+  },
+  "original_reference_gate": {
+    "passed": true,
+    "blocks": 7520,
+    "max_r_error": 0.0,
+    "max_MSE_error": 0.0,
+    "new_NN": 0,
+    "new_fits": 0,
+    "W_TRAIN_calls": 0,
+    "all_bridges_before_any_new_forward": true,
+    "wall_seconds": 5.555744700832292
+  },
+  "workers": [
+    {
+      "key": "G_seed1024",
+      "actual": {
+        "PID": 3697666,
+        "UID": 1012,
+        "startticks": 160756765,
+        "state": "D",
+        "CPU_affinity": "Cpus_allowed_list:\t0-3"
+      },
+      "PREIMPORT": {
+        "PID": 3697666,
+        "UID": 1012,
+        "startticks": 160756765,
+        "CPU_affinity": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+        "protocol_sha256": "1466c5512aa4cf58036b87b0d73a2065e93d282347c90bb391fa6a8f4161b8b3"
+      },
+      "STARTED": {
+        "process": {
+          "PID": 3697666,
+          "UID": 1012,
+          "startticks": 160756765
+        },
+        "role": "G",
+        "seed": 1024,
+        "parameters": 628131,
+        "common_initial_sha256": "cd80e7fbbf35222271e8e5f57c939517d404482b37f0fab3136d34e08b1f5257",
+        "model_dtype": "float32",
+        "AMP": false,
+        "TF32_matmul": false,
+        "TF32_cudnn": false,
+        "full_GPU_cache_records": 475,
+        "GPU_cache_bytes": 7080364460,
+        "target_norm_sha256": "fe09c3180c156dbc7c19f08c9128b18c5db8a81cad311ca4717804be90e56085"
+      },
+      "progress": {
+        "process": {
+          "PID": 3697666,
+          "UID": 1012,
+          "startticks": 160756765
+        },
+        "updates": 3050,
+        "epoch": 0,
+        "next_step": 3050,
+        "last_completed_epoch": -1,
+        "full_GPU_cache_records": 475,
+        "GPU_cache_bytes": 7080364460,
+        "GPU_reserved": 8642363392,
+        "RSS": 1798000640
+      }
+    },
+    {
+      "key": "D_seed1024",
+      "actual": {
+        "PID": 3697667,
+        "UID": 1012,
+        "startticks": 160756774,
+        "state": "R",
+        "CPU_affinity": "Cpus_allowed_list:\t4-7"
+      },
+      "PREIMPORT": {
+        "PID": 3697667,
+        "UID": 1012,
+        "startticks": 160756774,
+        "CPU_affinity": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "GPU": "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba",
+        "protocol_sha256": "1466c5512aa4cf58036b87b0d73a2065e93d282347c90bb391fa6a8f4161b8b3"
+      },
+      "STARTED": {
+        "process": {
+          "PID": 3697667,
+          "UID": 1012,
+          "startticks": 160756774
+        },
+        "role": "D",
+        "seed": 1024,
+        "parameters": 628131,
+        "common_initial_sha256": "cd80e7fbbf35222271e8e5f57c939517d404482b37f0fab3136d34e08b1f5257",
+        "model_dtype": "float32",
+        "AMP": false,
+        "TF32_matmul": false,
+        "TF32_cudnn": false,
+        "full_GPU_cache_records": 475,
+        "GPU_cache_bytes": 7080364460,
+        "target_norm_sha256": "fe09c3180c156dbc7c19f08c9128b18c5db8a81cad311ca4717804be90e56085"
+      },
+      "progress": {
+        "process": {
+          "PID": 3697667,
+          "UID": 1012,
+          "startticks": 160756774
+        },
+        "updates": 3050,
+        "epoch": 0,
+        "next_step": 3050,
+        "last_completed_epoch": -1,
+        "full_GPU_cache_records": 475,
+        "GPU_cache_bytes": 7080364460,
+        "GPU_reserved": 8740929536,
+        "RSS": 1802018816
+      }
+    }
+  ],
+  "formal_FAILURE": false,
+  "old_test_or_external_reads": 0,
+  "mid_VAL_performance_read": false
+}

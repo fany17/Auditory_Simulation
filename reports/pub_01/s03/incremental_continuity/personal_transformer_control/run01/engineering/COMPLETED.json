@@ -1,0 +1,403 @@
+{
+  "formula": {
+    "FP64_Ccap_numpy_max_abs": 1.6653345369377348e-16,
+    "prefix_original_head_fallback_exact": true,
+    "Hann_wave_max_abs": 0.0,
+    "native_prediction_gradient_max_abs": 8.881784197001252e-16,
+    "unmasked_D27_objective_max_abs": 0.0,
+    "new_NN_for_formula_checks": 0
+  },
+  "bridges": [
+    {
+      "seed": 1024,
+      "passed": true,
+      "raw_head_max_abs": 0.0,
+      "latent_max_abs": 0.0,
+      "original_752_blocks_max_abs": {
+        "r": 1.6653345369377348e-16,
+        "MSE": 1.6653345369377348e-16
+      },
+      "isolated_person_padding": [
+        {
+          "global_batch_start": 0,
+          "global_batch_size": 64,
+          "retained_windows": 64,
+          "maximum_output_abs": 0.0
+        },
+        {
+          "global_batch_start": 576,
+          "global_batch_size": 64,
+          "retained_windows": 29,
+          "maximum_output_abs": 0.0
+        }
+      ],
+      "personal_padding_wave_max_abs": 0.0,
+      "shared_r": 0.18188879428826338,
+      "all_VAL_windows": 30500
+    },
+    {
+      "seed": 2026,
+      "passed": true,
+      "raw_head_max_abs": 0.0,
+      "latent_max_abs": 0.0,
+      "original_752_blocks_max_abs": {
+        "r": 2.220446049250313e-16,
+        "MSE": 2.220446049250313e-16
+      },
+      "isolated_person_padding": [
+        {
+          "global_batch_start": 0,
+          "global_batch_size": 64,
+          "retained_windows": 64,
+          "maximum_output_abs": 0.0
+        },
+        {
+          "global_batch_start": 576,
+          "global_batch_size": 64,
+          "retained_windows": 29,
+          "maximum_output_abs": 0.0
+        }
+      ],
+      "personal_padding_wave_max_abs": 0.0,
+      "shared_r": 0.1817561196902157,
+      "all_VAL_windows": 30500
+    },
+    {
+      "seed": 31415,
+      "passed": true,
+      "raw_head_max_abs": 0.0,
+      "latent_max_abs": 0.0,
+      "original_752_blocks_max_abs": {
+        "r": 1.1102230246251565e-16,
+        "MSE": 1.6653345369377348e-16
+      },
+      "isolated_person_padding": [
+        {
+          "global_batch_start": 0,
+          "global_batch_size": 64,
+          "retained_windows": 64,
+          "maximum_output_abs": 0.0
+        },
+        {
+          "global_batch_start": 576,
+          "global_batch_size": 64,
+          "retained_windows": 29,
+          "maximum_output_abs": 0.0
+        }
+      ],
+      "personal_padding_wave_max_abs": 0.0,
+      "shared_r": 0.18337490481957303,
+      "all_VAL_windows": 30500
+    }
+  ],
+  "loader": [
+    {
+      "frame": 192,
+      "step": 0,
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+      "count": 8,
+      "first_start": 0,
+      "last_start": 42
+    },
+    {
+      "frame": 192,
+      "step": 1204,
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+      "count": 2,
+      "first_start": 57792,
+      "last_start": 57798
+    },
+    {
+      "frame": 192,
+      "step": 1204,
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+      "count": 6,
+      "first_start": 0,
+      "last_start": 30
+    },
+    {
+      "frame": 192,
+      "step": 2470,
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+      "count": 7,
+      "first_start": 60756,
+      "last_start": 60792
+    },
+    {
+      "frame": 512,
+      "step": 0,
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+      "count": 8,
+      "first_start": 0,
+      "last_start": 42
+    },
+    {
+      "frame": 512,
+      "step": 1197,
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-01_eeg.bdf.gz",
+      "count": 4,
+      "first_start": 57456,
+      "last_start": 57474
+    },
+    {
+      "frame": 512,
+      "step": 1197,
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+      "count": 4,
+      "first_start": 0,
+      "last_start": 18
+    },
+    {
+      "frame": 512,
+      "step": 2457,
+      "record": "sub-001_ses-shortstories01_task-listeningActive_run-03_eeg.bdf.gz",
+      "count": 4,
+      "first_start": 60456,
+      "last_start": 60474
+    }
+  ],
+  "benchmarks": [
+    {
+      "path": "native192",
+      "batch": 8,
+      "steps": [
+        {
+          "index": 0,
+          "warmup": true,
+          "seconds": 0.4224364109686576,
+          "loss": 0.07229583547274726,
+          "encoder_gradient_squared_norm": 0.09069518744945526,
+          "head_gradient_squared_norm": 0.0002213231346104294,
+          "physical512_spans": 0,
+          "native192_target_windows": 8,
+          "nominal_target_points": 1536,
+          "valid_target_points": 1536,
+          "native192_windows": 8,
+          "native_forward_batches": 1,
+          "native192_input_sample_times": 1536
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "seconds": 0.03341058699879795,
+          "loss": 0.06082488311635126,
+          "encoder_gradient_squared_norm": 0.7378672957420349,
+          "head_gradient_squared_norm": 0.0001512159942649305,
+          "physical512_spans": 0,
+          "native192_target_windows": 8,
+          "nominal_target_points": 1536,
+          "valid_target_points": 1536,
+          "native192_windows": 8,
+          "native_forward_batches": 1,
+          "native192_input_sample_times": 1536
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "seconds": 0.030113437038380653,
+          "loss": 0.0064874492545632795,
+          "encoder_gradient_squared_norm": 1.1024538278579712,
+          "head_gradient_squared_norm": 6.968076922930777e-05,
+          "physical512_spans": 0,
+          "native192_target_windows": 8,
+          "nominal_target_points": 1536,
+          "valid_target_points": 1536,
+          "native192_windows": 8,
+          "native_forward_batches": 1,
+          "native192_input_sample_times": 1536
+        }
+      ],
+      "timed_seconds_per_update": 0.0317620120185893,
+      "peak_cuda_allocated": 1187928064,
+      "peak_cuda_reserved": 1222639616,
+      "all_engineering_weights_discarded": true,
+      "formal_fits": 0
+    },
+    {
+      "path": "native192",
+      "batch": 64,
+      "steps": [
+        {
+          "index": 0,
+          "warmup": true,
+          "seconds": 0.07850755099207163,
+          "loss": 0.04346699159395642,
+          "encoder_gradient_squared_norm": 0.3506949543952942,
+          "head_gradient_squared_norm": 5.428404620033689e-05,
+          "physical512_spans": 0,
+          "native192_target_windows": 64,
+          "nominal_target_points": 12288,
+          "valid_target_points": 12288,
+          "native192_windows": 64,
+          "native_forward_batches": 1,
+          "native192_input_sample_times": 12288
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "seconds": 0.04947282205102965,
+          "loss": 0.03462214176971806,
+          "encoder_gradient_squared_norm": 0.2514900863170624,
+          "head_gradient_squared_norm": 2.0415549442986958e-05,
+          "physical512_spans": 0,
+          "native192_target_windows": 64,
+          "nominal_target_points": 12288,
+          "valid_target_points": 12288,
+          "native192_windows": 64,
+          "native_forward_batches": 1,
+          "native192_input_sample_times": 12288
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "seconds": 0.0492636599810794,
+          "loss": 0.07368066956523883,
+          "encoder_gradient_squared_norm": 0.07798385620117188,
+          "head_gradient_squared_norm": 2.423607111268211e-05,
+          "physical512_spans": 0,
+          "native192_target_windows": 64,
+          "nominal_target_points": 12288,
+          "valid_target_points": 12288,
+          "native192_windows": 64,
+          "native_forward_batches": 1,
+          "native192_input_sample_times": 12288
+        }
+      ],
+      "timed_seconds_per_update": 0.049368241016054526,
+      "peak_cuda_allocated": 3329386496,
+      "peak_cuda_reserved": 3506438144,
+      "all_engineering_weights_discarded": true,
+      "formal_fits": 0
+    },
+    {
+      "path": "physical512",
+      "batch": 8,
+      "steps": [
+        {
+          "index": 0,
+          "warmup": true,
+          "seconds": 0.06181496399221942,
+          "loss": 0.00019932012028016366,
+          "encoder_gradient_squared_norm": 0.30892395973205566,
+          "head_gradient_squared_norm": 6.863752787467092e-05,
+          "physical512_spans": 8,
+          "nominal_target_points": 4096,
+          "valid_target_points": 4096,
+          "native192_windows": 7,
+          "native192_input_sample_times": 1344,
+          "native_forward_batches": 1
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "seconds": 0.032902773993555456,
+          "loss": 0.010048376300798426,
+          "encoder_gradient_squared_norm": 0.22753898799419403,
+          "head_gradient_squared_norm": 2.786149525491055e-05,
+          "physical512_spans": 8,
+          "nominal_target_points": 4096,
+          "valid_target_points": 4096,
+          "native192_windows": 8,
+          "native192_input_sample_times": 1536,
+          "native_forward_batches": 1
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "seconds": 0.03052964899688959,
+          "loss": 0.0147549012668457,
+          "encoder_gradient_squared_norm": 0.4141739308834076,
+          "head_gradient_squared_norm": 4.860442641074769e-05,
+          "physical512_spans": 8,
+          "nominal_target_points": 4096,
+          "valid_target_points": 4096,
+          "native192_windows": 7,
+          "native192_input_sample_times": 1344,
+          "native_forward_batches": 1
+        }
+      ],
+      "timed_seconds_per_update": 0.031716211495222524,
+      "peak_cuda_allocated": 1187972608,
+      "peak_cuda_reserved": 1222639616,
+      "all_engineering_weights_discarded": true,
+      "formal_fits": 0
+    },
+    {
+      "path": "physical512",
+      "batch": 64,
+      "steps": [
+        {
+          "index": 0,
+          "warmup": true,
+          "seconds": 0.04675882199080661,
+          "loss": 0.026730241271912175,
+          "encoder_gradient_squared_norm": 0.37072986364364624,
+          "head_gradient_squared_norm": 4.094971882295795e-05,
+          "physical512_spans": 64,
+          "nominal_target_points": 32768,
+          "valid_target_points": 32768,
+          "native192_windows": 11,
+          "native192_input_sample_times": 2112,
+          "native_forward_batches": 1
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "seconds": 0.033392730983905494,
+          "loss": 0.06011575934148356,
+          "encoder_gradient_squared_norm": 0.5384438037872314,
+          "head_gradient_squared_norm": 2.0693605620181188e-05,
+          "physical512_spans": 64,
+          "nominal_target_points": 32768,
+          "valid_target_points": 32768,
+          "native192_windows": 11,
+          "native192_input_sample_times": 2112,
+          "native_forward_batches": 1
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "seconds": 0.031059870962053537,
+          "loss": 0.059836648658833966,
+          "encoder_gradient_squared_norm": 0.3520442247390747,
+          "head_gradient_squared_norm": 6.196492904564366e-05,
+          "physical512_spans": 64,
+          "nominal_target_points": 32768,
+          "valid_target_points": 32768,
+          "native192_windows": 11,
+          "native192_input_sample_times": 2112,
+          "native_forward_batches": 1
+        }
+      ],
+      "timed_seconds_per_update": 0.032226300972979516,
+      "peak_cuda_allocated": 1301307392,
+      "peak_cuda_reserved": 1392508928,
+      "all_engineering_weights_discarded": true,
+      "formal_fits": 0
+    }
+  ],
+  "passed": true,
+  "process": {
+    "pid": 1532236,
+    "uid": 1012,
+    "startticks": 32619230,
+    "GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9"
+  },
+  "engineering_protocol_sha256": "f66bce5183509e4a34387af41d2cfc57f38158fccabcb6ae2d08e3007ef1331f",
+  "counts": {
+    "native192_windows": 92155,
+    "native_forward_batches": 1449,
+    "optimizer_updates": 12
+  },
+  "wall_seconds": 23.61750536400359,
+  "CPU_seconds": 22.357951403999998,
+  "runtime": {
+    "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+    "numpy": "1.26.4",
+    "torch": "2.11.0+cu128",
+    "CUDA": "12.8"
+  },
+  "formal_fits": 0,
+  "all_engineering_updates_discarded": true,
+  "old_test_external_reads": 0
+}

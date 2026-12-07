@@ -1,0 +1,2247 @@
+{
+  "task": "PUB-01-S03_SS07",
+  "stage": "D43_POPULATION_FT",
+  "patient_data": "FORBIDDEN",
+  "sources": {
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203/input_v03/pub_01_s03_ss07_population_finetuning.py": "133c05c4d578205fb97f62b6d6451a6868310301fb2dae71fab151d193e3a7a8",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203/input_v03/pub_01_s03_ss07_population_finetuning_train.py": "c2fd8326e02fe833d8c3775e058d83bfa974731ba7ecd8810168dcf1255ac7b7",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203/input_v03/pub_01_s03_ss07_population_finetuning_synthetic.py": "8847dd57c6039146939fd95ed2f5157a36c800f628938f3dad94d5fc1b7f012d",
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s03_incremental_continuity_20261101/block_eligibility/val.json": "c655eda48e136de39c686bcedd04049d4bfc4414bfd201d38119aea36f869c22",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/BUDGET.json": "f3a16281aae1ff80c4d8a4b476b4e84d021c1cef959fc9f7bce14de5319a4632",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/COORDINATOR_DECISION.md": "96d06bf36f9f87b818b129dde6760125de62d42867c51a270f277d96d87b47bf",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/ENGINEERING.json": "8009f56e6f561b4c24033980e24becbf06c093f306470fc4db25daf52246db33",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/GEOMETRY_RECEIPT.json": "064e1ca3ea0b9d81ddac138f3146be391981dc2008dd819c6173566d35131d2e",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/PLAN_V04.md": "489757e570dd3dd384a9bcf7b98ebd3d7a4ba6f9f483d3ff2500e55dc54d7b09",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/QUEUE_ENGINEERING_V04.json": "4e37579d4f52b18dd8ef8d42791413d670c7b22636dad8c4a90ab1a2a7774a7a",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/author/EEGWaveRegressor.py": "bac621abfd5c4553d9b4be790da7e5af81d26932ee3e0dede86564503950f0f0",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/author/LICENSE": "8b53e6bd069c180598bb4dd0c121d5a86b89d2a856c7f35002a5426e2340b69c",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/author/cyclic_scheduler.py": "4ec5aefb6e92637984b2e1d82e70f7f62367d0dfda38cc6443ebc25e4c7a5ebf",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/author/util.py": "8520aa37c0d0e1551dd5d7bdaa5f25b692f252fbdc62dea47486cec665e6b50d",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/input_v04/pub_01_s03_ss07_seawave_seen_data.py": "641d87896e3daf0e5c9b8e9c8d34d200b26d5afd7214a764925f6566a6d0a3d0",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/input_v04/pub_01_s03_ss07_seawave_seen_engineering.py": "323cf8d6e89954d8a177e613fac25e7ec1cb8d29c55bb90fcb5b1006333f68f0",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/input_v04/pub_01_s03_ss07_seawave_seen_model.py": "0f93102c789c99d7cccb0a956053dff9fc2f7e692a503fbfd20ccd59682ec350",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/input_v04/pub_01_s03_ss07_seawave_seen_queue.py": "461c824ebff77a54eb8baf87c7fd9e5f94ed6eec9f021551bf70ce160c905d4a",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/input_v04/pub_01_s03_ss07_seawave_seen_train.py": "bce30bfd881eb14a79c5430e47a4889bfafb80564de6706ecf5d764fc9e58f3c",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203/COORDINATOR_DECISION.md": "8d97e2f3060ceea8ea635aa7072441ef1d9dfb461c0ddcabf09e4b90c39947a7",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203/FEASIBILITY.json": "4c2e34a60394d9df9bd2dcfcc6ecb7dceb87ef1d86ace9d13e95ffe2e78b5166",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/PROTOCOL_V04.json": "8442767e6fb1a220bab129d2c2163321e760610102fdefb986f43a06079f7476",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/INVENTORY.json": "9f9ccde5d9645213ce88adba6833ccba8ea3a4c685871ab18c7d55dc612f8732",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/report01/FIT_COSTS.json": "5d3ce1a1e08d819a1f0b8db353ca030eaaa50decde64d2eb6c6adfa88ed26f5c",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_source_held_reliability_20261130/engineering/W_INITIAL_seed1024/RESUME_CHECK.json": "7584592a88cde94762a72333ffb697ded6fb4a0ba01b7b0b90f2deffbf26bfc4",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_source_held_reliability_20261130/engineering/W_PERSONAL_seed1024_sub-001/RESUME_CHECK.json": "7584592a88cde94762a72333ffb697ded6fb4a0ba01b7b0b90f2deffbf26bfc4",
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s03_strong_baselines_20261015/transformer_available01/prepared/train_only_normalization.npz": "2ed88be6c5d2279a65276e20d20fc3725d2d7e21185a90452886b367759784d8",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed1024/initial/COMPLETED.json": "d9f7b7ee3d55e23effbc08a784f10bd95522c83da46f4696d894fe7a2d97c380",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed1024/initial/SELECTED_VAL.json": "ca4175e15858d85997cdf820f1fd29648827668af80b96770252b9e4122e9139",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed2026/initial/COMPLETED.json": "6541f8ab580844f7284464a661f09d233d1bfdfe563a0f72ffe905c33921f7ff",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed2026/initial/SELECTED_VAL.json": "b8243f82fb6560f58d8ff89bc66aa0ca5bd5d55da4cfa49f4d847175e79277b6",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed31415/initial/COMPLETED.json": "39eb4be35d417665be800da4d5bb2296de39e980e6efad2c66077cac18367e46",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed31415/initial/SELECTED_VAL.json": "22a9c0e6d6982ab5d141a41e33dd1a416b3188bc8787dc5fb26abddbd82555f4",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203/PREPARED_V02.json": "09018b548685c0762d844bcd339c4d1934c2819c30568a33d1cd3b2b26146ee0",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203/SYNTHETIC_V02_COMPLETED.json": "3794c1484980db0367cca3dbf264ae28b91e7ff6e45bae0bdc65e07448c12c93",
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_population_finetuning_20261203/SYNTHETIC_V02_EXIT.json": "a2374bfb0195f4196cf5384dda9ba10a0a4d39d8af32726b1713da1e287f84d4"
+  },
+  "inputs": {
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s03_strong_baselines_20261015/transformer_available01/prepared/train_only_normalization.npz": {
+      "bytes": 1524,
+      "mtime_ns": 1792063265904956567
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-001/ses-shortstories01/sub-001_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832268421493129
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-001/ses-shortstories01/sub-001_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832303299494621
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-001/ses-shortstories01/sub-001_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832471291501810
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-001/ses-shortstories01/sub-001_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832351210496671
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-001/ses-shortstories01/sub-001_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789831982336480887
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-001/ses-shortstories01/sub-001_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832074164484817
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-001/ses-shortstories01/sub-001_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832513567503619
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-001/ses-shortstories01/sub-001_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832097910485833
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-001/ses-shortstories01/sub-001_ses-shortstories01_task-listeningActive_run-10_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832101461485985
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-002/ses-shortstories01/sub-002_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832515434503698
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-002/ses-shortstories01/sub-002_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832353738496780
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-002/ses-shortstories01/sub-002_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789831984381480975
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-002/ses-shortstories01/sub-002_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832101800485999
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-002/ses-shortstories01/sub-002_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832105039486138
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-002/ses-shortstories01/sub-002_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832269513493176
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-002/ses-shortstories01/sub-002_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832303028494610
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-002/ses-shortstories01/sub-002_ses-shortstories01_task-listeningActive_run-10_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832471803501832
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-002/ses-shortstories01/sub-002_ses-shortstories01_task-listeningActive_run-11_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832074139484816
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-003/ses-shortstories01/sub-003_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832272005493282
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-003/ses-shortstories01/sub-003_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832303017494609
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-003/ses-shortstories01/sub-003_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832474924501965
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-003/ses-shortstories01/sub-003_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832353870496785
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-003/ses-shortstories01/sub-003_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832105537486159
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-003/ses-shortstories01/sub-003_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832108751486297
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-003/ses-shortstories01/sub-003_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832075818484888
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-003/ses-shortstories01/sub-003_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832515042503682
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-003/ses-shortstories01/sub-003_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789831986100481049
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-004/ses-shortstories01/sub-004_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789831989782481206
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-004/ses-shortstories01/sub-004_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832355386496850
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-004/ses-shortstories01/sub-004_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832517590503791
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-005/ses-shortstories01/sub-005_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832109426486326
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-005/ses-shortstories01/sub-005_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832112475486456
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-005/ses-shortstories01/sub-005_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832272219493291
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-005/ses-shortstories01/sub-005_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832306851494773
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-005/ses-shortstories01/sub-005_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832478181502104
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-005/ses-shortstories01/sub-005_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832357666496948
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-005/ses-shortstories01/sub-005_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789831991883481296
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-005/ses-shortstories01/sub-005_ses-shortstories01_task-listeningActive_run-10_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832518989503851
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-006/ses-shortstories01/sub-006_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832077883484976
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-006/ses-shortstories01/sub-006_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832357795496953
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-006/ses-shortstories01/sub-006_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832113050486481
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-006/ses-shortstories01/sub-006_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832113649486506
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-006/ses-shortstories01/sub-006_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832273326493339
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-006/ses-shortstories01/sub-006_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832475705501999
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-006/ses-shortstories01/sub-006_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832519415503869
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-006/ses-shortstories01/sub-006_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789831993368481360
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-007/ses-shortstories01/sub-007_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832275812493445
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-007/ses-shortstories01/sub-007_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832306877494774
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-007/ses-shortstories01/sub-007_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832478924502136
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-007/ses-shortstories01/sub-007_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832359699497035
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-007/ses-shortstories01/sub-007_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832116288486619
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-007/ses-shortstories01/sub-007_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832116777486640
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-007/ses-shortstories01/sub-007_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832521547503960
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-007/ses-shortstories01/sub-007_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832077962484979
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-007/ses-shortstories01/sub-007_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789831996833481508
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-008/ses-shortstories01/sub-008_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832523224504032
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-008/ses-shortstories01/sub-008_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832117661486678
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-008/ses-shortstories01/sub-008_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832119962486776
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-008/ses-shortstories01/sub-008_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832361519497113
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-008/ses-shortstories01/sub-008_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832079513485046
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-008/ses-shortstories01/sub-008_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832276105493458
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-008/ses-shortstories01/sub-008_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832307147494786
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-008/ses-shortstories01/sub-008_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832479644502167
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-008/ses-shortstories01/sub-008_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789831999371481616
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-009/ses-shortstories01/sub-009_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832361795497124
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-009/ses-shortstories01/sub-009_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832523401504039
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-009/ses-shortstories01/sub-009_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832120475486798
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-009/ses-shortstories01/sub-009_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832122447486883
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-009/ses-shortstories01/sub-009_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832081585485134
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-009/ses-shortstories01/sub-009_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832000615481670
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-009/ses-shortstories01/sub-009_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832277395493513
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-009/ses-shortstories01/sub-009_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832310653494936
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-009/ses-shortstories01/sub-009_ses-shortstories01_task-listeningActive_run-10_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832482146502274
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-010/ses-shortstories01/sub-010_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832003992481814
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-010/ses-shortstories01/sub-010_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832123662486935
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-010/ses-shortstories01/sub-010_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832124134486955
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-010/ses-shortstories01/sub-010_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832279675493610
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-010/ses-shortstories01/sub-010_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832310744494940
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-010/ses-shortstories01/sub-010_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832483092502315
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-010/ses-shortstories01/sub-010_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832363842497212
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-010/ses-shortstories01/sub-010_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832082075485155
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-010/ses-shortstories01/sub-010_ses-shortstories01_task-listeningActive_run-10_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832525449504127
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-011/ses-shortstories01/sub-011_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832007222481952
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-011/ses-shortstories01/sub-011_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832083162485202
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-011/ses-shortstories01/sub-011_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832527222504203
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-011/ses-shortstories01/sub-011_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832365561497285
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-011/ses-shortstories01/sub-011_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27394176,
+      "mtime_ns": 1789832162289488588
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-011/ses-shortstories01/sub-011_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832126148487041
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-011/ses-shortstories01/sub-011_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832279944493622
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-011/ses-shortstories01/sub-011_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832311003494951
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-011/ses-shortstories01/sub-011_ses-shortstories01_task-listeningActive_run-10_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832484547502377
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-012/ses-shortstories01/sub-012_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832127383487094
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-012/ses-shortstories01/sub-012_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832127853487114
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-012/ses-shortstories01/sub-012_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832085252485291
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-012/ses-shortstories01/sub-012_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832365968497303
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-012/ses-shortstories01/sub-012_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832007816481978
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-012/ses-shortstories01/sub-012_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832281267493679
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-012/ses-shortstories01/sub-012_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832314467495099
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-012/ses-shortstories01/sub-012_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832486073502442
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-012/ses-shortstories01/sub-012_ses-shortstories01_task-listeningActive_run-10_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832527350504208
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-013/ses-shortstories01/sub-013_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832529595504304
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-013/ses-shortstories01/sub-013_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832085727485312
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-013/ses-shortstories01/sub-013_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832367923497387
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-013/ses-shortstories01/sub-013_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832011229482124
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-013/ses-shortstories01/sub-013_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832283516493775
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-013/ses-shortstories01/sub-013_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832314603495105
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-013/ses-shortstories01/sub-013_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832487010502482
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-013/ses-shortstories01/sub-013_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832129855487200
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-013/ses-shortstories01/sub-013_ses-shortstories01_task-listeningActive_run-10_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832131033487250
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-014/ses-shortstories01/sub-014_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26729600,
+      "mtime_ns": 1789832070478484659
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-014/ses-shortstories01/sub-014_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832014872482280
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-014/ses-shortstories01/sub-014_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832283801493787
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-014/ses-shortstories01/sub-014_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832315151495128
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-014/ses-shortstories01/sub-014_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832489601502593
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-014/ses-shortstories01/sub-014_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31575680,
+      "mtime_ns": 1789832511189503517
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-014/ses-shortstories01/sub-014_ses-shortstories01_task-listeningActive_run-10_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832131522487271
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-014/ses-shortstories01/sub-014_ses-shortstories01_task-listeningActive_run-11_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832133529487357
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-015/ses-shortstories01/sub-015_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832015582482310
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-015/ses-shortstories01/sub-015_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832134879487415
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-015/ses-shortstories01/sub-015_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832135387487436
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-015/ses-shortstories01/sub-015_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832369463497452
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-015/ses-shortstories01/sub-015_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832086841485359
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-015/ses-shortstories01/sub-015_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832531587504390
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-015/ses-shortstories01/sub-015_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832286692493911
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-015/ses-shortstories01/sub-015_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832318304495263
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-015/ses-shortstories01/sub-015_ses-shortstories01_task-listeningActive_run-10_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832489953502608
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-016/ses-shortstories01/sub-016_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832287560493948
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-016/ses-shortstories01/sub-016_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832318422495268
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-016/ses-shortstories01/sub-016_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832491267502664
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-016/ses-shortstories01/sub-016_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832531326504379
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-016/ses-shortstories01/sub-016_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832369873497470
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-016/ses-shortstories01/sub-016_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832089214485461
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-016/ses-shortstories01/sub-016_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832137529487528
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-016/ses-shortstories01/sub-016_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832138575487573
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-016/ses-shortstories01/sub-016_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832018773482447
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-018/ses-shortstories01/sub-018_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832290926494092
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-018/ses-shortstories01/sub-018_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832322187495430
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-018/ses-shortstories01/sub-018_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832493518502761
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-018/ses-shortstories01/sub-018_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832089467485472
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-018/ses-shortstories01/sub-018_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832533581504475
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-018/ses-shortstories01/sub-018_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832139187487599
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-018/ses-shortstories01/sub-018_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832141912487716
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-018/ses-shortstories01/sub-018_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832372141497567
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-018/ses-shortstories01/sub-018_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832022742482616
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-019/ses-shortstories01/sub-019_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832142246487730
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-019/ses-shortstories01/sub-019_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832143295487775
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-019/ses-shortstories01/sub-019_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832535186504544
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-019/ses-shortstories01/sub-019_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832291435494114
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-019/ses-shortstories01/sub-019_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832322221495431
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-019/ses-shortstories01/sub-019_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832493920502778
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-019/ses-shortstories01/sub-019_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832090502485516
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-019/ses-shortstories01/sub-019_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832026167482763
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-019/ses-shortstories01/sub-019_ses-shortstories01_task-listeningActive_run-10_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832373474497624
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-020/ses-shortstories01/sub-020_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832535549504559
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-020/ses-shortstories01/sub-020_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832291520494117
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-020/ses-shortstories01/sub-020_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832322828495457
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-020/ses-shortstories01/sub-020_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832495249502835
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-020/ses-shortstories01/sub-020_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832029441482903
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-020/ses-shortstories01/sub-020_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832145580487873
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-020/ses-shortstories01/sub-020_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832146060487893
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-021/ses-shortstories01/sub-021_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832092904485619
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-021/ses-shortstories01/sub-021_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832295351494281
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-021/ses-shortstories01/sub-021_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832326070495596
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-021/ses-shortstories01/sub-021_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832497424502928
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-021/ses-shortstories01/sub-021_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832147022487934
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-021/ses-shortstories01/sub-021_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832149282488031
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-021/ses-shortstories01/sub-021_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832029993482927
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-021/ses-shortstories01/sub-021_ses-shortstories01_task-listeningActive_run-11_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832537545504645
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-022/ses-shortstories01/sub-022_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832033376483071
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-022/ses-shortstories01/sub-022_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832093121485628
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-022/ses-shortstories01/sub-022_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832539279504719
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-022/ses-shortstories01/sub-022_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832150021488063
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-022/ses-shortstories01/sub-022_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832150810488096
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-022/ses-shortstories01/sub-022_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832295234494276
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-022/ses-shortstories01/sub-022_ses-shortstories01_task-listeningActive_run-10_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832326051495595
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-022/ses-shortstories01/sub-022_ses-shortstories01_task-listeningActive_run-11_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832497901502948
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-023/ses-shortstories01/sub-023_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832152969488189
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-023/ses-shortstories01/sub-023_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832153725488221
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-023/ses-shortstories01/sub-023_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832094186485673
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-023/ses-shortstories01/sub-023_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832295378494282
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-023/ses-shortstories01/sub-023_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832326644495620
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-023/ses-shortstories01/sub-023_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832499260503006
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-023/ses-shortstories01/sub-023_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832036968483225
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-023/ses-shortstories01/sub-023_ses-shortstories01_task-listeningActive_run-11_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832539525504729
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-024/ses-shortstories01/sub-024_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832541494504814
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-024/ses-shortstories01/sub-024_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832109877486345
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-024/ses-shortstories01/sub-024_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832373868497641
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-024/ses-shortstories01/sub-024_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832154731488264
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-024/ses-shortstories01/sub-024_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832158519488426
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-024/ses-shortstories01/sub-024_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832037104483231
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-024/ses-shortstories01/sub-024_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832299081494441
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-024/ses-shortstories01/sub-024_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832330236495774
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-024/ses-shortstories01/sub-024_ses-shortstories01_task-listeningActive_run-10_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832501744503113
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-025/ses-shortstories01/sub-025_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832376320497746
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-025/ses-shortstories01/sub-025_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832299145494444
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-025/ses-shortstories01/sub-025_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832330124495769
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-025/ses-shortstories01/sub-025_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832501940503121
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-025/ses-shortstories01/sub-025_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832040633483382
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-025/ses-shortstories01/sub-025_ses-shortstories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832543266504889
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-025/ses-shortstories01/sub-025_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832157424488379
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-025/ses-shortstories01/sub-025_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832158368488420
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-026/ses-shortstories01/sub-026_ses-shortstories01_task-listeningActive_run-01_desc-preproc-audio-audiobook_4_eeg.npy": {
+      "bytes": 26738816,
+      "mtime_ns": 1789832097142485800
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-026/ses-shortstories01/sub-026_ses-shortstories01_task-listeningActive_run-02_desc-preproc-audio-audiobook_5_1_eeg.npy": {
+      "bytes": 29786240,
+      "mtime_ns": 1789832299165494444
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-026/ses-shortstories01/sub-026_ses-shortstories01_task-listeningActive_run-03_desc-preproc-audio-audiobook_5_2_eeg.npy": {
+      "bytes": 29884544,
+      "mtime_ns": 1789832330508495786
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-026/ses-shortstories01/sub-026_ses-shortstories01_task-listeningActive_run-04_desc-preproc-audio-audiobook_5_3_eeg.npy": {
+      "bytes": 31293568,
+      "mtime_ns": 1789832503269503178
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-026/ses-shortstories01/sub-026_ses-shortstories01_task-listeningActive_run-05_desc-preproc-audio-audiobook_3_eeg.npy": {
+      "bytes": 31621248,
+      "mtime_ns": 1789832543505504900
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-026/ses-shortstories01/sub-026_ses-shortstories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_2_1_eeg.npy": {
+      "bytes": 25985152,
+      "mtime_ns": 1789832044132483532
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-026/ses-shortstories01/sub-026_ses-shortstories01_task-listeningActive_run-08_desc-preproc-audio-audiobook_6_1_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832161487488553
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-026/ses-shortstories01/sub-026_ses-shortstories01_task-listeningActive_run-09_desc-preproc-audio-audiobook_6_2_eeg.npy": {
+      "bytes": 27361408,
+      "mtime_ns": 1789832162070488578
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-026/ses-shortstories01/sub-026_ses-shortstories01_task-listeningActive_run-10_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30753408,
+      "mtime_ns": 1789832349981496619
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-027/ses-varyingStories01/sub-027_ses-varyingStories01_task-listeningActive_run-01_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832165193488712
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-027/ses-varyingStories01/sub-027_ses-varyingStories01_task-listeningActive_run-02_desc-preproc-audio-podcast_1_eeg.npy": {
+      "bytes": 31326336,
+      "mtime_ns": 1789832505679503281
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-027/ses-varyingStories01/sub-027_ses-varyingStories01_task-listeningActive_run-10_desc-preproc-audio-podcast_2_eeg.npy": {
+      "bytes": 37257344,
+      "mtime_ns": 1789832678901510693
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-027/ses-varyingStories01/sub-027_ses-varyingStories01_task-listeningActive_run-11_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832377372497791
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-027/ses-varyingStories01/sub-027_ses-varyingStories01_task-listeningActive_run-13_desc-preproc-audio-podcast_3_eeg.npy": {
+      "bytes": 23920768,
+      "mtime_ns": 1789831944145479253
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-028/ses-varyingStories01/sub-028_ses-varyingStories01_task-listeningActive_run-01_desc-preproc-audio-podcast_1_eeg.npy": {
+      "bytes": 31326336,
+      "mtime_ns": 1789832506107503299
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-028/ses-varyingStories01/sub-028_ses-varyingStories01_task-listeningActive_run-03_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832166147488753
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-028/ses-varyingStories01/sub-028_ses-varyingStories01_task-listeningActive_run-10_desc-preproc-audio-podcast_2_eeg.npy": {
+      "bytes": 37257344,
+      "mtime_ns": 1789832679189510705
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-028/ses-varyingStories01/sub-028_ses-varyingStories01_task-listeningActive_run-11_desc-preproc-audio-podcast_3_eeg.npy": {
+      "bytes": 23920768,
+      "mtime_ns": 1789831944215479256
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-028/ses-varyingStories01/sub-028_ses-varyingStories01_task-listeningActive_run-13_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832378044497820
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-029/ses-varyingStories01/sub-029_ses-varyingStories01_task-listeningActive_run-01_desc-preproc-audio-podcast_3_eeg.npy": {
+      "bytes": 23920768,
+      "mtime_ns": 1789831946399479350
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-029/ses-varyingStories01/sub-029_ses-varyingStories01_task-listeningActive_run-04_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832166041488748
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-029/ses-varyingStories01/sub-029_ses-varyingStories01_task-listeningActive_run-05_desc-preproc-audio-podcast_2_eeg.npy": {
+      "bytes": 37257344,
+      "mtime_ns": 1789832679441510716
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-029/ses-varyingStories01/sub-029_ses-varyingStories01_task-listeningActive_run-06_desc-preproc-audio-podcast_1_eeg.npy": {
+      "bytes": 31326336,
+      "mtime_ns": 1789832507217503347
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-029/ses-varyingStories01/sub-029_ses-varyingStories01_task-listeningActive_run-07_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832380269497915
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-030/ses-varyingStories01/sub-030_ses-varyingStories01_task-listeningActive_run-01_desc-preproc-audio-podcast_1_eeg.npy": {
+      "bytes": 31326336,
+      "mtime_ns": 1789832509654503451
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-030/ses-varyingStories01/sub-030_ses-varyingStories01_task-listeningActive_run-02_desc-preproc-audio-podcast_2_eeg.npy": {
+      "bytes": 37257344,
+      "mtime_ns": 1789832683163510876
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-030/ses-varyingStories01/sub-030_ses-varyingStories01_task-listeningActive_run-10_desc-preproc-audio-podcast_3_eeg.npy": {
+      "bytes": 23920768,
+      "mtime_ns": 1789831947705479406
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-030/ses-varyingStories01/sub-030_ses-varyingStories01_task-listeningActive_run-11_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832381270497958
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-030/ses-varyingStories01/sub-030_ses-varyingStories01_task-listeningActive_run-12_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832168935488872
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-031/ses-varyingStories01/sub-031_ses-varyingStories01_task-listeningActive_run-02_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832169798488909
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-031/ses-varyingStories01/sub-031_ses-varyingStories01_task-listeningActive_run-03_desc-preproc-audio-podcast_2_eeg.npy": {
+      "bytes": 37257344,
+      "mtime_ns": 1789832683425510887
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-031/ses-varyingStories01/sub-031_ses-varyingStories01_task-listeningActive_run-04_desc-preproc-audio-podcast_3_eeg.npy": {
+      "bytes": 23920768,
+      "mtime_ns": 1789831948333479432
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-031/ses-varyingStories01/sub-031_ses-varyingStories01_task-listeningActive_run-06_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832381998497989
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-031/ses-varyingStories01/sub-031_ses-varyingStories01_task-listeningActive_run-13_desc-preproc-audio-podcast_1_eeg.npy": {
+      "bytes": 31326336,
+      "mtime_ns": 1789832510060503469
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-032/ses-varyingStories02/sub-032_ses-varyingStories02_task-listeningActive_run-01_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832169880488912
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-032/ses-varyingStories02/sub-032_ses-varyingStories02_task-listeningActive_run-02_desc-preproc-audio-podcast_8_eeg.npy": {
+      "bytes": 33292416,
+      "mtime_ns": 1789832619563508154
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-032/ses-varyingStories02/sub-032_ses-varyingStories02_task-listeningActive_run-03_desc-preproc-audio-audiobook_8_1_eeg.npy": {
+      "bytes": 24576128,
+      "mtime_ns": 1789831949836479497
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-032/ses-varyingStories02/sub-032_ses-varyingStories02_task-listeningActive_run-06_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832384121498080
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-032/ses-varyingStories02/sub-032_ses-varyingStories02_task-listeningActive_run-07_desc-preproc-audio-podcast_5_eeg.npy": {
+      "bytes": 32702592,
+      "mtime_ns": 1789832599099507278
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-032/ses-varyingStories02/sub-032_ses-varyingStories02_task-listeningActive_run-08_desc-preproc-audio-podcast_6_eeg.npy": {
+      "bytes": 27754624,
+      "mtime_ns": 1789832189103489735
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-032/ses-varyingStories02/sub-032_ses-varyingStories02_task-listeningActive_run-09_desc-preproc-audio-podcast_7_eeg.npy": {
+      "bytes": 32374912,
+      "mtime_ns": 1789832576808506325
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-033/ses-varyingStories02/sub-033_ses-varyingStories02_task-listeningActive_run-01_desc-preproc-audio-podcast_7_eeg.npy": {
+      "bytes": 32374912,
+      "mtime_ns": 1789832578404506393
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-033/ses-varyingStories02/sub-033_ses-varyingStories02_task-listeningActive_run-02_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832172603489029
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-033/ses-varyingStories02/sub-033_ses-varyingStories02_task-listeningActive_run-03_desc-preproc-audio-podcast_5_eeg.npy": {
+      "bytes": 32702592,
+      "mtime_ns": 1789832599675507303
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-033/ses-varyingStories02/sub-033_ses-varyingStories02_task-listeningActive_run-04_desc-preproc-audio-audiobook_8_1_eeg.npy": {
+      "bytes": 24576128,
+      "mtime_ns": 1789831951245479557
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-033/ses-varyingStories02/sub-033_ses-varyingStories02_task-listeningActive_run-07_desc-preproc-audio-podcast_8_eeg.npy": {
+      "bytes": 33292416,
+      "mtime_ns": 1789832620061508175
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-033/ses-varyingStories02/sub-033_ses-varyingStories02_task-listeningActive_run-08_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832385227498127
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-033/ses-varyingStories02/sub-033_ses-varyingStories02_task-listeningActive_run-09_desc-preproc-audio-podcast_6_eeg.npy": {
+      "bytes": 27754624,
+      "mtime_ns": 1789832191316489830
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-034/ses-varyingStories02/sub-034_ses-varyingStories02_task-listeningActive_run-01_desc-preproc-audio-podcast_7_eeg.npy": {
+      "bytes": 32374912,
+      "mtime_ns": 1789832579595506444
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-034/ses-varyingStories02/sub-034_ses-varyingStories02_task-listeningActive_run-02_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832173911489085
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-034/ses-varyingStories02/sub-034_ses-varyingStories02_task-listeningActive_run-03_desc-preproc-audio-audiobook_8_1_eeg.npy": {
+      "bytes": 24576128,
+      "mtime_ns": 1789831951859479583
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-034/ses-varyingStories02/sub-034_ses-varyingStories02_task-listeningActive_run-06_desc-preproc-audio-podcast_8_eeg.npy": {
+      "bytes": 33292416,
+      "mtime_ns": 1789832621048508218
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-034/ses-varyingStories02/sub-034_ses-varyingStories02_task-listeningActive_run-07_desc-preproc-audio-podcast_5_eeg.npy": {
+      "bytes": 32702592,
+      "mtime_ns": 1789832600896507355
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-034/ses-varyingStories02/sub-034_ses-varyingStories02_task-listeningActive_run-08_desc-preproc-audio-podcast_6_eeg.npy": {
+      "bytes": 27754624,
+      "mtime_ns": 1789832192767489892
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-034/ses-varyingStories02/sub-034_ses-varyingStories02_task-listeningActive_run-09_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832385959498158
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-035/ses-varyingStories02/sub-035_ses-varyingStories02_task-listeningActive_run-01_desc-preproc-audio-podcast_8_eeg.npy": {
+      "bytes": 33292416,
+      "mtime_ns": 1789832624308508357
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-035/ses-varyingStories02/sub-035_ses-varyingStories02_task-listeningActive_run-02_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832173698489076
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-035/ses-varyingStories02/sub-035_ses-varyingStories02_task-listeningActive_run-03_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832387960498244
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-035/ses-varyingStories02/sub-035_ses-varyingStories02_task-listeningActive_run-04_desc-preproc-audio-audiobook_8_1_eeg.npy": {
+      "bytes": 24576128,
+      "mtime_ns": 1789831953320479646
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-035/ses-varyingStories02/sub-035_ses-varyingStories02_task-listeningActive_run-06_desc-preproc-audio-podcast_6_eeg.npy": {
+      "bytes": 27754624,
+      "mtime_ns": 1789832192846489895
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-035/ses-varyingStories02/sub-035_ses-varyingStories02_task-listeningActive_run-07_desc-preproc-audio-podcast_5_eeg.npy": {
+      "bytes": 32702592,
+      "mtime_ns": 1789832603095507449
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-035/ses-varyingStories02/sub-035_ses-varyingStories02_task-listeningActive_run-08_desc-preproc-audio-podcast_7_eeg.npy": {
+      "bytes": 32374912,
+      "mtime_ns": 1789832580839506497
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-036/ses-varyingStories02/sub-036_ses-varyingStories02_task-listeningActive_run-01_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832176292489187
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-036/ses-varyingStories02/sub-036_ses-varyingStories02_task-listeningActive_run-02_desc-preproc-audio-audiobook_8_1_eeg.npy": {
+      "bytes": 24576128,
+      "mtime_ns": 1789831954682479704
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-036/ses-varyingStories02/sub-036_ses-varyingStories02_task-listeningActive_run-04_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832389144498295
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-036/ses-varyingStories02/sub-036_ses-varyingStories02_task-listeningActive_run-05_desc-preproc-audio-podcast_6_eeg.npy": {
+      "bytes": 27754624,
+      "mtime_ns": 1789832195107489992
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-036/ses-varyingStories02/sub-036_ses-varyingStories02_task-listeningActive_run-06_desc-preproc-audio-podcast_8_eeg.npy": {
+      "bytes": 33292416,
+      "mtime_ns": 1789832624518508366
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-036/ses-varyingStories02/sub-036_ses-varyingStories02_task-listeningActive_run-07_desc-preproc-audio-podcast_5_eeg.npy": {
+      "bytes": 32702592,
+      "mtime_ns": 1789832603580507470
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-036/ses-varyingStories02/sub-036_ses-varyingStories02_task-listeningActive_run-09_desc-preproc-audio-podcast_7_eeg.npy": {
+      "bytes": 32374912,
+      "mtime_ns": 1789832582585506572
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-037/ses-varyingStories03/sub-037_ses-varyingStories03_task-listeningActive_run-01_desc-preproc-audio-audiobook_9_1_eeg.npy": {
+      "bytes": 21266560,
+      "mtime_ns": 1789831910103477797
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-037/ses-varyingStories03/sub-037_ses-varyingStories03_task-listeningActive_run-03_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832177336489231
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-037/ses-varyingStories03/sub-037_ses-varyingStories03_task-listeningActive_run-04_desc-preproc-audio-podcast_9_eeg.npy": {
+      "bytes": 39125120,
+      "mtime_ns": 1789832718846512402
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-037/ses-varyingStories03/sub-037_ses-varyingStories03_task-listeningActive_run-06_desc-preproc-audio-podcast_12_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832628679508544
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-037/ses-varyingStories03/sub-037_ses-varyingStories03_task-listeningActive_run-07_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832390305498344
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-037/ses-varyingStories03/sub-037_ses-varyingStories03_task-listeningActive_run-08_desc-preproc-audio-podcast_11_eeg.npy": {
+      "bytes": 29556864,
+      "mtime_ns": 1789832248980492297
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-038/ses-varyingStories03/sub-038_ses-varyingStories03_task-listeningActive_run-03_desc-preproc-audio-audiobook_9_1_eeg.npy": {
+      "bytes": 21266560,
+      "mtime_ns": 1789831912533477901
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-038/ses-varyingStories03/sub-038_ses-varyingStories03_task-listeningActive_run-05_desc-preproc-audio-podcast_11_eeg.npy": {
+      "bytes": 29556864,
+      "mtime_ns": 1789832250255492352
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-038/ses-varyingStories03/sub-038_ses-varyingStories03_task-listeningActive_run-06_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832391751498406
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-038/ses-varyingStories03/sub-038_ses-varyingStories03_task-listeningActive_run-07_desc-preproc-audio-podcast_12_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832629170508565
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-038/ses-varyingStories03/sub-038_ses-varyingStories03_task-listeningActive_run-08_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832177659489245
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-038/ses-varyingStories03/sub-038_ses-varyingStories03_task-listeningActive_run-09_desc-preproc-audio-podcast_9_eeg.npy": {
+      "bytes": 39125120,
+      "mtime_ns": 1789832719360512424
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-039/ses-varyingStories03/sub-039_ses-varyingStories03_task-listeningActive_run-01_desc-preproc-audio-audiobook_9_1_eeg.npy": {
+      "bytes": 21266560,
+      "mtime_ns": 1789831913484477941
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-039/ses-varyingStories03/sub-039_ses-varyingStories03_task-listeningActive_run-03_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832393358498475
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-039/ses-varyingStories03/sub-039_ses-varyingStories03_task-listeningActive_run-04_desc-preproc-audio-podcast_9_eeg.npy": {
+      "bytes": 39125120,
+      "mtime_ns": 1789832722823512573
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-039/ses-varyingStories03/sub-039_ses-varyingStories03_task-listeningActive_run-05_desc-preproc-audio-podcast_11_eeg.npy": {
+      "bytes": 29556864,
+      "mtime_ns": 1789832251911492422
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-039/ses-varyingStories03/sub-039_ses-varyingStories03_task-listeningActive_run-07_desc-preproc-audio-podcast_12_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832632360508702
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-039/ses-varyingStories03/sub-039_ses-varyingStories03_task-listeningActive_run-08_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832180061489348
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-040/ses-varyingStories03/sub-040_ses-varyingStories03_task-listeningActive_run-02_desc-preproc-audio-audiobook_9_1_eeg.npy": {
+      "bytes": 21266560,
+      "mtime_ns": 1789831915940478046
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-040/ses-varyingStories03/sub-040_ses-varyingStories03_task-listeningActive_run-04_desc-preproc-audio-podcast_11_eeg.npy": {
+      "bytes": 29556864,
+      "mtime_ns": 1789832252854492463
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-040/ses-varyingStories03/sub-040_ses-varyingStories03_task-listeningActive_run-05_desc-preproc-audio-podcast_9_eeg.npy": {
+      "bytes": 39125120,
+      "mtime_ns": 1789832723149512587
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-040/ses-varyingStories03/sub-040_ses-varyingStories03_task-listeningActive_run-06_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832181074489391
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-040/ses-varyingStories03/sub-040_ses-varyingStories03_task-listeningActive_run-07_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832394219498512
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-040/ses-varyingStories03/sub-040_ses-varyingStories03_task-listeningActive_run-08_desc-preproc-audio-podcast_12_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832632797508720
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-041/ses-varyingStories03/sub-041_ses-varyingStories03_task-listeningActive_run-01_desc-preproc-audio-podcast_12_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832633226508739
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-041/ses-varyingStories03/sub-041_ses-varyingStories03_task-listeningActive_run-03_desc-preproc-audio-podcast_11_eeg.npy": {
+      "bytes": 29556864,
+      "mtime_ns": 1789832254097492516
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-041/ses-varyingStories03/sub-041_ses-varyingStories03_task-listeningActive_run-04_desc-preproc-audio-podcast_9_eeg.npy": {
+      "bytes": 39125120,
+      "mtime_ns": 1789832723773512613
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-041/ses-varyingStories03/sub-041_ses-varyingStories03_task-listeningActive_run-05_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832181616489415
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-041/ses-varyingStories03/sub-041_ses-varyingStories03_task-listeningActive_run-06_desc-preproc-audio-audiobook_9_1_eeg.npy": {
+      "bytes": 21266560,
+      "mtime_ns": 1789831916831478085
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-041/ses-varyingStories03/sub-041_ses-varyingStories03_task-listeningActive_run-09_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832395718498576
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-042/ses-varyingStories03/sub-042_ses-varyingStories03_task-listeningActive_run-01_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832397234498641
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-042/ses-varyingStories03/sub-042_ses-varyingStories03_task-listeningActive_run-02_desc-preproc-audio-audiobook_9_1_eeg.npy": {
+      "bytes": 21266560,
+      "mtime_ns": 1789831918388478151
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-042/ses-varyingStories03/sub-042_ses-varyingStories03_task-listeningActive_run-05_desc-preproc-audio-podcast_9_eeg.npy": {
+      "bytes": 39125120,
+      "mtime_ns": 1789832727481512772
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-042/ses-varyingStories03/sub-042_ses-varyingStories03_task-listeningActive_run-07_desc-preproc-audio-podcast_12_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832637211508909
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-042/ses-varyingStories03/sub-042_ses-varyingStories03_task-listeningActive_run-08_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832183785489507
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-042/ses-varyingStories03/sub-042_ses-varyingStories03_task-listeningActive_run-09_desc-preproc-audio-podcast_11_eeg.npy": {
+      "bytes": 29556864,
+      "mtime_ns": 1789832255746492587
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-043/ses-varyingStories04/sub-043_ses-varyingStories04_task-listeningActive_run-02_desc-preproc-audio-podcast_13_eeg.npy": {
+      "bytes": 23134336,
+      "mtime_ns": 1789831931930478731
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-043/ses-varyingStories04/sub-043_ses-varyingStories04_task-listeningActive_run-03_desc-preproc-audio-podcast_14_eeg.npy": {
+      "bytes": 33030272,
+      "mtime_ns": 1789832612953507871
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-043/ses-varyingStories04/sub-043_ses-varyingStories04_task-listeningActive_run-04_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832398121498679
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-043/ses-varyingStories04/sub-043_ses-varyingStories04_task-listeningActive_run-05_desc-preproc-audio-audiobook_10_1_eeg.npy": {
+      "bytes": 20250752,
+      "mtime_ns": 1789831891701477009
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-043/ses-varyingStories04/sub-043_ses-varyingStories04_task-listeningActive_run-07_desc-preproc-audio-podcast_15_eeg.npy": {
+      "bytes": 30277760,
+      "mtime_ns": 1789832334372495951
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-043/ses-varyingStories04/sub-043_ses-varyingStories04_task-listeningActive_run-09_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832184765489549
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-044/ses-varyingStories04/sub-044_ses-varyingStories04_task-listeningActive_run-02_desc-preproc-audio-podcast_13_eeg.npy": {
+      "bytes": 23134336,
+      "mtime_ns": 1789831933541478800
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-044/ses-varyingStories04/sub-044_ses-varyingStories04_task-listeningActive_run-03_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832399578498741
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-044/ses-varyingStories04/sub-044_ses-varyingStories04_task-listeningActive_run-04_desc-preproc-audio-audiobook_10_1_eeg.npy": {
+      "bytes": 20250752,
+      "mtime_ns": 1789831893392477082
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-044/ses-varyingStories04/sub-044_ses-varyingStories04_task-listeningActive_run-06_desc-preproc-audio-podcast_14_eeg.npy": {
+      "bytes": 33030272,
+      "mtime_ns": 1789832615570507983
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-044/ses-varyingStories04/sub-044_ses-varyingStories04_task-listeningActive_run-08_desc-preproc-audio-podcast_15_eeg.npy": {
+      "bytes": 30277760,
+      "mtime_ns": 1789832337967496105
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-044/ses-varyingStories04/sub-044_ses-varyingStories04_task-listeningActive_run-09_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832185294489572
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-045/ses-varyingStories04/sub-045_ses-varyingStories04_task-listeningActive_run-01_desc-preproc-audio-audiobook_10_1_eeg.npy": {
+      "bytes": 20250752,
+      "mtime_ns": 1789831894593477133
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-045/ses-varyingStories04/sub-045_ses-varyingStories04_task-listeningActive_run-04_desc-preproc-audio-podcast_13_eeg.npy": {
+      "bytes": 23134336,
+      "mtime_ns": 1789831933885478814
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-045/ses-varyingStories04/sub-045_ses-varyingStories04_task-listeningActive_run-05_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832187557489669
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-045/ses-varyingStories04/sub-045_ses-varyingStories04_task-listeningActive_run-06_desc-preproc-audio-podcast_14_eeg.npy": {
+      "bytes": 33030272,
+      "mtime_ns": 1789832616081508005
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-045/ses-varyingStories04/sub-045_ses-varyingStories04_task-listeningActive_run-07_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832401175498809
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-045/ses-varyingStories04/sub-045_ses-varyingStories04_task-listeningActive_run-08_desc-preproc-audio-podcast_15_eeg.npy": {
+      "bytes": 30277760,
+      "mtime_ns": 1789832337989496106
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-046/ses-varyingStories04/sub-046_ses-varyingStories04_task-listeningActive_run-01_desc-preproc-audio-podcast_13_eeg.npy": {
+      "bytes": 23134336,
+      "mtime_ns": 1789831935357478877
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-046/ses-varyingStories04/sub-046_ses-varyingStories04_task-listeningActive_run-02_desc-preproc-audio-podcast_10_eeg.npy": {
+      "bytes": 27459712,
+      "mtime_ns": 1789832189008489731
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-046/ses-varyingStories04/sub-046_ses-varyingStories04_task-listeningActive_run-04_desc-preproc-audio-podcast_14_eeg.npy": {
+      "bytes": 33030272,
+      "mtime_ns": 1789832617042508046
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-046/ses-varyingStories04/sub-046_ses-varyingStories04_task-listeningActive_run-06_desc-preproc-audio-audiobook_10_1_eeg.npy": {
+      "bytes": 20250752,
+      "mtime_ns": 1789831905778477612
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-046/ses-varyingStories04/sub-046_ses-varyingStories04_task-listeningActive_run-08_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832402097498849
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-046/ses-varyingStories04/sub-046_ses-varyingStories04_task-listeningActive_run-09_desc-preproc-audio-podcast_15_eeg.npy": {
+      "bytes": 30277760,
+      "mtime_ns": 1789832338239496116
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-047/ses-varyingStories05/sub-047_ses-varyingStories05_task-listeningActive_run-01_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832403403498905
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-047/ses-varyingStories05/sub-047_ses-varyingStories05_task-listeningActive_run-03_desc-preproc-audio-podcast_18_eeg.npy": {
+      "bytes": 37879936,
+      "mtime_ns": 1789832718512512388
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-047/ses-varyingStories05/sub-047_ses-varyingStories05_task-listeningActive_run-04_desc-preproc-audio-audiobook_11_1_eeg.npy": {
+      "bytes": 26017920,
+      "mtime_ns": 1789832044620483553
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-047/ses-varyingStories05/sub-047_ses-varyingStories05_task-listeningActive_run-07_desc-preproc-audio-podcast_19_eeg.npy": {
+      "bytes": 33587328,
+      "mtime_ns": 1789832625124508392
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-047/ses-varyingStories05/sub-047_ses-varyingStories05_task-listeningActive_run-08_desc-preproc-audio-podcast_17_eeg.npy": {
+      "bytes": 29982848,
+      "mtime_ns": 1789832334053495937
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-047/ses-varyingStories05/sub-047_ses-varyingStories05_task-listeningActive_run-09_desc-preproc-audio-podcast_16_eeg.npy": {
+      "bytes": 25395328,
+      "mtime_ns": 1789831965307480159
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-048/ses-varyingStories05/sub-048_ses-varyingStories05_task-listeningActive_run-01_desc-preproc-audio-podcast_17_eeg.npy": {
+      "bytes": 29982848,
+      "mtime_ns": 1789832334156495942
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-048/ses-varyingStories05/sub-048_ses-varyingStories05_task-listeningActive_run-02_desc-preproc-audio-podcast_16_eeg.npy": {
+      "bytes": 25395328,
+      "mtime_ns": 1789831966221480198
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-048/ses-varyingStories05/sub-048_ses-varyingStories05_task-listeningActive_run-05_desc-preproc-audio-audiobook_11_1_eeg.npy": {
+      "bytes": 26017920,
+      "mtime_ns": 1789832048011483698
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-048/ses-varyingStories05/sub-048_ses-varyingStories05_task-listeningActive_run-08_desc-preproc-audio-podcast_19_eeg.npy": {
+      "bytes": 33587328,
+      "mtime_ns": 1789832628317508529
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-048/ses-varyingStories05/sub-048_ses-varyingStories05_task-listeningActive_run-09_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832404996498973
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-049/ses-varyingStories06/sub-049_ses-varyingStories06_task-listeningActive_run-02_desc-preproc-audio-audiobook_12_1_eeg.npy": {
+      "bytes": 21692544,
+      "mtime_ns": 1789831923613478375
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-049/ses-varyingStories06/sub-049_ses-varyingStories06_task-listeningActive_run-03_desc-preproc-audio-audiobook_12_2_eeg.npy": {
+      "bytes": 24969344,
+      "mtime_ns": 1789831955334479732
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-049/ses-varyingStories06/sub-049_ses-varyingStories06_task-listeningActive_run-04_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832406038499017
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-049/ses-varyingStories06/sub-049_ses-varyingStories06_task-listeningActive_run-06_desc-preproc-audio-podcast_20_eeg.npy": {
+      "bytes": 26181760,
+      "mtime_ns": 1789832048110483702
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-049/ses-varyingStories06/sub-049_ses-varyingStories06_task-listeningActive_run-07_desc-preproc-audio-podcast_23_eeg.npy": {
+      "bytes": 27820160,
+      "mtime_ns": 1789832196845490066
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-049/ses-varyingStories06/sub-049_ses-varyingStories06_task-listeningActive_run-09_desc-preproc-audio-podcast_21_eeg.npy": {
+      "bytes": 34635904,
+      "mtime_ns": 1789832666382510157
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-050/ses-varyingStories06/sub-050_ses-varyingStories06_task-listeningActive_run-02_desc-preproc-audio-audiobook_12_2_eeg.npy": {
+      "bytes": 24969344,
+      "mtime_ns": 1789831956846479797
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-050/ses-varyingStories06/sub-050_ses-varyingStories06_task-listeningActive_run-03_desc-preproc-audio-podcast_23_eeg.npy": {
+      "bytes": 27820160,
+      "mtime_ns": 1789832196560490054
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-050/ses-varyingStories06/sub-050_ses-varyingStories06_task-listeningActive_run-05_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832407358499074
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-051/ses-varyingStories06/sub-051_ses-varyingStories06_task-listeningActive_run-02_desc-preproc-audio-podcast_20_eeg.npy": {
+      "bytes": 26181760,
+      "mtime_ns": 1789832048398483714
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-051/ses-varyingStories06/sub-051_ses-varyingStories06_task-listeningActive_run-04_desc-preproc-audio-podcast_21_eeg.npy": {
+      "bytes": 34635904,
+      "mtime_ns": 1789832670282510324
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-051/ses-varyingStories06/sub-051_ses-varyingStories06_task-listeningActive_run-05_desc-preproc-audio-audiobook_12_1_eeg.npy": {
+      "bytes": 21692544,
+      "mtime_ns": 1789831925208478443
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-051/ses-varyingStories06/sub-051_ses-varyingStories06_task-listeningActive_run-06_desc-preproc-audio-audiobook_12_2_eeg.npy": {
+      "bytes": 24969344,
+      "mtime_ns": 1789831958274479858
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-051/ses-varyingStories06/sub-051_ses-varyingStories06_task-listeningActive_run-07_desc-preproc-audio-podcast_23_eeg.npy": {
+      "bytes": 27820160,
+      "mtime_ns": 1789832198842490152
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-051/ses-varyingStories06/sub-051_ses-varyingStories06_task-listeningActive_run-08_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832408995499144
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-052/ses-varyingStories06/sub-052_ses-varyingStories06_task-listeningActive_run-01_desc-preproc-audio-podcast_23_eeg.npy": {
+      "bytes": 27820160,
+      "mtime_ns": 1789832200289490214
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-052/ses-varyingStories06/sub-052_ses-varyingStories06_task-listeningActive_run-03_desc-preproc-audio-audiobook_12_1_eeg.npy": {
+      "bytes": 21692544,
+      "mtime_ns": 1789831926434478495
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-052/ses-varyingStories06/sub-052_ses-varyingStories06_task-listeningActive_run-04_desc-preproc-audio-audiobook_12_2_eeg.npy": {
+      "bytes": 24969344,
+      "mtime_ns": 1789831959104479893
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-052/ses-varyingStories06/sub-052_ses-varyingStories06_task-listeningActive_run-05_desc-preproc-audio-podcast_20_eeg.npy": {
+      "bytes": 26181760,
+      "mtime_ns": 1789832051937483866
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-052/ses-varyingStories06/sub-052_ses-varyingStories06_task-listeningActive_run-06_desc-preproc-audio-podcast_21_eeg.npy": {
+      "bytes": 34635904,
+      "mtime_ns": 1789832670808510347
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-052/ses-varyingStories06/sub-052_ses-varyingStories06_task-listeningActive_run-08_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832410267499198
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-053/ses-varyingStories06/sub-053_ses-varyingStories06_task-listeningActive_run-01_desc-preproc-audio-podcast_21_eeg.npy": {
+      "bytes": 34635904,
+      "mtime_ns": 1789832670987510355
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-053/ses-varyingStories06/sub-053_ses-varyingStories06_task-listeningActive_run-02_desc-preproc-audio-audiobook_12_1_eeg.npy": {
+      "bytes": 21692544,
+      "mtime_ns": 1789831926954478518
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-053/ses-varyingStories06/sub-053_ses-varyingStories06_task-listeningActive_run-03_desc-preproc-audio-audiobook_12_2_eeg.npy": {
+      "bytes": 24969344,
+      "mtime_ns": 1789831960386479948
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-053/ses-varyingStories06/sub-053_ses-varyingStories06_task-listeningActive_run-05_desc-preproc-audio-podcast_23_eeg.npy": {
+      "bytes": 27820160,
+      "mtime_ns": 1789832201334490258
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-053/ses-varyingStories06/sub-053_ses-varyingStories06_task-listeningActive_run-06_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832411577499254
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-053/ses-varyingStories06/sub-053_ses-varyingStories06_task-listeningActive_run-07_desc-preproc-audio-podcast_20_eeg.npy": {
+      "bytes": 26181760,
+      "mtime_ns": 1789832051661483854
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-054/ses-varyingStories06/sub-054_ses-varyingStories06_task-listeningActive_run-01_desc-preproc-audio-podcast_21_eeg.npy": {
+      "bytes": 34635904,
+      "mtime_ns": 1789832674389510500
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-054/ses-varyingStories06/sub-054_ses-varyingStories06_task-listeningActive_run-02_desc-preproc-audio-audiobook_12_1_eeg.npy": {
+      "bytes": 21692544,
+      "mtime_ns": 1789831928508478584
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-054/ses-varyingStories06/sub-054_ses-varyingStories06_task-listeningActive_run-03_desc-preproc-audio-audiobook_12_2_eeg.npy": {
+      "bytes": 24969344,
+      "mtime_ns": 1789831961755480007
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-054/ses-varyingStories06/sub-054_ses-varyingStories06_task-listeningActive_run-04_desc-preproc-audio-podcast_20_eeg.npy": {
+      "bytes": 26181760,
+      "mtime_ns": 1789832051991483868
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-054/ses-varyingStories06/sub-054_ses-varyingStories06_task-listeningActive_run-06_desc-preproc-audio-podcast_23_eeg.npy": {
+      "bytes": 27820160,
+      "mtime_ns": 1789832202582490312
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-054/ses-varyingStories06/sub-054_ses-varyingStories06_task-listeningActive_run-09_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832412930499312
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-055/ses-varyingStories06/sub-055_ses-varyingStories06_task-listeningActive_run-01_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832414447499377
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-055/ses-varyingStories06/sub-055_ses-varyingStories06_task-listeningActive_run-02_desc-preproc-audio-podcast_20_eeg.npy": {
+      "bytes": 26181760,
+      "mtime_ns": 1789832055244484007
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-055/ses-varyingStories06/sub-055_ses-varyingStories06_task-listeningActive_run-03_desc-preproc-audio-audiobook_12_1_eeg.npy": {
+      "bytes": 21692544,
+      "mtime_ns": 1789831930109478653
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-055/ses-varyingStories06/sub-055_ses-varyingStories06_task-listeningActive_run-04_desc-preproc-audio-audiobook_12_2_eeg.npy": {
+      "bytes": 24969344,
+      "mtime_ns": 1789831962642480045
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-055/ses-varyingStories06/sub-055_ses-varyingStories06_task-listeningActive_run-06_desc-preproc-audio-podcast_21_eeg.npy": {
+      "bytes": 34635904,
+      "mtime_ns": 1789832674935510523
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-055/ses-varyingStories06/sub-055_ses-varyingStories06_task-listeningActive_run-07_desc-preproc-audio-podcast_23_eeg.npy": {
+      "bytes": 27820160,
+      "mtime_ns": 1789832203981490372
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-056/ses-varyingStories06/sub-056_ses-varyingStories06_task-listeningActive_run-01_desc-preproc-audio-podcast_23_eeg.npy": {
+      "bytes": 27820160,
+      "mtime_ns": 1789832205007490415
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-056/ses-varyingStories06/sub-056_ses-varyingStories06_task-listeningActive_run-02_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832415747499433
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-056/ses-varyingStories06/sub-056_ses-varyingStories06_task-listeningActive_run-04_desc-preproc-audio-podcast_20_eeg.npy": {
+      "bytes": 26181760,
+      "mtime_ns": 1789832055492484018
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-056/ses-varyingStories06/sub-056_ses-varyingStories06_task-listeningActive_run-05_desc-preproc-audio-audiobook_12_1_eeg.npy": {
+      "bytes": 21692544,
+      "mtime_ns": 1789831930324478662
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-056/ses-varyingStories06/sub-056_ses-varyingStories06_task-listeningActive_run-06_desc-preproc-audio-audiobook_12_2_eeg.npy": {
+      "bytes": 24969344,
+      "mtime_ns": 1789831963993480103
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-056/ses-varyingStories06/sub-056_ses-varyingStories06_task-listeningActive_run-08_desc-preproc-audio-podcast_21_eeg.npy": {
+      "bytes": 34635904,
+      "mtime_ns": 1789832675160510533
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-057/ses-varyingStories07/sub-057_ses-varyingStories07_task-listeningActive_run-01_desc-preproc-audio-podcast_27_eeg.npy": {
+      "bytes": 28704896,
+      "mtime_ns": 1789832223344491200
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-057/ses-varyingStories07/sub-057_ses-varyingStories07_task-listeningActive_run-02_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832416864499481
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-057/ses-varyingStories07/sub-057_ses-varyingStories07_task-listeningActive_run-04_desc-preproc-audio-podcast_24_eeg.npy": {
+      "bytes": 32604288,
+      "mtime_ns": 1789832590799506923
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-057/ses-varyingStories07/sub-057_ses-varyingStories07_task-listeningActive_run-05_desc-preproc-audio-podcast_26_eeg.npy": {
+      "bytes": 25952384,
+      "mtime_ns": 1789831973654480516
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-057/ses-varyingStories07/sub-057_ses-varyingStories07_task-listeningActive_run-06_desc-preproc-audio-audiobook_13_1_eeg.npy": {
+      "bytes": 32899200,
+      "mtime_ns": 1789832604900507527
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-057/ses-varyingStories07/sub-057_ses-varyingStories07_task-listeningActive_run-07_desc-preproc-audio-audiobook_13_2_eeg.npy": {
+      "bytes": 27984000,
+      "mtime_ns": 1789832206393490475
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-058/ses-varyingStories07/sub-058_ses-varyingStories07_task-listeningActive_run-01_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832418392499546
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-058/ses-varyingStories07/sub-058_ses-varyingStories07_task-listeningActive_run-03_desc-preproc-audio-audiobook_13_1_eeg.npy": {
+      "bytes": 32899200,
+      "mtime_ns": 1789832607486507637
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-058/ses-varyingStories07/sub-058_ses-varyingStories07_task-listeningActive_run-04_desc-preproc-audio-audiobook_13_2_eeg.npy": {
+      "bytes": 27984000,
+      "mtime_ns": 1789832207979490543
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-058/ses-varyingStories07/sub-058_ses-varyingStories07_task-listeningActive_run-05_desc-preproc-audio-podcast_27_eeg.npy": {
+      "bytes": 28704896,
+      "mtime_ns": 1789832224458491248
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-058/ses-varyingStories07/sub-058_ses-varyingStories07_task-listeningActive_run-07_desc-preproc-audio-podcast_24_eeg.npy": {
+      "bytes": 32604288,
+      "mtime_ns": 1789832591584506957
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-058/ses-varyingStories07/sub-058_ses-varyingStories07_task-listeningActive_run-08_desc-preproc-audio-podcast_26_eeg.npy": {
+      "bytes": 25952384,
+      "mtime_ns": 1789831974966480572
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-059/ses-varyingStories07/sub-059_ses-varyingStories07_task-listeningActive_run-02_desc-preproc-audio-podcast_27_eeg.npy": {
+      "bytes": 28704896,
+      "mtime_ns": 1789832225129491276
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-059/ses-varyingStories07/sub-059_ses-varyingStories07_task-listeningActive_run-03_desc-preproc-audio-audiobook_13_1_eeg.npy": {
+      "bytes": 32899200,
+      "mtime_ns": 1789832607572507641
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-059/ses-varyingStories07/sub-059_ses-varyingStories07_task-listeningActive_run-04_desc-preproc-audio-audiobook_13_2_eeg.npy": {
+      "bytes": 27984000,
+      "mtime_ns": 1789832208706490574
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-059/ses-varyingStories07/sub-059_ses-varyingStories07_task-listeningActive_run-06_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832419904499611
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-059/ses-varyingStories07/sub-059_ses-varyingStories07_task-listeningActive_run-07_desc-preproc-audio-podcast_24_eeg.npy": {
+      "bytes": 32604288,
+      "mtime_ns": 1789832592716507005
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-059/ses-varyingStories07/sub-059_ses-varyingStories07_task-listeningActive_run-08_desc-preproc-audio-podcast_26_eeg.npy": {
+      "bytes": 25952384,
+      "mtime_ns": 1789831977213480668
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-060/ses-varyingStories07/sub-060_ses-varyingStories07_task-listeningActive_run-03_desc-preproc-audio-podcast_26_eeg.npy": {
+      "bytes": 25952384,
+      "mtime_ns": 1789831978088480706
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-060/ses-varyingStories07/sub-060_ses-varyingStories07_task-listeningActive_run-04_desc-preproc-audio-podcast_24_eeg.npy": {
+      "bytes": 32604288,
+      "mtime_ns": 1789832594755507093
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-060/ses-varyingStories07/sub-060_ses-varyingStories07_task-listeningActive_run-05_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832421207499667
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-060/ses-varyingStories07/sub-060_ses-varyingStories07_task-listeningActive_run-06_desc-preproc-audio-audiobook_13_1_eeg.npy": {
+      "bytes": 32899200,
+      "mtime_ns": 1789832608872507697
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-060/ses-varyingStories07/sub-060_ses-varyingStories07_task-listeningActive_run-07_desc-preproc-audio-audiobook_13_2_eeg.npy": {
+      "bytes": 27984000,
+      "mtime_ns": 1789832210145490635
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-061/ses-varyingStories07/sub-061_ses-varyingStories07_task-listeningActive_run-01_desc-preproc-audio-audiobook_13_1_eeg.npy": {
+      "bytes": 32899200,
+      "mtime_ns": 1789832611552507811
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-061/ses-varyingStories07/sub-061_ses-varyingStories07_task-listeningActive_run-02_desc-preproc-audio-audiobook_13_2_eeg.npy": {
+      "bytes": 27984000,
+      "mtime_ns": 1789832212040490716
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-061/ses-varyingStories07/sub-061_ses-varyingStories07_task-listeningActive_run-04_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832422294499713
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-061/ses-varyingStories07/sub-061_ses-varyingStories07_task-listeningActive_run-05_desc-preproc-audio-podcast_24_eeg.npy": {
+      "bytes": 32604288,
+      "mtime_ns": 1789832595543507126
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-061/ses-varyingStories07/sub-061_ses-varyingStories07_task-listeningActive_run-07_desc-preproc-audio-podcast_26_eeg.npy": {
+      "bytes": 25952384,
+      "mtime_ns": 1789831978592480727
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-061/ses-varyingStories07/sub-061_ses-varyingStories07_task-listeningActive_run-08_desc-preproc-audio-podcast_27_eeg.npy": {
+      "bytes": 28704896,
+      "mtime_ns": 1789832227107491361
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-062/ses-varyingStories07/sub-062_ses-varyingStories07_task-listeningActive_run-02_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832423847499780
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-062/ses-varyingStories07/sub-062_ses-varyingStories07_task-listeningActive_run-03_desc-preproc-audio-podcast_24_eeg.npy": {
+      "bytes": 32604288,
+      "mtime_ns": 1789832596678507175
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-062/ses-varyingStories07/sub-062_ses-varyingStories07_task-listeningActive_run-04_desc-preproc-audio-podcast_26_eeg.npy": {
+      "bytes": 25952384,
+      "mtime_ns": 1789831980800480822
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-062/ses-varyingStories07/sub-062_ses-varyingStories07_task-listeningActive_run-05_desc-preproc-audio-audiobook_13_1_eeg.npy": {
+      "bytes": 32899200,
+      "mtime_ns": 1789832611757507820
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-062/ses-varyingStories07/sub-062_ses-varyingStories07_task-listeningActive_run-06_desc-preproc-audio-audiobook_13_2_eeg.npy": {
+      "bytes": 27984000,
+      "mtime_ns": 1789832212443490734
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-062/ses-varyingStories07/sub-062_ses-varyingStories07_task-listeningActive_run-09_desc-preproc-audio-podcast_27_eeg.npy": {
+      "bytes": 28704896,
+      "mtime_ns": 1789832228223491409
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-063/ses-varyingStories08/sub-063_ses-varyingStories08_task-listeningActive_run-02_desc-preproc-audio-audiobook_14_1_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832636927508897
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-063/ses-varyingStories08/sub-063_ses-varyingStories08_task-listeningActive_run-03_desc-preproc-audio-audiobook_14_2_eeg.npy": {
+      "bytes": 37716096,
+      "mtime_ns": 1789832683684510898
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-063/ses-varyingStories08/sub-063_ses-varyingStories08_task-listeningActive_run-04_desc-preproc-audio-podcast_28_eeg.npy": {
+      "bytes": 26542208,
+      "mtime_ns": 1789832055720484028
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-063/ses-varyingStories08/sub-063_ses-varyingStories08_task-listeningActive_run-05_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832425124499834
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-063/ses-varyingStories08/sub-063_ses-varyingStories08_task-listeningActive_run-06_desc-preproc-audio-podcast_30_eeg.npy": {
+      "bytes": 31981696,
+      "mtime_ns": 1789832564105505781
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-063/ses-varyingStories08/sub-063_ses-varyingStories08_task-listeningActive_run-09_desc-preproc-audio-podcast_29_eeg.npy": {
+      "bytes": 29622400,
+      "mtime_ns": 1789832256739492629
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-064/ses-varyingStories08/sub-064_ses-varyingStories08_task-listeningActive_run-01_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832427972499956
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-064/ses-varyingStories08/sub-064_ses-varyingStories08_task-listeningActive_run-03_desc-preproc-audio-podcast_30_eeg.npy": {
+      "bytes": 31981696,
+      "mtime_ns": 1789832565729505851
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-064/ses-varyingStories08/sub-064_ses-varyingStories08_task-listeningActive_run-04_desc-preproc-audio-audiobook_14_1_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832637342508915
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-064/ses-varyingStories08/sub-064_ses-varyingStories08_task-listeningActive_run-05_desc-preproc-audio-audiobook_14_2_eeg.npy": {
+      "bytes": 37716096,
+      "mtime_ns": 1789832687464511060
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-064/ses-varyingStories08/sub-064_ses-varyingStories08_task-listeningActive_run-06_desc-preproc-audio-podcast_28_eeg.npy": {
+      "bytes": 26542208,
+      "mtime_ns": 1789832072109484729
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-064/ses-varyingStories08/sub-064_ses-varyingStories08_task-listeningActive_run-09_desc-preproc-audio-podcast_29_eeg.npy": {
+      "bytes": 29622400,
+      "mtime_ns": 1789832257921492680
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-065/ses-varyingStories08/sub-065_ses-varyingStories08_task-listeningActive_run-01_desc-preproc-audio-podcast_30_eeg.npy": {
+      "bytes": 31981696,
+      "mtime_ns": 1789832567715505936
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-065/ses-varyingStories08/sub-065_ses-varyingStories08_task-listeningActive_run-02_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832427792499948
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-065/ses-varyingStories08/sub-065_ses-varyingStories08_task-listeningActive_run-03_desc-preproc-audio-audiobook_14_1_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832641256509082
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-065/ses-varyingStories08/sub-065_ses-varyingStories08_task-listeningActive_run-04_desc-preproc-audio-audiobook_14_2_eeg.npy": {
+      "bytes": 37716096,
+      "mtime_ns": 1789832688044511084
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-065/ses-varyingStories08/sub-065_ses-varyingStories08_task-listeningActive_run-05_desc-preproc-audio-podcast_29_eeg.npy": {
+      "bytes": 29622400,
+      "mtime_ns": 1789832259627492753
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-065/ses-varyingStories08/sub-065_ses-varyingStories08_task-listeningActive_run-09_desc-preproc-audio-podcast_28_eeg.npy": {
+      "bytes": 26542208,
+      "mtime_ns": 1789832059437484187
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-066/ses-varyingStories08/sub-066_ses-varyingStories08_task-listeningActive_run-01_desc-preproc-audio-podcast_29_eeg.npy": {
+      "bytes": 29622400,
+      "mtime_ns": 1789832260562492793
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-066/ses-varyingStories08/sub-066_ses-varyingStories08_task-listeningActive_run-02_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832428957499998
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-066/ses-varyingStories08/sub-066_ses-varyingStories08_task-listeningActive_run-03_desc-preproc-audio-audiobook_14_1_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832641269509083
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-066/ses-varyingStories08/sub-066_ses-varyingStories08_task-listeningActive_run-04_desc-preproc-audio-audiobook_14_2_eeg.npy": {
+      "bytes": 37716096,
+      "mtime_ns": 1789832687982511082
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-066/ses-varyingStories08/sub-066_ses-varyingStories08_task-listeningActive_run-08_desc-preproc-audio-podcast_30_eeg.npy": {
+      "bytes": 31981696,
+      "mtime_ns": 1789832568522505970
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-066/ses-varyingStories08/sub-066_ses-varyingStories08_task-listeningActive_run-09_desc-preproc-audio-podcast_28_eeg.npy": {
+      "bytes": 26542208,
+      "mtime_ns": 1789832059400484185
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-067/ses-varyingStories08/sub-067_ses-varyingStories08_task-listeningActive_run-01_desc-preproc-audio-podcast_30_eeg.npy": {
+      "bytes": 31981696,
+      "mtime_ns": 1789832570358506049
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-067/ses-varyingStories08/sub-067_ses-varyingStories08_task-listeningActive_run-02_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832431871500123
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-067/ses-varyingStories08/sub-067_ses-varyingStories08_task-listeningActive_run-03_desc-preproc-audio-audiobook_14_1_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832641469509091
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-067/ses-varyingStories08/sub-067_ses-varyingStories08_task-listeningActive_run-04_desc-preproc-audio-audiobook_14_2_eeg.npy": {
+      "bytes": 37716096,
+      "mtime_ns": 1789832692465511274
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-067/ses-varyingStories08/sub-067_ses-varyingStories08_task-listeningActive_run-05_desc-preproc-audio-podcast_29_eeg.npy": {
+      "bytes": 29622400,
+      "mtime_ns": 1789832261846492848
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-067/ses-varyingStories08/sub-067_ses-varyingStories08_task-listeningActive_run-08_desc-preproc-audio-podcast_28_eeg.npy": {
+      "bytes": 26542208,
+      "mtime_ns": 1789832063099484343
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-068/ses-varyingStories08/sub-068_ses-varyingStories08_task-listeningActive_run-02_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832431909500124
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-068/ses-varyingStories08/sub-068_ses-varyingStories08_task-listeningActive_run-03_desc-preproc-audio-podcast_29_eeg.npy": {
+      "bytes": 29622400,
+      "mtime_ns": 1789832263503492918
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-068/ses-varyingStories08/sub-068_ses-varyingStories08_task-listeningActive_run-05_desc-preproc-audio-audiobook_14_1_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832645373509259
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-068/ses-varyingStories08/sub-068_ses-varyingStories08_task-listeningActive_run-06_desc-preproc-audio-audiobook_14_2_eeg.npy": {
+      "bytes": 37716096,
+      "mtime_ns": 1789832692546511277
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-068/ses-varyingStories08/sub-068_ses-varyingStories08_task-listeningActive_run-07_desc-preproc-audio-podcast_30_eeg.npy": {
+      "bytes": 31981696,
+      "mtime_ns": 1789832571669506105
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-068/ses-varyingStories08/sub-068_ses-varyingStories08_task-listeningActive_run-09_desc-preproc-audio-podcast_28_eeg.npy": {
+      "bytes": 26542208,
+      "mtime_ns": 1789832063130484345
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-069/ses-varyingStories08/sub-069_ses-varyingStories08_task-listeningActive_run-01_desc-preproc-audio-podcast_29_eeg.npy": {
+      "bytes": 29622400,
+      "mtime_ns": 1789832264312492953
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-069/ses-varyingStories08/sub-069_ses-varyingStories08_task-listeningActive_run-03_desc-preproc-audio-audiobook_14_1_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832645350509258
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-069/ses-varyingStories08/sub-069_ses-varyingStories08_task-listeningActive_run-04_desc-preproc-audio-audiobook_14_2_eeg.npy": {
+      "bytes": 37716096,
+      "mtime_ns": 1789832692336511268
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-069/ses-varyingStories08/sub-069_ses-varyingStories08_task-listeningActive_run-06_desc-preproc-audio-podcast_28_eeg.npy": {
+      "bytes": 26542208,
+      "mtime_ns": 1789832066819484502
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-069/ses-varyingStories08/sub-069_ses-varyingStories08_task-listeningActive_run-07_desc-preproc-audio-podcast_30_eeg.npy": {
+      "bytes": 31981696,
+      "mtime_ns": 1789832572501506140
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-069/ses-varyingStories08/sub-069_ses-varyingStories08_task-listeningActive_run-09_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832433552500195
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-070/ses-varyingStories08/sub-070_ses-varyingStories08_task-listeningActive_run-03_desc-preproc-audio-podcast_28_eeg.npy": {
+      "bytes": 26542208,
+      "mtime_ns": 1789832066784484501
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-070/ses-varyingStories08/sub-070_ses-varyingStories08_task-listeningActive_run-04_desc-preproc-audio-podcast_30_eeg.npy": {
+      "bytes": 31981696,
+      "mtime_ns": 1789832574425506223
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-070/ses-varyingStories08/sub-070_ses-varyingStories08_task-listeningActive_run-05_desc-preproc-audio-audiobook_14_1_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832645545509266
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-070/ses-varyingStories08/sub-070_ses-varyingStories08_task-listeningActive_run-06_desc-preproc-audio-audiobook_14_2_eeg.npy": {
+      "bytes": 37716096,
+      "mtime_ns": 1789832696637511452
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-070/ses-varyingStories08/sub-070_ses-varyingStories08_task-listeningActive_run-08_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832435949500297
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-070/ses-varyingStories08/sub-070_ses-varyingStories08_task-listeningActive_run-09_desc-preproc-audio-podcast_29_eeg.npy": {
+      "bytes": 29622400,
+      "mtime_ns": 1789832265631493010
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-071/ses-varyingStories08/sub-071_ses-varyingStories08_task-listeningActive_run-01_desc-preproc-audio-audiobook_1_eeg.npy": {
+      "bytes": 30769280,
+      "mtime_ns": 1789832435810500291
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-071/ses-varyingStories08/sub-071_ses-varyingStories08_task-listeningActive_run-02_desc-preproc-audio-podcast_29_eeg.npy": {
+      "bytes": 29622400,
+      "mtime_ns": 1789832267843493104
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-071/ses-varyingStories08/sub-071_ses-varyingStories08_task-listeningActive_run-03_desc-preproc-audio-podcast_30_eeg.npy": {
+      "bytes": 31981696,
+      "mtime_ns": 1789832575619506274
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-071/ses-varyingStories08/sub-071_ses-varyingStories08_task-listeningActive_run-04_desc-preproc-audio-podcast_28_eeg.npy": {
+      "bytes": 26542208,
+      "mtime_ns": 1789832070462484658
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-071/ses-varyingStories08/sub-071_ses-varyingStories08_task-listeningActive_run-07_desc-preproc-audio-audiobook_14_1_eeg.npy": {
+      "bytes": 34570368,
+      "mtime_ns": 1789832649742509445
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_eeg/sub-071/ses-varyingStories08/sub-071_ses-varyingStories08_task-listeningActive_run-08_desc-preproc-audio-audiobook_14_2_eeg.npy": {
+      "bytes": 37716096,
+      "mtime_ns": 1789832696721511456
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_10_1_envelope.npy": {
+      "bytes": 315256,
+      "mtime_ns": 1789831812611473625
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_11_1_envelope.npy": {
+      "bytes": 405320,
+      "mtime_ns": 1789831822235474037
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_12_1_envelope.npy": {
+      "bytes": 338040,
+      "mtime_ns": 1789831814755473717
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_12_2_envelope.npy": {
+      "bytes": 389240,
+      "mtime_ns": 1789831818403473873
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_13_1_envelope.npy": {
+      "bytes": 512880,
+      "mtime_ns": 1789831846100475058
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_13_2_envelope.npy": {
+      "bytes": 436080,
+      "mtime_ns": 1789831827920474280
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_14_1_envelope.npy": {
+      "bytes": 538880,
+      "mtime_ns": 1789831849401475199
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_14_2_envelope.npy": {
+      "bytes": 588032,
+      "mtime_ns": 1789831851453475287
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_1_envelope.npy": {
+      "bytes": 479792,
+      "mtime_ns": 1789831837941474709
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_2_1_envelope.npy": {
+      "bytes": 405080,
+      "mtime_ns": 1789831822127474032
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_3_envelope.npy": {
+      "bytes": 492904,
+      "mtime_ns": 1789831840503474818
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_4_envelope.npy": {
+      "bytes": 416608,
+      "mtime_ns": 1789831824131474118
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_5_1_envelope.npy": {
+      "bytes": 464056,
+      "mtime_ns": 1789831834016474541
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_5_2_envelope.npy": {
+      "bytes": 465880,
+      "mtime_ns": 1789831834542474563
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_5_3_envelope.npy": {
+      "bytes": 488048,
+      "mtime_ns": 1789831839457474774
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_6_1_envelope.npy": {
+      "bytes": 426928,
+      "mtime_ns": 1789831825857474192
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_6_2_envelope.npy": {
+      "bytes": 426840,
+      "mtime_ns": 1789831824598474138
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_8_1_envelope.npy": {
+      "bytes": 382672,
+      "mtime_ns": 1789831818336473870
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/audiobook_9_1_envelope.npy": {
+      "bytes": 331400,
+      "mtime_ns": 1789831814495473706
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_10_envelope.npy": {
+      "bytes": 427816,
+      "mtime_ns": 1789831826037474199
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_11_envelope.npy": {
+      "bytes": 460936,
+      "mtime_ns": 1789831832522474477
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_12_envelope.npy": {
+      "bytes": 538840,
+      "mtime_ns": 1789831848431475158
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_13_envelope.npy": {
+      "bytes": 360320,
+      "mtime_ns": 1789831816416473788
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_14_envelope.npy": {
+      "bytes": 515144,
+      "mtime_ns": 1789831846432475072
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_15_envelope.npy": {
+      "bytes": 472072,
+      "mtime_ns": 1789831835985474625
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_16_envelope.npy": {
+      "bytes": 395736,
+      "mtime_ns": 1789831820255473952
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_17_envelope.npy": {
+      "bytes": 467328,
+      "mtime_ns": 1789831835515474605
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_18_envelope.npy": {
+      "bytes": 590744,
+      "mtime_ns": 1789831852141475316
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_19_envelope.npy": {
+      "bytes": 523816,
+      "mtime_ns": 1789831848079475143
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_1_envelope.npy": {
+      "bytes": 488544,
+      "mtime_ns": 1789831840197474805
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_20_envelope.npy": {
+      "bytes": 407792,
+      "mtime_ns": 1789831822688474056
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_21_envelope.npy": {
+      "bytes": 540304,
+      "mtime_ns": 1789831850088475229
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_23_envelope.npy": {
+      "bytes": 433496,
+      "mtime_ns": 1789831828143474290
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_24_envelope.npy": {
+      "bytes": 508480,
+      "mtime_ns": 1789831844472474988
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_26_envelope.npy": {
+      "bytes": 404432,
+      "mtime_ns": 1789831820455473961
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_27_envelope.npy": {
+      "bytes": 447568,
+      "mtime_ns": 1789831829988474369
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_28_envelope.npy": {
+      "bytes": 413736,
+      "mtime_ns": 1789831824005474113
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_29_envelope.npy": {
+      "bytes": 461640,
+      "mtime_ns": 1789831833504474519
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_2_envelope.npy": {
+      "bytes": 581136,
+      "mtime_ns": 1789831850462475245
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_30_envelope.npy": {
+      "bytes": 498336,
+      "mtime_ns": 1789831842498474904
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_3_envelope.npy": {
+      "bytes": 372480,
+      "mtime_ns": 1789831816641473797
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_5_envelope.npy": {
+      "bytes": 509736,
+      "mtime_ns": 1789831845417475029
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_6_envelope.npy": {
+      "bytes": 432640,
+      "mtime_ns": 1789831826821474233
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_7_envelope.npy": {
+      "bytes": 504480,
+      "mtime_ns": 1789831843454474945
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_8_envelope.npy": {
+      "bytes": 518840,
+      "mtime_ns": 1789831847373475112
+    },
+    "/home/fanyu/auditory_simulation_m6a/pub_01/s06/sparrkulee_v3.1/raw/derivatives/preprocessed_stimuli/podcast_9_envelope.npy": {
+      "bytes": 610136,
+      "mtime_ns": 1789831852801475345
+    },
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed1024/initial/SELECTED.pt": {
+      "bytes": 644031,
+      "mtime_ns": 1794089304937649919
+    },
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed2026/initial/SELECTED.pt": {
+      "bytes": 644031,
+      "mtime_ns": 1794087023106552280
+    },
+    "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed31415/initial/SELECTED.pt": {
+      "bytes": 644031,
+      "mtime_ns": 1794092654503793246
+    }
+  },
+  "initial": {
+    "1024": {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed1024/initial/SELECTED.pt",
+      "sha256": "171623f3833a1957d930114ad9387cf9ed75edc9ebc4bba92e0e1967a258b406",
+      "selected_epoch": 76,
+      "reference": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed1024/initial/SELECTED_VAL.json"
+    },
+    "2026": {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed2026/initial/SELECTED.pt",
+      "sha256": "05665bb30afd3edb76b3c46f3b3d426bb330ddbb3b2c5bcf4f20569b2ae8dc84",
+      "selected_epoch": 76,
+      "reference": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed2026/initial/SELECTED_VAL.json"
+    },
+    "31415": {
+      "path": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed31415/initial/SELECTED.pt",
+      "sha256": "86b594815dd1dbcc9f832f0891179c45aa7e21cdfa7fc156779709ae95e119a1",
+      "selected_epoch": 103,
+      "reference": "/sata5/fanyu/auditory_simulation_m6a/pub_01/s03_seawave_seen_reference_20261106/formal/seed31415/initial/SELECTED_VAL.json"
+    }
+  },
+  "seeds": [
+    1024,
+    2026,
+    31415
+  ],
+  "GPUs": [
+    "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+    "GPU-cd053687-ccd7-87d3-3f4c-a3beffadfcba"
+  ],
+  "settings": {
+    "frame": 512,
+    "hop": 6,
+    "batch": 8,
+    "epochs": 30,
+    "patience": 5,
+    "lr": 1e-05,
+    "wd": 0.01,
+    "dropout": 0.65
+  },
+  "geometry": {
+    "records": 426,
+    "people": 70,
+    "windows": 4013433,
+    "updates": 501680,
+    "tail": 1,
+    "target_presentations": 2054877696,
+    "unique_target_coordinates": 24296154
+  },
+  "validation": {
+    "records": 49,
+    "people": 49,
+    "blocks": 752,
+    "calls": 752,
+    "input_points": 3109389,
+    "passes_cap": 93,
+    "calls_cap": 69936,
+    "input_points_cap": 289173177
+  },
+  "scientific_update_cap": 45151200,
+  "model_parameters": 150433,
+  "model_dtype": "float32",
+  "score_dtype": "float64",
+  "AMP": false,
+  "TF32": {
+    "matmul": false,
+    "cudnn": true
+  },
+  "baseline_r_atol": 1e-06,
+  "baseline_MSE_atol": 1e-06,
+  "baseline_gate": "All752 exact record/start/sample identities plus per-block r/MSE absolute 1e-6; original D27 precision. No pilot.",
+  "origin_minus1": true,
+  "strict_macro_r_selection": true,
+  "shuffle": false,
+  "optimizer": "AdamW",
+  "scheduler": "Exact author CyclicLRWithRestarts 10/1.2/cosine/min_lr1e-7; epoch-start step then optimizer.step/batch_step",
+  "loss": "Exact D27 FT .8 batch MSE + .2 author negative mean Pearson; denominator clip eps1e-5",
+  "full_GPU_cache_bytes": 7080364460,
+  "preload_records": 475,
+  "materialize_windows": false,
+  "checkpoint_interval": 2048,
+  "CURRENT_cap": 16777216,
+  "resume": "CURRENT same protocol, prior worker exited, explicit only; no SELECTED restart",
+  "worker_GPU_cap": 12884901888,
+  "worker_RSS_cap": 8589934592,
+  "CPUs_per_worker": 4,
+  "GPU_reserve": 4294967296,
+  "host_RAM_reserve": 68719476736,
+  "fit_wall_cap": 864000,
+  "queue_wall_cap": 1814400,
+  "root_cap": 536870912,
+  "SATA_reserve": 68719476736,
+  "admission": "Two GPUs one worker each; third only all complete475 caches+>=100 actual updates, own identity and resources; never scores",
+  "maximum_workers": 3,
+  "third_GPU": "GPU-be77d5f7-abf2-5e41-2a1c-9510e4a832d9",
+  "prediction_banks_per_fit": 4,
+  "prediction_bank_forecast_bytes": 281764320,
+  "prediction_bank_policy": "Two alternate last and two alternate best banks; CURRENT references immutable active bank until next committed state. No selected/final duplicate waves.",
+  "new_real_engineering_updates": 0,
+  "automatic_retry": false,
+  "old_test_reads": 0,
+  "external_reads": 0,
+  "claimed_paper_exact": false
+}

@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "protocol_sha256": "c42e0a4c65da0664493e79707e7c46d5b7a3425b38cacbb936e6a7056d49478d",
+  "scope": "One CPU-only CAL residual-spectrum diagnostic; no model fitting, NN, EEG/checkpoint loading, or VAL/test/external arrays",
+  "reviewed_source_sha256": {
+    "driver": "84badf6dcfc880cbd22014b41aa4e32ed4935da6bcbee0ac9d5e47f050fa07e4",
+    "core": "65928acb1078b38c51c9ff65985e1fa9705ebaba7f9cdfb7c6b838fdce9dac02",
+    "run": "95875361daf5b7c6dbe221fede9c8664545b4f819ddc279b132cd81b6c158bbd"
+  },
+  "synthetic_sha256": "31f7128d8042d6d9124354807ef1dbcd41f37b6735970b8bd7ef751b9c4f0e3b",
+  "independent_geometry": {
+    "records": 85,
+    "people": 49,
+    "families": 4,
+    "segments": 1153,
+    "points": 4427520,
+    "tail": 164182,
+    "source_seed_segments": 6918,
+    "band_rows": 48426
+  },
+  "scientific_checks": [
+    "Symmetric Hann rFFT normalization, DC/Nyquist folding and Parseval",
+    "Seven disjoint fixed frequency bands, explicit raw bias and no-taper MSE",
+    "Real residual cross-power, energy-first signed correlation and ratios; not single-bin MSC",
+    "Common CAL masks and exact targets, all680 allowed cache identities",
+    "Within-person equal-segment and equal49-person macro; family contributions and variable LOFO coverage disclosed",
+    "Pre-import CPU affinity, no visible GPU, finite budget and true Popen.wait"
+  ],
+  "resource_caps": {
+    "CPUs": 4,
+    "RSS_bytes": 2147483648,
+    "wall_seconds": 300,
+    "root_bytes": 33554432
+  },
+  "audit_plan": {
+    "source_sha256": "0e1733bc1b729a2ebe0bb5d5228a2a4c5c9e9e015e903b45dcde92a264a26511",
+    "atol": 2e-11,
+    "rtol": 2e-9,
+    "raw_cache_segments": 24,
+    "selection": "First segment of first manifest record per each of4 families x2 sources x3 seeds, fixed before diagnostic results",
+    "CSV_segment_instances": 6918,
+    "scope": "Independent direct residual FFT spot checks plus all supplied CSV spectral identities and record/person/family/LOFO/macro aggregation; not all raw-cache segments recomputed"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "prior_source_sha256": "0e1733bc1b729a2ebe0bb5d5228a2a4c5c9e9e015e903b45dcde92a264a26511",
+  "source_sha256": "eb521012b782b467b094d740bef7fa8f0e29ac4923a51a37ba221f85798e180d",
+  "reason": "Accept distinct audited CSV finalization after original post-COMPLETED duplicate-close EXIT1; preserve original source and failure",
+  "changed": [
+    "readiness gate",
+    "output directory version",
+    "explicit original/finalizer exit fields"
+  ],
+  "unchanged": [
+    "atol2e-11+rtol2e-9",
+    "24 predetermined raw-cache spot segments",
+    "6918 CSV segment identities and complete aggregation",
+    "no NN/fitting/VAL/test reads"
+  ],
+  "prior_audit_executed": false
+}
